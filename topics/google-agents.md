@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-28
-total_mentions: 163
+last_seen: 2026-11-29
+total_mentions: 164
 
 ## Related Tweets
 - [0xCodez](https://x.com/0xCodez/status/2071616173620240885) (2026-06-30)
@@ -76,6 +76,7 @@ total_mentions: 163
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2062274372388507726) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080846750290784693) (2026-07-25)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2082945580012065191) (2026-08-04)
+- [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
 - [SaurabhDub28465](https://x.com/SaurabhDub28465/status/2063452536972124604) (2026-06-07)
 - [SpaceXAI](https://x.com/SpaceXAI/status/2105744399179383124) (2026-10-02)

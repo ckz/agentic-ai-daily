@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-28
-total_mentions: 420
+last_seen: 2026-11-29
+total_mentions: 423
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -106,6 +106,7 @@ total_mentions: 420
 - [Krishnasagrawal](https://x.com/Krishnasagrawal/status/2076370564831486040) (2026-07-14)
 - [LangChain](https://x.com/LangChain/status/2110424980337127531) (2026-10-15)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
+- [LigengZhu](https://x.com/LigengZhu/status/2124840051461005318) (2026-11-29)
 - [LomashKumar52](https://x.com/LomashKumar52/status/2103013165009363358) (2026-09-24)
 - [LottieFiles](https://x.com/LottieFiles/status/2120335987125743912) (2026-11-18)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2108499624038113606) (2026-10-11)
@@ -295,6 +296,7 @@ total_mentions: 420
 - [huacnlee](https://x.com/huacnlee/status/2105550545939484751) (2026-10-01)
 - [huangtongxueh](https://x.com/huangtongxueh/status/2108577165306687938) (2026-10-10)
 - [huxlab](https://x.com/huxlab/status/2117087238526038392) (2026-11-05)
+- [huxlab](https://x.com/huxlab/status/2124801675617796359) (2026-11-29)
 - [iam_elias1](https://x.com/iam_elias1/status/2064340870640316583) (2026-06-10)
 - [iansh04_](https://x.com/iansh04_/status/2123952035644993625) (2026-11-21)
 - [iansh04_](https://x.com/iansh04_/status/2124759988262588801) (2026-11-23)
@@ -414,6 +416,7 @@ total_mentions: 420
 - [undefinedKi](https://x.com/undefinedKi/status/2110483138413801661) (2026-10-19)
 - [undefinedKi](https://x.com/undefinedKi/status/2112904027176313190) (2026-10-22)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
+- [usenaive](https://x.com/usenaive/status/2126741636004933852) (2026-11-29)
 - [vercel_dev](https://x.com/vercel_dev/status/2065509970775519569) (2026-06-13)
 - [virgilxbt](https://x.com/virgilxbt/status/2092605992953332128) (2026-08-27)
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)

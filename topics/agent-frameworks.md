@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-11-28
-total_mentions: 745
+last_seen: 2026-11-29
+total_mentions: 749
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -298,6 +298,7 @@ total_mentions: 745
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2098060174460424208) (2026-09-11)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2104167920305889593) (2026-09-28)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112819930244448277) (2026-10-23)
+- [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Rukkssss__](https://x.com/Rukkssss__/status/2068218163414642701) (2026-06-20)
 - [Saanvi_dhillon](https://x.com/Saanvi_dhillon/status/2120332556453446129) (2026-11-11)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
@@ -391,6 +392,7 @@ total_mentions: 745
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2081183410941280635) (2026-07-26)
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2086981606355419606) (2026-08-11)
 - [akarixbt](https://x.com/akarixbt/status/2125602400916455833) (2026-11-26)
+- [akarixbt](https://x.com/akarixbt/status/2125956793843003672) (2026-11-29)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2070587039679185397) (2026-06-27)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2071509401224261823) (2026-06-30)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2078460229365408100) (2026-07-23)
@@ -675,6 +677,7 @@ total_mentions: 745
 - [signulll](https://x.com/signulll/status/2109827986572890225) (2026-11-03)
 - [simonbs](https://x.com/simonbs/status/2098246318124650855) (2026-09-11)
 - [sjsandeep_jain](https://x.com/sjsandeep_jain/status/2063800679794442615) (2026-06-08)
+- [skirano](https://x.com/skirano/status/1783611322585821456) (2026-11-29)
 - [skirano](https://x.com/skirano/status/1797738751113998345) (2026-10-12)
 - [skyvense](https://x.com/skyvense/status/2121862344733008179) (2026-11-15)
 - [smarterwithai_](https://x.com/smarterwithai_/status/2113156321738670539) (2026-10-22)
@@ -743,6 +746,7 @@ total_mentions: 745
 - [wespreadjam](https://x.com/wespreadjam/status/2115568290307469548) (2026-10-29)
 - [whemohere](https://x.com/whemohere/status/2108590166851895570) (2026-10-15)
 - [wilsonnwafor_](https://x.com/wilsonnwafor_/status/2076919122479185990) (2026-07-14)
+- [x0rz](https://x.com/x0rz/status/2126384634275450941) (2026-11-29)
 - [xCryptoParadise](https://x.com/xCryptoParadise/status/2104917457332736098) (2026-09-30)
 - [xai](https://x.com/xai/status/2072342803787702422) (2026-07-02)
 - [xenovacom](https://x.com/xenovacom/status/2070210622239707568) (2026-06-27)

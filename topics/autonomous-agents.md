@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-28
-total_mentions: 1865
+last_seen: 2026-11-29
+total_mentions: 1872
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -757,6 +757,7 @@ total_mentions: 1865
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2104167920305889593) (2026-09-28)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2109966127111540755) (2026-10-17)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112819930244448277) (2026-10-23)
+- [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Rumii_404](https://x.com/Rumii_404/status/2110302928624091316) (2026-10-18)
 - [RunOpsec](https://x.com/RunOpsec/status/2117763497039892565) (2026-11-05)
 - [RuntimeBRT](https://x.com/RuntimeBRT/status/2084874541864497469) (2026-08-05)
@@ -779,6 +780,7 @@ total_mentions: 1865
 - [SciTechera](https://x.com/SciTechera/status/2087580473560269065) (2026-08-16)
 - [Scobleizer](https://x.com/Scobleizer/status/2070664770416754775) (2026-06-27)
 - [Scobleizer](https://x.com/Scobleizer/status/2071815842166424002) (2026-07-03)
+- [Scottleoni12](https://x.com/Scottleoni12/status/2126917189361864817) (2026-11-29)
 - [SeedifyFund](https://x.com/SeedifyFund/status/1882843585470406990) (2026-06-08)
 - [SeijinJung](https://x.com/SeijinJung/status/2118010633824149708) (2026-11-05)
 - [SenseTime_AI](https://x.com/SenseTime_AI/status/2125586674830959069) (2026-11-27)
@@ -800,6 +802,7 @@ total_mentions: 1865
 - [SoribeStella](https://x.com/SoribeStella/status/2108195716405326065) (2026-10-09)
 - [Sownjuinho](https://x.com/Sownjuinho/status/2123813768593350933) (2026-11-27)
 - [Sownjuinho](https://x.com/Sownjuinho/status/2125970362546401708) (2026-11-27)
+- [Sownjuinho](https://x.com/Sownjuinho/status/2126710375156461901) (2026-11-29)
 - [Spectre__AI](https://x.com/Spectre__AI/status/2084677141870883158) (2026-08-07)
 - [Spectre__AI](https://x.com/Spectre__AI/status/2107138516492689556) (2026-10-07)
 - [Sprytixl](https://x.com/Sprytixl/status/2086533982385033355) (2026-08-11)
@@ -881,6 +884,7 @@ total_mentions: 1865
 - [Vikram_AI_](https://x.com/Vikram_AI_/status/2109478698453749974) (2026-10-12)
 - [VivekIntel](https://x.com/VivekIntel/status/2073810331827343525) (2026-07-09)
 - [VivekIntel](https://x.com/VivekIntel/status/2073996440326873221) (2026-07-13)
+- [Voltaine1](https://x.com/Voltaine1/status/2125840219639513270) (2026-11-29)
 - [Vtrivedy10](https://x.com/Vtrivedy10/status/2098150319305715997) (2026-09-17)
 - [WOLF_Financial](https://x.com/WOLF_Financial/status/2104501885202026764) (2026-10-04)
 - [WalrusProtocol](https://x.com/WalrusProtocol/status/2033699557511757832) (2026-10-14)
@@ -1266,6 +1270,7 @@ total_mentions: 1865
 - [f3m1da](https://x.com/f3m1da/status/2119777054333837628) (2026-11-13)
 - [f_rmsj](https://x.com/f_rmsj/status/2065330666368328129) (2026-06-12)
 - [falconhere1](https://x.com/falconhere1/status/2124098918958944657) (2026-11-23)
+- [falconhere1](https://x.com/falconhere1/status/2126610352011932144) (2026-11-29)
 - [farzyness](https://x.com/farzyness/status/2094810782697398294) (2026-09-03)
 - [femke_plantinga](https://x.com/femke_plantinga/status/2082375583363944873) (2026-07-30)
 - [fernandoabishai](https://x.com/fernandoabishai/status/2113132998962893114) (2026-10-22)
@@ -1718,6 +1723,7 @@ total_mentions: 1865
 - [singularityhack](https://x.com/singularityhack/status/2079237150764134528) (2026-07-22)
 - [sirbayes](https://x.com/sirbayes/status/2065804371011457087) (2026-06-14)
 - [sjsandeep_jain](https://x.com/sjsandeep_jain/status/2063800679794442615) (2026-06-08)
+- [skirano](https://x.com/skirano/status/1783611322585821456) (2026-11-29)
 - [skirano](https://x.com/skirano/status/1797738751113998345) (2026-10-12)
 - [slash1sol](https://x.com/slash1sol/status/2101244375925723559) (2026-09-20)
 - [slimice111](https://x.com/slimice111/status/2122569602018287756) (2026-11-19)
@@ -1849,6 +1855,7 @@ total_mentions: 1865
 - [waveking1314](https://x.com/waveking1314/status/2063184011770671115) (2026-06-09)
 - [wh0sumit](https://x.com/wh0sumit/status/2096847253550063656) (2026-09-07)
 - [wilsonnwafor_](https://x.com/wilsonnwafor_/status/2076919122479185990) (2026-07-14)
+- [x0rz](https://x.com/x0rz/status/2126384634275450941) (2026-11-29)
 - [x_insider4](https://x.com/x_insider4/status/2115048978194510217) (2026-10-28)
 - [xenovacom](https://x.com/xenovacom/status/2070210622239707568) (2026-06-27)
 - [xiaomovps](https://x.com/xiaomovps/status/2123605050014748713) (2026-11-20)

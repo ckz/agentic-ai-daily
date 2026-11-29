@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-11-28
-total_mentions: 978
+last_seen: 2026-11-29
+total_mentions: 984
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -96,6 +96,7 @@ total_mentions: 978
 - [BrandonLuuMD](https://x.com/BrandonLuuMD/status/2109061162386006079) (2026-10-12)
 - [Brennan_Lup](https://x.com/Brennan_Lup/status/2064930712739090835) (2026-06-11)
 - [BrianRoemmele](https://x.com/BrianRoemmele/status/2072680780829212923) (2026-07-04)
+- [Bsoutherland23](https://x.com/Bsoutherland23/status/2126348696312836219) (2026-11-29)
 - [BullTheoryio](https://x.com/BullTheoryio/status/2062148017818419548) (2026-06-09)
 - [BullTheoryio](https://x.com/BullTheoryio/status/2064249311492477082) (2026-06-09)
 - [BullTheoryio](https://x.com/BullTheoryio/status/2070088724462084261) (2026-07-02)
@@ -422,6 +423,7 @@ total_mentions: 978
 - [alexsaraki](https://x.com/alexsaraki/status/2113671979081572512) (2026-10-25)
 - [alexwtlf](https://x.com/alexwtlf/status/2088666562580328570) (2026-08-22)
 - [ama_protocol](https://x.com/ama_protocol/status/2108893709945483531) (2026-10-11)
+- [amaashvi](https://x.com/amaashvi/status/2126606087751418086) (2026-11-29)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2074651564136894627) (2026-07-08)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2077570810978463823) (2026-07-16)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2079389181780832579) (2026-07-23)
@@ -683,12 +685,15 @@ total_mentions: 978
 - [justiinqin](https://x.com/justiinqin/status/2122491178734207263) (2026-11-18)
 - [k2sbhai](https://x.com/k2sbhai/status/2095328927330025555) (2026-09-03)
 - [kaaaash____](https://x.com/kaaaash____/status/2090076085354676694) (2026-08-20)
+- [kaienphase](https://x.com/kaienphase/status/2126419556973310059) (2026-11-29)
+- [kaivectorf](https://x.com/kaivectorf/status/2126428751453995355) (2026-11-29)
 - [kamath_sutra](https://x.com/kamath_sutra/status/2083224374728093907) (2026-08-01)
 - [kapilansh_twt](https://x.com/kapilansh_twt/status/2086328186393247796) (2026-08-09)
 - [kathrynwu1](https://x.com/kathrynwu1/status/2108633616741785725) (2026-10-12)
 - [khemraj57_](https://x.com/khemraj57_/status/2066358919690404087) (2026-06-15)
 - [khodeSL](https://x.com/khodeSL/status/2120435717251781068) (2026-11-12)
 - [khodeSL](https://x.com/khodeSL/status/2121527775374807509) (2026-11-15)
+- [kidpakerot](https://x.com/kidpakerot/status/2126735323787116921) (2026-11-29)
 - [kirillk_web3](https://x.com/kirillk_web3/status/2098902710120743088) (2026-09-14)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2019152438910165393) (2026-06-13)
 - [kmr_dilip](https://x.com/kmr_dilip/status/2084154599183929363) (2026-08-06)
@@ -742,6 +747,7 @@ total_mentions: 978
 - [mehulg10](https://x.com/mehulg10/status/2104998810774818817) (2026-10-04)
 - [menhguin](https://x.com/menhguin/status/2105381911741051175) (2026-10-02)
 - [mhp_guy](https://x.com/mhp_guy/status/2064453575594664169) (2026-06-12)
+- [michaelonx_](https://x.com/michaelonx_/status/2124748419038375977) (2026-11-29)
 - [mikefutia](https://x.com/mikefutia/status/1932464486646001840) (2026-06-07)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072226710448168991) (2026-07-05)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2070112027780280630) (2026-06-27)
