@@ -1,12 +1,13 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 423
+last_seen: 2026-11-30
+total_mentions: 429
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
+- [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2065097407965127142) (2026-06-12)
 - [0xCodez](https://x.com/0xCodez/status/2074527573116133425) (2026-07-08)
 - [0xCodez](https://x.com/0xCodez/status/2075932575147733290) (2026-07-12)
@@ -154,6 +155,7 @@ total_mentions: 423
 - [Steve8708](https://x.com/Steve8708/status/2077051086234685641) (2026-07-15)
 - [Suryanshti777](https://x.com/Suryanshti777/status/2081761224241627420) (2026-07-28)
 - [Suryanshti777](https://x.com/Suryanshti777/status/2085050709733495262) (2026-08-10)
+- [Tech_Tafsin](https://x.com/Tech_Tafsin/status/2127032222486073847) (2026-11-30)
 - [Tech_babby](https://x.com/Tech_babby/status/2090746253541810664) (2026-08-22)
 - [Tech_by_Shweta](https://x.com/Tech_by_Shweta/status/2096800764526243897) (2026-09-07)
 - [Teknium](https://x.com/Teknium/status/2102093483788107792) (2026-09-22)
@@ -248,6 +250,7 @@ total_mentions: 423
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
 - [damkina7](https://x.com/damkina7/status/2124495648489623579) (2026-11-23)
 - [dani_avila7](https://x.com/dani_avila7/status/2123135599833964893) (2026-11-19)
+- [danikkk_wqs](https://x.com/danikkk_wqs/status/2127081307427459521) (2026-11-30)
 - [danshipper](https://x.com/danshipper/status/2098812095093452969) (2026-09-19)
 - [danshipper](https://x.com/danshipper/status/2102461471716483208) (2026-09-23)
 - [dashboardlim](https://x.com/dashboardlim/status/2063442813891600548) (2026-06-07)
@@ -287,9 +290,11 @@ total_mentions: 423
 - [gregisenberg](https://x.com/gregisenberg/status/2099202686377742576) (2026-09-15)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hany99dev](https://x.com/hany99dev/status/2117679730594119745) (2026-11-04)
+- [harris_p10](https://x.com/harris_p10/status/2127081884102574530) (2026-11-30)
 - [hasantoxr](https://x.com/hasantoxr/status/2065664402301575438) (2026-06-14)
 - [hasantoxr](https://x.com/hasantoxr/status/2110043923121045708) (2026-10-18)
 - [hayatomaruu](https://x.com/hayatomaruu/status/2107560089833849101) (2026-10-07)
+- [hayatomaruu](https://x.com/hayatomaruu/status/2127160045473296600) (2026-11-30)
 - [hbonnymz](https://x.com/hbonnymz/status/2126544030284599545) (2026-11-28)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [heynavtoor](https://x.com/heynavtoor/status/2083221614595051602) (2026-08-05)
@@ -350,6 +355,7 @@ total_mentions: 423
 - [nukonuko](https://x.com/nukonuko/status/2102459898911203813) (2026-09-23)
 - [officialbunnyos](https://x.com/officialbunnyos/status/2089938164916060444) (2026-08-19)
 - [om_patel5](https://x.com/om_patel5/status/2099683744781111419) (2026-09-17)
+- [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
 - [polydao](https://x.com/polydao/status/2088516287098159531) (2026-08-21)

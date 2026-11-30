@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 131
+last_seen: 2026-11-30
+total_mentions: 132
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -88,6 +88,7 @@ total_mentions: 131
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/1879706901170077978) (2026-06-11)
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/2077467370616967277) (2026-07-20)
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
+- [danikkk_wqs](https://x.com/danikkk_wqs/status/2127081307427459521) (2026-11-30)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [doodlestein](https://x.com/doodlestein/status/2090862143402860859) (2026-08-22)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)

@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 1872
+last_seen: 2026-11-30
+total_mentions: 1881
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -529,6 +529,7 @@ total_mentions: 1872
 - [KirkDBorne](https://x.com/KirkDBorne/status/2097054388506251532) (2026-09-08)
 - [KirkDBorne](https://x.com/KirkDBorne/status/2123278375552733668) (2026-11-19)
 - [KitPloit](https://x.com/KitPloit/status/2120788856781844640) (2026-11-12)
+- [Kozz_mick](https://x.com/Kozz_mick/status/2127303693892481133) (2026-11-30)
 - [Krafton_AI](https://x.com/Krafton_AI/status/2112772568776339709) (2026-10-21)
 - [Kris17470520](https://x.com/Kris17470520/status/2126514560073081299) (2026-11-28)
 - [Krishnasagrawal](https://x.com/Krishnasagrawal/status/2075557881156657352) (2026-07-11)
@@ -659,6 +660,7 @@ total_mentions: 1872
 - [NuryVittachi](https://x.com/NuryVittachi/status/2085178025055031587) (2026-08-11)
 - [OGFIGO](https://x.com/OGFIGO/status/2119994856189902896) (2026-11-17)
 - [OSACrypto1](https://x.com/OSACrypto1/status/2093684531731603613) (2026-08-30)
+- [OSODaycom](https://x.com/OSODaycom/status/2126729621995679834) (2026-11-30)
 - [OfirEhrlich](https://x.com/OfirEhrlich/status/2118357800648659127) (2026-11-07)
 - [Okada_DeFi0x](https://x.com/Okada_DeFi0x/status/2070769365763449051) (2026-06-28)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/1975269391244874103) (2026-06-08)
@@ -837,6 +839,7 @@ total_mentions: 1872
 - [TechByKillian](https://x.com/TechByKillian/status/2122902955087011928) (2026-11-18)
 - [TechCrunch](https://x.com/TechCrunch/status/2062622464362881423) (2026-06-08)
 - [TechWithTimm](https://x.com/TechWithTimm/status/2107108551172993387) (2026-10-12)
+- [Tech_Tafsin](https://x.com/Tech_Tafsin/status/2127032222486073847) (2026-11-30)
 - [Tech_by_Shweta](https://x.com/Tech_by_Shweta/status/2096800764526243897) (2026-09-07)
 - [TeddyinMedia](https://x.com/TeddyinMedia/status/2101311604797145483) (2026-09-20)
 - [TeksCreate](https://x.com/TeksCreate/status/2081499683571040408) (2026-07-27)
@@ -881,6 +884,7 @@ total_mentions: 1872
 - [Vanquan_titans](https://x.com/Vanquan_titans/status/2107697678654017725) (2026-10-08)
 - [VenAiSol](https://x.com/VenAiSol/status/2067847260876996912) (2026-06-19)
 - [VibeMarketer_](https://x.com/VibeMarketer_/status/2089740376718610518) (2026-08-19)
+- [Vikash0705](https://x.com/Vikash0705/status/2127309206059733411) (2026-11-30)
 - [Vikram_AI_](https://x.com/Vikram_AI_/status/2109478698453749974) (2026-10-12)
 - [VivekIntel](https://x.com/VivekIntel/status/2073810331827343525) (2026-07-09)
 - [VivekIntel](https://x.com/VivekIntel/status/2073996440326873221) (2026-07-13)
@@ -1325,6 +1329,7 @@ total_mentions: 1872
 - [hanakoxbt](https://x.com/hanakoxbt/status/2110484798246715500) (2026-10-15)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hardmaru](https://x.com/hardmaru/status/2110739454948520260) (2026-10-17)
+- [harris_p10](https://x.com/harris_p10/status/2127081884102574530) (2026-11-30)
 - [hasantoxr](https://x.com/hasantoxr/status/2065664402301575438) (2026-06-14)
 - [hasantoxr](https://x.com/hasantoxr/status/2075864853542269183) (2026-07-15)
 - [heisChapman](https://x.com/heisChapman/status/2102984170611892294) (2026-09-28)
@@ -1433,6 +1438,7 @@ total_mentions: 1872
 - [leahfiles](https://x.com/leahfiles/status/2112000867058557393) (2026-10-20)
 - [leanpub](https://x.com/leanpub/status/2065188595590209868) (2026-06-12)
 - [lee_joey50709](https://x.com/lee_joey50709/status/2076867123654140209) (2026-07-14)
+- [leftcurvooor](https://x.com/leftcurvooor/status/2127297635476472165) (2026-11-30)
 - [lennysan](https://x.com/lennysan/status/2100657334771237106) (2026-09-18)
 - [leopardracer](https://x.com/leopardracer/status/2074442479739318455) (2026-07-09)
 - [levie](https://x.com/levie/status/2061247380897579500) (2026-06-06)
@@ -1477,6 +1483,7 @@ total_mentions: 1872
 - [markgurman](https://x.com/markgurman/status/2123534050585460964) (2026-11-20)
 - [marryevan999](https://x.com/marryevan999/status/2077795286332952816) (2026-07-18)
 - [marvinmary99](https://x.com/marvinmary99/status/2124696879107817946) (2026-11-23)
+- [mattyp](https://x.com/mattyp/status/2127121135586382159) (2026-11-30)
 - [maverickecom](https://x.com/maverickecom/status/2065145012065599749) (2026-06-13)
 - [maxescu](https://x.com/maxescu/status/2087195649561317511) (2026-08-13)
 - [mayaislam_ai](https://x.com/mayaislam_ai/status/2119315305235370221) (2026-11-11)
@@ -1570,6 +1577,7 @@ total_mentions: 1872
 - [omarsar0](https://x.com/omarsar0/status/2098809969252450451) (2026-09-15)
 - [omarsar0](https://x.com/omarsar0/status/2110733945323368822) (2026-10-21)
 - [omarsar0](https://x.com/omarsar0/status/2116942815150157871) (2026-11-02)
+- [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
 - [omooretweets](https://x.com/omooretweets/status/2117784346430197880) (2026-11-04)
 - [open_founder](https://x.com/open_founder/status/2104953677031055649) (2026-10-02)
 - [open_founder](https://x.com/open_founder/status/2108596016001785940) (2026-10-10)
@@ -1863,6 +1871,7 @@ total_mentions: 1872
 - [xoggai](https://x.com/xoggai/status/2071621434619957408) (2026-06-30)
 - [yabebets](https://x.com/yabebets/status/2109566114426732649) (2026-10-15)
 - [yacineMTB](https://x.com/yacineMTB/status/2083360208403767762) (2026-08-06)
+- [yangcao_](https://x.com/yangcao_/status/2127201017309921384) (2026-11-30)
 - [yaojingang](https://x.com/yaojingang/status/2125080433096565209) (2026-11-24)
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)
 - [yurshevv](https://x.com/yurshevv/status/2113602375583719648) (2026-10-24)

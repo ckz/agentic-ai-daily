@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 984
+last_seen: 2026-11-30
+total_mentions: 993
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -24,6 +24,7 @@ total_mentions: 984
 - [16vchq](https://x.com/16vchq/status/2126013452414337065) (2026-11-27)
 - [2whazzuup](https://x.com/2whazzuup/status/2113971733871104275) (2026-10-30)
 - [3blue1brown](https://x.com/3blue1brown/status/2111135480116850944) (2026-10-18)
+- [3saprod](https://x.com/3saprod/status/2127270200492146991) (2026-11-30)
 - [505_Games](https://x.com/505_Games/status/2082400795060773202) (2026-08-03)
 - [5eniorDeveloper](https://x.com/5eniorDeveloper/status/2097029277434757251) (2026-09-08)
 - [5harath](https://x.com/5harath/status/2082161680516063294) (2026-07-29)
@@ -331,6 +332,7 @@ total_mentions: 984
 - [SpikeCalls](https://x.com/SpikeCalls/status/2063529090091532540) (2026-06-08)
 - [StandUpForTrmp](https://x.com/StandUpForTrmp/status/2008584445629272250) (2026-10-16)
 - [StartupArchive_](https://x.com/StartupArchive_/status/2061052571876520406) (2026-06-07)
+- [StephNass](https://x.com/StephNass/status/2127024799197102516) (2026-11-30)
 - [Steve8708](https://x.com/Steve8708/status/2041909436059615442) (2026-06-06)
 - [StockSavvyShay](https://x.com/StockSavvyShay/status/2106121027948605702) (2026-10-04)
 - [StockSavvyShay](https://x.com/StockSavvyShay/status/2113744308063076439) (2026-10-24)
@@ -391,6 +393,7 @@ total_mentions: 984
 - [XammieCrypt](https://x.com/XammieCrypt/status/2100356306632691984) (2026-09-23)
 - [YhungProf0](https://x.com/YhungProf0/status/2071829780270391531) (2026-07-02)
 - [YugoEnjoyer](https://x.com/YugoEnjoyer/status/2109992334448382282) (2026-10-17)
+- [Yusufkarim_](https://x.com/Yusufkarim_/status/2127088599070093654) (2026-11-30)
 - [_baretto](https://x.com/_baretto/status/2096899523289522416) (2026-09-08)
 - [_melgibson1_](https://x.com/_melgibson1_/status/2104597566910353428) (2026-10-01)
 - [_poolday_](https://x.com/_poolday_/status/2065097298946777226) (2026-06-12)
@@ -682,6 +685,7 @@ total_mentions: 984
 - [juampitech](https://x.com/juampitech/status/2108331805350805820) (2026-10-10)
 - [judegomila](https://x.com/judegomila/status/2100293405834453355) (2026-09-22)
 - [julianharris](https://x.com/julianharris/status/2106586413768589598) (2026-10-07)
+- [jun_song](https://x.com/jun_song/status/2126115611684286960) (2026-11-30)
 - [justiinqin](https://x.com/justiinqin/status/2122491178734207263) (2026-11-18)
 - [k2sbhai](https://x.com/k2sbhai/status/2095328927330025555) (2026-09-03)
 - [kaaaash____](https://x.com/kaaaash____/status/2090076085354676694) (2026-08-20)
@@ -690,6 +694,7 @@ total_mentions: 984
 - [kamath_sutra](https://x.com/kamath_sutra/status/2083224374728093907) (2026-08-01)
 - [kapilansh_twt](https://x.com/kapilansh_twt/status/2086328186393247796) (2026-08-09)
 - [kathrynwu1](https://x.com/kathrynwu1/status/2108633616741785725) (2026-10-12)
+- [kenziyuliu](https://x.com/kenziyuliu/status/2122755334305669625) (2026-11-30)
 - [khemraj57_](https://x.com/khemraj57_/status/2066358919690404087) (2026-06-15)
 - [khodeSL](https://x.com/khodeSL/status/2120435717251781068) (2026-11-12)
 - [khodeSL](https://x.com/khodeSL/status/2121527775374807509) (2026-11-15)
@@ -753,6 +758,7 @@ total_mentions: 984
 - [milesdeutscher](https://x.com/milesdeutscher/status/2070112027780280630) (2026-06-27)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2095409961958514851) (2026-09-03)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2100041731614150901) (2026-09-16)
+- [mitchellh](https://x.com/mitchellh/status/2126047712596631876) (2026-11-30)
 - [mitchellsniffle](https://x.com/mitchellsniffle/status/2108954459308978613) (2026-10-17)
 - [moneyacademyKE](https://x.com/moneyacademyKE/status/2080286044813926579) (2026-07-29)
 - [moneyacademyKE](https://x.com/moneyacademyKE/status/2113472378332459288) (2026-10-24)
@@ -864,6 +870,7 @@ total_mentions: 984
 - [semiDL](https://x.com/semiDL/status/2105659000545059287) (2026-10-02)
 - [sethbannon](https://x.com/sethbannon/status/2097738103989645725) (2026-09-10)
 - [sflorimm](https://x.com/sflorimm/status/2087060630696042736) (2026-08-14)
+- [sflorimm](https://x.com/sflorimm/status/2127086374952050858) (2026-11-30)
 - [sfstandard](https://x.com/sfstandard/status/2104769166087426388) (2026-10-01)
 - [shmidtqq](https://x.com/shmidtqq/status/2074446282303639911) (2026-07-09)
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
@@ -877,6 +884,7 @@ total_mentions: 984
 - [slash1sol](https://x.com/slash1sol/status/2033636802855374982) (2026-06-13)
 - [snskritinaruka](https://x.com/snskritinaruka/status/2110310476332871763) (2026-10-17)
 - [sohmehta](https://x.com/sohmehta/status/2116451422653042717) (2026-11-03)
+- [sohmehta](https://x.com/sohmehta/status/2127055604829270368) (2026-11-30)
 - [solana](https://x.com/solana/status/2018920649935192139) (2026-10-28)
 - [solovaultinfo](https://x.com/solovaultinfo/status/2068553835598241965) (2026-06-21)
 - [solyatic](https://x.com/solyatic/status/2116891764220891560) (2026-11-02)
@@ -961,6 +969,7 @@ total_mentions: 984
 - [vipulved](https://x.com/vipulved/status/2072321276094673083) (2026-07-02)
 - [wallstengine](https://x.com/wallstengine/status/2102904194604937232) (2026-09-24)
 - [wangray](https://x.com/wangray/status/2119842160531099817) (2026-11-10)
+- [warbirddotcom](https://x.com/warbirddotcom/status/2125649573502722457) (2026-11-30)
 - [waspiiastri](https://x.com/waspiiastri/status/2112883681094447350) (2026-10-24)
 - [wh0sumit](https://x.com/wh0sumit/status/2096847253550063656) (2026-09-07)
 - [wickedguro](https://x.com/wickedguro/status/2072654822449586327) (2026-07-09)

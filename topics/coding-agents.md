@@ -1,10 +1,11 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 262
+last_seen: 2026-11-30
+total_mentions: 264
 
 ## Related Tweets
+- [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0xsoul](https://x.com/0xsoul/status/2124485659041604080) (2026-11-27)
@@ -136,6 +137,7 @@ total_mentions: 262
 - [cb_doge](https://x.com/cb_doge/status/2098446690806362589) (2026-09-15)
 - [celineodier](https://x.com/celineodier/status/2094079187904610504) (2026-09-01)
 - [charliejhills](https://x.com/charliejhills/status/2098351074755457321) (2026-09-17)
+- [clerk](https://x.com/clerk/status/2113660323240534186) (2026-11-30)
 - [codyschneider](https://x.com/codyschneider/status/2084369982918406433) (2026-08-04)
 - [cognition](https://x.com/cognition/status/1767548763134964000) (2026-10-16)
 - [convequity](https://x.com/convequity/status/2105431360500301981) (2026-10-01)

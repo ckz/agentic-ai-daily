@@ -1,10 +1,11 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 164
+last_seen: 2026-11-30
+total_mentions: 165
 
 ## Related Tweets
+- [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2071616173620240885) (2026-06-30)
 - [0xCodila](https://x.com/0xCodila/status/2082515252445655186) (2026-07-30)
 - [0xCodila](https://x.com/0xCodila/status/2085412493858377871) (2026-08-13)

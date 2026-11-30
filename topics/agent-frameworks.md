@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-11-29
-total_mentions: 749
+last_seen: 2026-11-30
+total_mentions: 752
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -92,6 +92,7 @@ total_mentions: 749
 - [ColeMacro](https://x.com/ColeMacro/status/2092270223827325432) (2026-08-29)
 - [Colhodm](https://x.com/Colhodm/status/2072373857999098214) (2026-07-02)
 - [Connect_Mani](https://x.com/Connect_Mani/status/2100219151956754712) (2026-09-18)
+- [Cynthiana_001](https://x.com/Cynthiana_001/status/2127308366636605721) (2026-11-30)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2066212008782172238) (2026-06-19)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2078888332424348158) (2026-07-22)
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
@@ -572,6 +573,7 @@ total_mentions: 749
 - [lamhot_ai](https://x.com/lamhot_ai/status/2081973722668486942) (2026-07-28)
 - [lamhot_ai](https://x.com/lamhot_ai/status/2081986412086493408) (2026-07-28)
 - [lee_joey50709](https://x.com/lee_joey50709/status/2076867123654140209) (2026-07-14)
+- [leftcurvooor](https://x.com/leftcurvooor/status/2127297635476472165) (2026-11-30)
 - [lennysan](https://x.com/lennysan/status/2114747753968644359) (2026-10-27)
 - [leopardracer](https://x.com/leopardracer/status/2074442479739318455) (2026-07-09)
 - [lqg_togo](https://x.com/lqg_togo/status/2113510660407804034) (2026-10-23)
@@ -751,6 +753,7 @@ total_mentions: 749
 - [xai](https://x.com/xai/status/2072342803787702422) (2026-07-02)
 - [xenovacom](https://x.com/xenovacom/status/2070210622239707568) (2026-06-27)
 - [y_sugi_it](https://x.com/y_sugi_it/status/2095302562505449951) (2026-09-03)
+- [yangcao_](https://x.com/yangcao_/status/2127201017309921384) (2026-11-30)
 - [yesh](https://x.com/yesh/status/2111987801101332698) (2026-10-19)
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)
 - [ysiu](https://x.com/ysiu/status/2078728473909322189) (2026-07-19)
