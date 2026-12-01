@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 1881
+last_seen: 2026-12-01
+total_mentions: 1890
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -137,6 +137,7 @@ total_mentions: 1881
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2122155151511437784) (2026-11-18)
 - [ActionModelAI](https://x.com/ActionModelAI/status/2107492691420266808) (2026-10-07)
 - [AdamTornhill](https://x.com/AdamTornhill/status/2097973404179583225) (2026-09-12)
+- [AdegbolaJoshua8](https://x.com/AdegbolaJoshua8/status/2127658287650787798) (2026-12-01)
 - [AdelDeveloperX](https://x.com/AdelDeveloperX/status/2074195359199375745) (2026-07-07)
 - [Adsideai](https://x.com/Adsideai/status/2085505782192521397) (2026-11-27)
 - [Agek1d](https://x.com/Agek1d/status/2121812484675772724) (2026-11-15)
@@ -275,6 +276,7 @@ total_mentions: 1881
 - [Bober_smart](https://x.com/Bober_smart/status/2109634030035501079) (2026-10-18)
 - [Bober_smart](https://x.com/Bober_smart/status/2110711776799011262) (2026-10-17)
 - [Bober_smart](https://x.com/Bober_smart/status/2112525694815088811) (2026-10-22)
+- [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BoboLinNotes](https://x.com/BoboLinNotes/status/2121175235399696408) (2026-11-18)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
 - [BradfordHuber4](https://x.com/BradfordHuber4/status/2095221538979188899) (2026-09-05)
@@ -541,11 +543,13 @@ total_mentions: 1881
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2063314848843485526) (2026-06-07)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2103900910292472051) (2026-10-03)
+- [LearnWithBrij](https://x.com/LearnWithBrij/status/2125177028940841251) (2026-12-01)
 - [Lenda_0x](https://x.com/Lenda_0x/status/2111306209257001348) (2026-10-20)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LimestoneHQ](https://x.com/LimestoneHQ/status/2076310897660772466) (2026-07-13)
 - [LingoAI_io](https://x.com/LingoAI_io/status/2081748881914912793) (2026-07-28)
 - [LissaNFT2021](https://x.com/LissaNFT2021/status/2074512113058656420) (2026-07-09)
+- [Liyana_Coder](https://x.com/Liyana_Coder/status/2125925127967899922) (2026-12-01)
 - [LomashKumar52](https://x.com/LomashKumar52/status/2091396806068609513) (2026-08-28)
 - [LomashKumar52](https://x.com/LomashKumar52/status/2103013165009363358) (2026-09-24)
 - [LoopandPixels](https://x.com/LoopandPixels/status/2098261489203499127) (2026-09-11)
@@ -771,6 +775,7 @@ total_mentions: 1881
 - [SaidAitmbarek](https://x.com/SaidAitmbarek/status/2066430249986908341) (2026-06-15)
 - [Sainoleno](https://x.com/Sainoleno/status/2103681716833615944) (2026-09-27)
 - [SakanaAILabs](https://x.com/SakanaAILabs/status/2077528494775603313) (2026-07-16)
+- [SalesforceNews](https://x.com/SalesforceNews/status/2118804327473250564) (2026-12-01)
 - [SandeepanNandi](https://x.com/SandeepanNandi/status/2068236605144580536) (2026-06-20)
 - [Saronic](https://x.com/Saronic/status/2077801200477421981) (2026-07-19)
 - [Sau5ai](https://x.com/Sau5ai/status/2068580594448261325) (2026-06-21)
@@ -1049,6 +1054,7 @@ total_mentions: 1881
 - [axiomos_](https://x.com/axiomos_/status/2072983092365811940) (2026-07-04)
 - [ayanb](https://x.com/ayanb/status/2107501360031924549) (2026-10-07)
 - [azzabazazz](https://x.com/azzabazazz/status/2073518111974998284) (2026-07-05)
+- [bandoofweb3](https://x.com/bandoofweb3/status/2125512981475697146) (2026-12-01)
 - [basdotio](https://x.com/basdotio/status/2036001176509141385) (2026-11-23)
 - [base](https://x.com/base/status/2083204522415960437) (2026-08-05)
 - [baseten](https://x.com/baseten/status/2093489037608702118) (2026-09-02)
@@ -1493,6 +1499,7 @@ total_mentions: 1881
 - [melisx402](https://x.com/melisx402/status/2070835381684048269) (2026-06-29)
 - [mentalium_](https://x.com/mentalium_/status/2118723483286778349) (2026-11-09)
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
+- [mentalium_](https://x.com/mentalium_/status/2127030382339952727) (2026-12-01)
 - [merill](https://x.com/merill/status/2081882573551399136) (2026-08-01)
 - [meta_alchemist](https://x.com/meta_alchemist/status/2086949064177037782) (2026-08-11)
 - [michaeljburry](https://x.com/michaeljburry/status/2075836197230813517) (2026-07-11)
@@ -1605,6 +1612,7 @@ total_mentions: 1881
 - [praveenTweets](https://x.com/praveenTweets/status/2093012409841774782) (2026-08-30)
 - [praveenTweets](https://x.com/praveenTweets/status/2125354369281618007) (2026-11-25)
 - [princeNFA](https://x.com/princeNFA/status/2112773639351214586) (2026-10-21)
+- [princeNFA](https://x.com/princeNFA/status/2127631667950997800) (2026-12-01)
 - [proAlishke](https://x.com/proAlishke/status/2114102351246033204) (2026-10-25)
 - [promptparag](https://x.com/promptparag/status/2064311991842574695) (2026-06-10)
 - [pushmeet](https://x.com/pushmeet/status/2065917699222560928) (2026-06-15)
@@ -1760,6 +1768,7 @@ total_mentions: 1881
 - [sundarpichai](https://x.com/sundarpichai/status/2095181765082292334) (2026-09-03)
 - [superpobe](https://x.com/superpobe/status/2102293399688679575) (2026-09-23)
 - [superpobe](https://x.com/superpobe/status/2107624194091434192) (2026-10-08)
+- [superpobe](https://x.com/superpobe/status/2125511793036713995) (2026-12-01)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2077724941198533011) (2026-07-17)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2078449718414180393) (2026-07-19)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2087879344664240167) (2026-08-15)

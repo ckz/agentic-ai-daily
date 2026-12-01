@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 1470
+last_seen: 2026-12-01
+total_mentions: 1484
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -39,6 +39,7 @@ total_mentions: 1470
 - [0xwhrrari](https://x.com/0xwhrrari/status/2083305262035632347) (2026-08-02)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2116168249486323780) (2026-11-05)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2124138527189331995) (2026-11-22)
+- [0xwhrrari](https://x.com/0xwhrrari/status/2125314200251802045) (2026-12-01)
 - [51bodila](https://x.com/51bodila/status/2085020463290290504) (2026-08-06)
 - [51bodila](https://x.com/51bodila/status/2122076270942892034) (2026-11-17)
 - [51bodila](https://x.com/51bodila/status/2126442784148337083) (2026-11-28)
@@ -121,6 +122,7 @@ total_mentions: 1470
 - [BitBlitzBuzz](https://x.com/BitBlitzBuzz/status/2070751322715148478) (2026-06-27)
 - [Blockworks](https://x.com/Blockworks/status/2105663711373631730) (2026-10-02)
 - [Bober_smart](https://x.com/Bober_smart/status/2109715874089431223) (2026-10-18)
+- [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
 - [CAStockLens](https://x.com/CAStockLens/status/2114214491357688317) (2026-10-25)
 - [ChemistDeFi](https://x.com/ChemistDeFi/status/2079486844257833203) (2026-07-28)
@@ -276,6 +278,7 @@ total_mentions: 1470
 - [JoeIngeno](https://x.com/JoeIngeno/status/2118455566485926333) (2026-11-06)
 - [Jrazaq7](https://x.com/Jrazaq7/status/2105924507886387202) (2026-10-02)
 - [JulianGoldieSEO](https://x.com/JulianGoldieSEO/status/2067820667794559045) (2026-06-19)
+- [JulianGoldieSEO](https://x.com/JulianGoldieSEO/status/2127363259695042727) (2026-12-01)
 - [KanaWorks_AI](https://x.com/KanaWorks_AI/status/2119437439467201005) (2026-11-09)
 - [KanikaBK](https://x.com/KanikaBK/status/2072606006971081213) (2026-07-03)
 - [KarineRangel7](https://x.com/KarineRangel7/status/2063810800587018439) (2026-06-08)
@@ -297,6 +300,7 @@ total_mentions: 1470
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2103900910292472051) (2026-10-03)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LiuweijiaVip](https://x.com/LiuweijiaVip/status/2111970584342958407) (2026-10-19)
+- [Liyana_Coder](https://x.com/Liyana_Coder/status/2125925127967899922) (2026-12-01)
 - [LottieFiles](https://x.com/LottieFiles/status/2120335987125743912) (2026-11-18)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2108499624038113606) (2026-10-11)
 - [LunarResearcher](https://x.com/LunarResearcher/status/2073512358282940512) (2026-07-06)
@@ -518,6 +522,7 @@ total_mentions: 1470
 - [TheWattenhofer](https://x.com/TheWattenhofer/status/2121738165601845715) (2026-11-17)
 - [Tocyuki](https://x.com/Tocyuki/status/2125364564137255358) (2026-11-25)
 - [TopviewAIhq](https://x.com/TopviewAIhq/status/2080276190980444612) (2026-07-24)
+- [TripoAI_Japan](https://x.com/TripoAI_Japan/status/2127611238373015791) (2026-12-01)
 - [UPing123zzz](https://x.com/UPing123zzz/status/2118624242556399660) (2026-11-09)
 - [UnTalNixon_exe](https://x.com/UnTalNixon_exe/status/2088051348331762012) (2026-08-16)
 - [UnrealEngine](https://x.com/UnrealEngine/status/2118025496571367475) (2026-11-05)
@@ -572,6 +577,7 @@ total_mentions: 1470
 - [_MichaelChoi](https://x.com/_MichaelChoi/status/2107513285750689956) (2026-10-07)
 - [__wi](https://x.com/__wi/status/2110636884439535714) (2026-10-18)
 - [_avichawla](https://x.com/_avichawla/status/2092688897558089897) (2026-08-30)
+- [_avichawla](https://x.com/_avichawla/status/2126230926518890644) (2026-12-01)
 - [_guillecasaus](https://x.com/_guillecasaus/status/2072701807290110212) (2026-07-03)
 - [_guillecasaus](https://x.com/_guillecasaus/status/2096983725489664103) (2026-09-08)
 - [_guillecasaus](https://x.com/_guillecasaus/status/2126660870507749617) (2026-11-29)
@@ -623,6 +629,7 @@ total_mentions: 1470
 - [akarixbt](https://x.com/akarixbt/status/2125602400916455833) (2026-11-26)
 - [akarixbt](https://x.com/akarixbt/status/2125956793843003672) (2026-11-29)
 - [akothari](https://x.com/akothari/status/2112265602203336892) (2026-10-22)
+- [akothari](https://x.com/akothari/status/2127455129972748428) (2026-12-01)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/1943648661826937032) (2026-06-06)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2029534926828388537) (2026-06-06)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2082454281630961687) (2026-08-02)
@@ -888,6 +895,8 @@ total_mentions: 1470
 - [fleyta88](https://x.com/fleyta88/status/2124807297801031919) (2026-11-25)
 - [floozi_official](https://x.com/floozi_official/status/2084965258104291494) (2026-08-09)
 - [flxrnc](https://x.com/flxrnc/status/2124231511499026436) (2026-11-22)
+- [flxrnc](https://x.com/flxrnc/status/2125681086722097551) (2026-12-01)
+- [flxrnc](https://x.com/flxrnc/status/2127508040735957029) (2026-12-01)
 - [foodloss_otoko](https://x.com/foodloss_otoko/status/2123090243780018449) (2026-11-19)
 - [franpradasAI](https://x.com/franpradasAI/status/2092936681012047914) (2026-08-28)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2064800056406909425) (2026-06-15)
@@ -987,6 +996,7 @@ total_mentions: 1470
 - [illyism](https://x.com/illyism/status/2123675279210242167) (2026-11-22)
 - [imarun_chauhan](https://x.com/imarun_chauhan/status/2063878197457134003) (2026-06-08)
 - [imryven](https://x.com/imryven/status/2125642451734114517) (2026-11-27)
+- [indent](https://x.com/indent/status/2127451341912248423) (2026-12-01)
 - [insomnia_vip](https://x.com/insomnia_vip/status/2065795417313325416) (2026-06-15)
 - [invideoOfficial](https://x.com/invideoOfficial/status/2108294359854489728) (2026-10-14)
 - [irabukht](https://x.com/irabukht/status/2101090579127951694) (2026-09-19)
@@ -1011,6 +1021,7 @@ total_mentions: 1470
 - [jonson_coder](https://x.com/jonson_coder/status/2124423564262871342) (2026-11-28)
 - [jorilallo](https://x.com/jorilallo/status/2087277823631204591) (2026-08-15)
 - [josesilesdata](https://x.com/josesilesdata/status/2082814804700319881) (2026-08-03)
+- [josesilesdata](https://x.com/josesilesdata/status/2127466523849576715) (2026-12-01)
 - [jshchnz](https://x.com/jshchnz/status/2095873634069831680) (2026-09-08)
 - [jullerino](https://x.com/jullerino/status/2107887846648635705) (2026-10-08)
 - [jullerino](https://x.com/jullerino/status/2124693799654019541) (2026-11-23)
@@ -1226,6 +1237,7 @@ total_mentions: 1470
 - [ridark_eth](https://x.com/ridark_eth/status/2114830200810930276) (2026-10-30)
 - [ridark_eth](https://x.com/ridark_eth/status/2121588857309131196) (2026-11-16)
 - [ridark_eth](https://x.com/ridark_eth/status/2123889367047610529) (2026-11-26)
+- [ridark_eth](https://x.com/ridark_eth/status/2127449122361729274) (2026-12-01)
 - [rishigb](https://x.com/rishigb/status/2102885375639507087) (2026-09-24)
 - [robiartec](https://x.com/robiartec/status/2091157554919280688) (2026-08-23)
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2092970481423192328) (2026-09-03)
@@ -1351,6 +1363,7 @@ total_mentions: 1470
 - [techNmak](https://x.com/techNmak/status/2068884177383047439) (2026-06-27)
 - [techNmak](https://x.com/techNmak/status/2091434187446439969) (2026-08-24)
 - [techNmak](https://x.com/techNmak/status/2114313618611220950) (2026-10-28)
+- [techNmak](https://x.com/techNmak/status/2126340380950229228) (2026-12-01)
 - [techdevnotes](https://x.com/techdevnotes/status/2082546312608719207) (2026-07-30)
 - [tellenne_](https://x.com/tellenne_/status/2094833053025665048) (2026-09-02)
 - [tetsuoai](https://x.com/tetsuoai/status/2071775282420445427) (2026-06-30)
@@ -1472,6 +1485,7 @@ total_mentions: 1470
 - [zeuuss_01](https://x.com/zeuuss_01/status/2076796634856304696) (2026-07-16)
 - [zodchiii](https://x.com/zodchiii/status/2078222648539271430) (2026-07-18)
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
+- [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
 - [zoink](https://x.com/zoink/status/2110614567781052579) (2026-10-15)
 - [zostaff](https://x.com/zostaff/status/2110027184727343589) (2026-10-18)
 - [zuvexxx](https://x.com/zuvexxx/status/2126021921439617286) (2026-11-27)

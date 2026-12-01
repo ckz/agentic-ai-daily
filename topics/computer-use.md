@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-11-29
-total_mentions: 214
+last_seen: 2026-12-01
+total_mentions: 218
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -29,6 +29,7 @@ total_mentions: 214
 - [DanKornas](https://x.com/DanKornas/status/2111377675847614957) (2026-10-21)
 - [Dinosn](https://x.com/Dinosn/status/2108049111689646260) (2026-10-10)
 - [EXM7777](https://x.com/EXM7777/status/2087176716901023834) (2026-08-13)
+- [GoogleAIStudio](https://x.com/GoogleAIStudio/status/2118025709146829218) (2026-12-01)
 - [GoogleDeepMind](https://x.com/GoogleDeepMind/status/2070180509523546481) (2026-06-27)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2078813116377502120) (2026-07-30)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2079614749575413866) (2026-07-22)
@@ -43,6 +44,7 @@ total_mentions: 214
 - [MaxForAI](https://x.com/MaxForAI/status/2090569520717115493) (2026-08-21)
 - [MaxForAI](https://x.com/MaxForAI/status/2095954732938674377) (2026-09-05)
 - [N01ennn](https://x.com/N01ennn/status/2088742685255290961) (2026-08-16)
+- [NVIDIAAI](https://x.com/NVIDIAAI/status/2127448790567211253) (2026-12-01)
 - [NavDoesTech](https://x.com/NavDoesTech/status/2113235401733550543) (2026-10-24)
 - [NeoCognition](https://x.com/NeoCognition/status/2098147185657565391) (2026-09-12)
 - [NexEcosystem](https://x.com/NexEcosystem/status/2097341149405151287) (2026-09-09)
@@ -75,6 +77,7 @@ total_mentions: 214
 - [XLangNLP](https://x.com/XLangNLP/status/2123881231465222655) (2026-11-21)
 - [XiaomiMiMoDevs](https://x.com/XiaomiMiMoDevs/status/2097217950700679503) (2026-09-08)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2090597249130635389) (2026-08-22)
+- [Youssofal_](https://x.com/Youssofal_/status/2126426349632102753) (2026-12-01)
 - [a16z](https://x.com/a16z/status/2086906363947737406) (2026-08-11)
 - [aakashgupta](https://x.com/aakashgupta/status/2075353796671090794) (2026-07-10)
 - [adcock_brett](https://x.com/adcock_brett/status/2070674685575209066) (2026-06-27)
@@ -119,6 +122,7 @@ total_mentions: 214
 - [deedydas](https://x.com/deedydas/status/2099880100770849001) (2026-09-16)
 - [deviparikh](https://x.com/deviparikh/status/2092647579163251007) (2026-08-30)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)
+- [dotey](https://x.com/dotey/status/2127649137634021661) (2026-12-01)
 - [dummerspast39](https://x.com/dummerspast39/status/2091205904662249886) (2026-08-23)
 - [dwarkesh_sp](https://x.com/dwarkesh_sp/status/2070672008946589922) (2026-06-27)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)

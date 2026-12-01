@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 429
+last_seen: 2026-12-01
+total_mentions: 437
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -23,6 +23,7 @@ total_mentions: 429
 - [0xvati](https://x.com/0xvati/status/2102325309978927184) (2026-09-23)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2095134652688220236) (2026-09-04)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2124138527189331995) (2026-11-22)
+- [0xwhrrari](https://x.com/0xwhrrari/status/2125314200251802045) (2026-12-01)
 - [51bodila](https://x.com/51bodila/status/2085020463290290504) (2026-08-06)
 - [AEON_Community](https://x.com/AEON_Community/status/2064694068677107745) (2026-06-11)
 - [AISecurityInst](https://x.com/AISecurityInst/status/2084746202579386632) (2026-08-06)
@@ -54,6 +55,7 @@ total_mentions: 429
 - [Blockworks](https://x.com/Blockworks/status/2105663711373631730) (2026-10-02)
 - [Bober_smart](https://x.com/Bober_smart/status/2106444298849796475) (2026-10-04)
 - [Bober_smart](https://x.com/Bober_smart/status/2111803993009578042) (2026-10-23)
+- [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BrianRoemmele](https://x.com/BrianRoemmele/status/2087190437299941811) (2026-08-21)
 - [CEOGuy](https://x.com/CEOGuy/status/2068212413309010231) (2026-06-20)
 - [CharlieDFilm](https://x.com/CharlieDFilm/status/2098929162735997071) (2026-09-14)
@@ -106,6 +108,7 @@ total_mentions: 429
 - [Kiiiiira777](https://x.com/Kiiiiira777/status/2118759929947328571) (2026-11-07)
 - [Krishnasagrawal](https://x.com/Krishnasagrawal/status/2076370564831486040) (2026-07-14)
 - [LangChain](https://x.com/LangChain/status/2110424980337127531) (2026-10-15)
+- [LearnWithBrij](https://x.com/LearnWithBrij/status/2125177028940841251) (2026-12-01)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LigengZhu](https://x.com/LigengZhu/status/2124840051461005318) (2026-11-29)
 - [LomashKumar52](https://x.com/LomashKumar52/status/2103013165009363358) (2026-09-24)
@@ -172,6 +175,7 @@ total_mentions: 429
 - [_0xpainn](https://x.com/_0xpainn/status/2062890740724703585) (2026-06-05)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
+- [_avichawla](https://x.com/_avichawla/status/2126230926518890644) (2026-12-01)
 - [_philschmid](https://x.com/_philschmid/status/2114773524787187804) (2026-10-27)
 - [_sarthak4](https://x.com/_sarthak4/status/2087578635670802806) (2026-08-13)
 - [_zheergen](https://x.com/_zheergen/status/2090966669204341076) (2026-08-22)
@@ -313,6 +317,7 @@ total_mentions: 429
 - [jiang_kev](https://x.com/jiang_kev/status/2082496145994248488) (2026-07-30)
 - [john_ssuh](https://x.com/john_ssuh/status/2124336124172935336) (2026-11-22)
 - [johnwhereareu](https://x.com/johnwhereareu/status/2077603117928153169) (2026-07-16)
+- [josesilesdata](https://x.com/josesilesdata/status/2127466523849576715) (2026-12-01)
 - [jqdsouza](https://x.com/jqdsouza/status/2112552451547001218) (2026-10-21)
 - [karpathy](https://x.com/karpathy/status/2015883857489522876) (2026-09-19)
 - [kazutoyo](https://x.com/kazutoyo/status/2120247256981070328) (2026-11-11)
@@ -368,6 +373,7 @@ total_mentions: 429
 - [rawsalerts](https://x.com/rawsalerts/status/2048894059305975885) (2026-06-07)
 - [reasonmachines](https://x.com/reasonmachines/status/2117075693226136046) (2026-11-02)
 - [ridark_eth](https://x.com/ridark_eth/status/2114830200810930276) (2026-10-30)
+- [ridark_eth](https://x.com/ridark_eth/status/2127449122361729274) (2026-12-01)
 - [rileybrown](https://x.com/rileybrown/status/2101027402369335382) (2026-09-19)
 - [rileybrown](https://x.com/rileybrown/status/2107320826575937563) (2026-10-07)
 - [rileybrown](https://x.com/rileybrown/status/2126431351914233943) (2026-11-28)
@@ -431,6 +437,8 @@ total_mentions: 429
 - [yurshevv](https://x.com/yurshevv/status/2113602375583719648) (2026-10-24)
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)
 - [yurshevv](https://x.com/yurshevv/status/2123895083623690567) (2026-11-22)
+- [yurshevv](https://x.com/yurshevv/status/2127526308335042683) (2026-12-01)
 - [zayro_Prince](https://x.com/zayro_Prince/status/2120471403086414243) (2026-11-17)
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
+- [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
 - [zostaff](https://x.com/zostaff/status/2110027184727343589) (2026-10-18)

@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 475
+last_seen: 2026-12-01
+total_mentions: 477
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -159,6 +159,7 @@ total_mentions: 475
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LingoAI_io](https://x.com/LingoAI_io/status/2081748881914912793) (2026-07-28)
+- [Liyana_Coder](https://x.com/Liyana_Coder/status/2125925127967899922) (2026-12-01)
 - [LomashKumar52](https://x.com/LomashKumar52/status/2091396806068609513) (2026-08-28)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2105607355262009622) (2026-10-02)
 - [LunarResearcher](https://x.com/LunarResearcher/status/2085365001007558738) (2026-08-11)
@@ -480,3 +481,4 @@ total_mentions: 475
 - [witcheer](https://x.com/witcheer/status/2110324741567287779) (2026-10-19)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)
+- [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)

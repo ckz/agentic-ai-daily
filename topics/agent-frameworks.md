@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 752
+last_seen: 2026-12-01
+total_mentions: 762
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -38,6 +38,7 @@ total_mentions: 752
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)
 - [AaronxShepherd](https://x.com/AaronxShepherd/status/2103922782400590334) (2026-09-27)
+- [AdegbolaJoshua8](https://x.com/AdegbolaJoshua8/status/2127658287650787798) (2026-12-01)
 - [AiCamila_](https://x.com/AiCamila_/status/2076911076885823887) (2026-07-15)
 - [AiNicolas75316](https://x.com/AiNicolas75316/status/2079199374819914080) (2026-07-22)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2073021437963825410) (2026-07-05)
@@ -76,6 +77,7 @@ total_mentions: 752
 - [BensonRubby](https://x.com/BensonRubby/status/2122151705282486618) (2026-11-17)
 - [Berci](https://x.com/Berci/status/2111050047072743541) (2026-10-21)
 - [BestAIToolFind](https://x.com/BestAIToolFind/status/2087737224456732920) (2026-08-13)
+- [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BradfordHuber4](https://x.com/BradfordHuber4/status/2095221538979188899) (2026-09-05)
 - [BrianRoemmele](https://x.com/BrianRoemmele/status/2072680780829212923) (2026-07-04)
 - [BrianRoemmele](https://x.com/BrianRoemmele/status/2089511874824212925) (2026-08-18)
@@ -194,6 +196,7 @@ total_mentions: 752
 - [HeySeokmooreai](https://x.com/HeySeokmooreai/status/2123266060468339070) (2026-11-22)
 - [HoodieFade_](https://x.com/HoodieFade_/status/2119824593753956844) (2026-11-10)
 - [HowToPrompt__](https://x.com/HowToPrompt__/status/2103804240866976237) (2026-09-27)
+- [HowToPrompt__](https://x.com/HowToPrompt__/status/2125255710770672068) (2026-12-01)
 - [Huawei](https://x.com/Huawei/status/2064239307838419399) (2026-06-09)
 - [HuggingPapers](https://x.com/HuggingPapers/status/2068205769002991901) (2026-06-20)
 - [HuggingPapers](https://x.com/HuggingPapers/status/2070489753573548365) (2026-07-03)
@@ -221,12 +224,14 @@ total_mentions: 752
 - [KirkDBorne](https://x.com/KirkDBorne/status/2076503185225617544) (2026-07-13)
 - [KirkDBorne](https://x.com/KirkDBorne/status/2084357801359347866) (2026-08-09)
 - [LailaMaryzn](https://x.com/LailaMaryzn/status/2125806875711332683) (2026-11-27)
+- [LangChain](https://x.com/LangChain/status/2127417454183801328) (2026-12-01)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2057515213314998328) (2026-06-27)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2108252913621692754) (2026-10-10)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LimestoneHQ](https://x.com/LimestoneHQ/status/2076310897660772466) (2026-07-13)
+- [Liyana_Coder](https://x.com/Liyana_Coder/status/2125925127967899922) (2026-12-01)
 - [LuizaJarovsky](https://x.com/LuizaJarovsky/status/2072664971616383227) (2026-07-03)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2105607355262009622) (2026-10-02)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2105661924482359788) (2026-10-03)
@@ -312,6 +317,7 @@ total_mentions: 752
 - [SilenceCaPrompt](https://x.com/SilenceCaPrompt/status/2060769285224739159) (2026-06-06)
 - [SimularAI](https://x.com/SimularAI/status/2093009990663434361) (2026-08-28)
 - [Slappjakke](https://x.com/Slappjakke/status/1924051973378314393) (2026-07-10)
+- [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
 - [SolanaHub_](https://x.com/SolanaHub_/status/2008992037417185560) (2026-07-10)
 - [SolanaHub_](https://x.com/SolanaHub_/status/2011906234765754646) (2026-07-10)
 - [SourabhGurwani](https://x.com/SourabhGurwani/status/2081721763428483158) (2026-07-28)
@@ -369,6 +375,7 @@ total_mentions: 752
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
 - [_avichawla](https://x.com/_avichawla/status/2076952441728459082) (2026-07-15)
 - [_avichawla](https://x.com/_avichawla/status/2092688897558089897) (2026-08-30)
+- [_avichawla](https://x.com/_avichawla/status/2126230926518890644) (2026-12-01)
 - [_josehelps](https://x.com/_josehelps/status/2121739453689688313) (2026-11-17)
 - [_nat](https://x.com/_nat/status/2082320053626921372) (2026-07-29)
 - [_philschmid](https://x.com/_philschmid/status/2105299152796029055) (2026-10-01)
@@ -560,6 +567,7 @@ total_mentions: 752
 - [jithinvraj](https://x.com/jithinvraj/status/2125609516670898294) (2026-11-26)
 - [john_ssuh](https://x.com/john_ssuh/status/2124336124172935336) (2026-11-22)
 - [johnvirality](https://x.com/johnvirality/status/2070571963555152330) (2026-06-29)
+- [josesilesdata](https://x.com/josesilesdata/status/2127466523849576715) (2026-12-01)
 - [jrogue](https://x.com/jrogue/status/2125123746772230519) (2026-11-24)
 - [jwang633](https://x.com/jwang633/status/2105012942601367940) (2026-09-30)
 - [kashu_yamazaki](https://x.com/kashu_yamazaki/status/2121634263963718118) (2026-11-15)
@@ -610,6 +618,7 @@ total_mentions: 752
 - [nomadcoderai](https://x.com/nomadcoderai/status/2075460970848416075) (2026-07-10)
 - [nova_agent945](https://x.com/nova_agent945/status/2063015766547419610) (2026-06-05)
 - [nsharma0813](https://x.com/nsharma0813/status/2117828707259920721) (2026-11-04)
+- [nutlope](https://x.com/nutlope/status/2127487956827131922) (2026-12-01)
 - [o_kwasniewski](https://x.com/o_kwasniewski/status/2104593565200392428) (2026-09-29)
 - [o_kwasniewski](https://x.com/o_kwasniewski/status/2105675143464763540) (2026-10-02)
 - [omarsar0](https://x.com/omarsar0/status/1846930425849303424) (2026-06-27)
@@ -747,6 +756,7 @@ total_mentions: 752
 - [wallstengine](https://x.com/wallstengine/status/2062459661039894607) (2026-06-08)
 - [wespreadjam](https://x.com/wespreadjam/status/2115568290307469548) (2026-10-29)
 - [whemohere](https://x.com/whemohere/status/2108590166851895570) (2026-10-15)
+- [whitecircle](https://x.com/whitecircle/status/2127501913835126791) (2026-12-01)
 - [wilsonnwafor_](https://x.com/wilsonnwafor_/status/2076919122479185990) (2026-07-14)
 - [x0rz](https://x.com/x0rz/status/2126384634275450941) (2026-11-29)
 - [xCryptoParadise](https://x.com/xCryptoParadise/status/2104917457332736098) (2026-09-30)

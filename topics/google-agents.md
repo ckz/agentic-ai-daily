@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 165
+last_seen: 2026-12-01
+total_mentions: 167
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -80,6 +80,7 @@ total_mentions: 165
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
 - [SaurabhDub28465](https://x.com/SaurabhDub28465/status/2063452536972124604) (2026-06-07)
+- [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
 - [SpaceXAI](https://x.com/SpaceXAI/status/2105744399179383124) (2026-10-02)
 - [TCibelle](https://x.com/TCibelle/status/2123277236044546402) (2026-11-19)
 - [ThomasOrTK](https://x.com/ThomasOrTK/status/2072005642727158247) (2026-07-01)
@@ -87,6 +88,7 @@ total_mentions: 165
 - [ZaraAi56190](https://x.com/ZaraAi56190/status/2108372681808924831) (2026-10-11)
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
 - [_avichawla](https://x.com/_avichawla/status/2092688897558089897) (2026-08-30)
+- [_avichawla](https://x.com/_avichawla/status/2126230926518890644) (2026-12-01)
 - [_philschmid](https://x.com/_philschmid/status/2105299152796029055) (2026-10-01)
 - [_philschmid](https://x.com/_philschmid/status/2114773524787187804) (2026-10-27)
 - [ai_for_success](https://x.com/ai_for_success/status/2062984524968218690) (2026-06-08)

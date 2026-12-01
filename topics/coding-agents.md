@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 264
+last_seen: 2026-12-01
+total_mentions: 265
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -169,6 +169,7 @@ total_mentions: 264
 - [finkd](https://x.com/finkd/status/2085080750034940201) (2026-08-06)
 - [firstadopter](https://x.com/firstadopter/status/2110528384807956680) (2026-10-15)
 - [flxrnc](https://x.com/flxrnc/status/2123392905934999811) (2026-11-20)
+- [flxrnc](https://x.com/flxrnc/status/2125681086722097551) (2026-12-01)
 - [ginacostag_](https://x.com/ginacostag_/status/2107123580672541113) (2026-10-12)
 - [gippp69](https://x.com/gippp69/status/2088943002467115352) (2026-08-17)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2124496621677277492) (2026-11-24)

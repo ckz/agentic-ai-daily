@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-11-30
-total_mentions: 993
+last_seen: 2026-12-01
+total_mentions: 1002
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -15,6 +15,7 @@ total_mentions: 993
 - [0x_rody](https://x.com/0x_rody/status/2102403963865759871) (2026-09-24)
 - [0x_rody](https://x.com/0x_rody/status/2106413848982880695) (2026-10-04)
 - [0x_zoda](https://x.com/0x_zoda/status/2111666133845594507) (2026-10-18)
+- [0xkryzer](https://x.com/0xkryzer/status/2126075539861434858) (2026-12-01)
 - [0xmarginman](https://x.com/0xmarginman/status/2093147453058863316) (2026-08-30)
 - [0xvietnguyen](https://x.com/0xvietnguyen/status/2088504476865081410) (2026-08-21)
 - [16vchq](https://x.com/16vchq/status/2109872657021952438) (2026-10-13)
@@ -187,6 +188,7 @@ total_mentions: 993
 - [IREN_Ltd](https://x.com/IREN_Ltd/status/2079162785804812622) (2026-07-26)
 - [IVANKA___Q](https://x.com/IVANKA___Q/status/2104008968582422591) (2026-10-04)
 - [InTheAssembly](https://x.com/InTheAssembly/status/2073857255099773185) (2026-07-06)
+- [IndianAppGuy](https://x.com/IndianAppGuy/status/2125439676945182863) (2026-12-01)
 - [InsiderWire](https://x.com/InsiderWire/status/2105514967009210747) (2026-10-01)
 - [InstantFunding_](https://x.com/InstantFunding_/status/2125986706520178914) (2026-11-27)
 - [IntCyberDigest](https://x.com/IntCyberDigest/status/2075516156161536088) (2026-07-13)
@@ -239,6 +241,7 @@ total_mentions: 993
 - [Miracle_NNnn](https://x.com/Miracle_NNnn/status/2113140729933422877) (2026-10-22)
 - [Miracle_NNnn](https://x.com/Miracle_NNnn/status/2116775460193345743) (2026-11-01)
 - [Miracle_NNnn](https://x.com/Miracle_NNnn/status/2121130380434591984) (2026-11-14)
+- [MitcheIl](https://x.com/MitcheIl/status/2125622539493753280) (2026-12-01)
 - [ModestMitkus](https://x.com/ModestMitkus/status/2111825601401405468) (2026-10-19)
 - [Mohansinha](https://x.com/Mohansinha/status/2079629691494060368) (2026-07-24)
 - [Mohiniuni](https://x.com/Mohiniuni/status/2124737209022480654) (2026-11-23)
@@ -425,6 +428,7 @@ total_mentions: 993
 - [alexmashrabov](https://x.com/alexmashrabov/status/2103239620532351295) (2026-09-30)
 - [alexsaraki](https://x.com/alexsaraki/status/2113671979081572512) (2026-10-25)
 - [alexwtlf](https://x.com/alexwtlf/status/2088666562580328570) (2026-08-22)
+- [alimwtf](https://x.com/alimwtf/status/2127432469834047959) (2026-12-01)
 - [ama_protocol](https://x.com/ama_protocol/status/2108893709945483531) (2026-10-11)
 - [amaashvi](https://x.com/amaashvi/status/2126606087751418086) (2026-11-29)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2074651564136894627) (2026-07-08)
@@ -505,6 +509,7 @@ total_mentions: 993
 - [cfaprenault](https://x.com/cfaprenault/status/2092667736711180300) (2026-08-27)
 - [chamath](https://x.com/chamath/status/2071571183665881515) (2026-07-01)
 - [chamath](https://x.com/chamath/status/2083463694931902561) (2026-08-14)
+- [chandrarsrikant](https://x.com/chandrarsrikant/status/2126951540309307528) (2026-12-01)
 - [charliejhills](https://x.com/charliejhills/status/2101957500669169711) (2026-09-22)
 - [charliermarsh](https://x.com/charliermarsh/status/2090924566923067490) (2026-08-22)
 - [chasewoolard](https://x.com/chasewoolard/status/2099676141854589366) (2026-09-15)
@@ -650,6 +655,7 @@ total_mentions: 993
 - [iamlukethedev](https://x.com/iamlukethedev/status/2121567368677818682) (2026-11-16)
 - [ianwong_](https://x.com/ianwong_/status/2098106891737977191) (2026-09-12)
 - [ibab](https://x.com/ibab/status/2087145290671468569) (2026-08-12)
+- [immortalhowwl](https://x.com/immortalhowwl/status/2127397566945923220) (2026-12-01)
 - [inter_link](https://x.com/inter_link/status/2081053524134125832) (2026-07-29)
 - [ionleu](https://x.com/ionleu/status/2115888399819403524) (2026-10-30)
 - [irabukht](https://x.com/irabukht/status/2092743370804171081) (2026-08-28)
@@ -918,6 +924,7 @@ total_mentions: 993
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2109690568590635440) (2026-10-15)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2116478856320159910) (2026-11-06)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2127326779731763377) (2026-12-01)
 - [swerikcodes](https://x.com/swerikcodes/status/2120607221860245678) (2026-11-18)
 - [swyx](https://x.com/swyx/status/2122746401482592549) (2026-11-19)
 - [synapz_group](https://x.com/synapz_group/status/2075492590288351469) (2026-07-11)
@@ -931,6 +938,7 @@ total_mentions: 993
 - [theAIsailor](https://x.com/theAIsailor/status/1801356656149737606) (2026-07-10)
 - [theaiportfolios](https://x.com/theaiportfolios/status/2074195013257273580) (2026-07-13)
 - [thechangj](https://x.com/thechangj/status/2109755308528762896) (2026-10-13)
+- [thejessezhang](https://x.com/thejessezhang/status/2127522298920046753) (2026-12-01)
 - [thejustinguo](https://x.com/thejustinguo/status/2091322374327251027) (2026-08-23)
 - [thejustinwelsh](https://x.com/thejustinwelsh/status/2107078882843054454) (2026-10-08)
 - [themacliu](https://x.com/themacliu/status/2105689445626478871) (2026-10-02)
@@ -980,6 +988,7 @@ total_mentions: 993
 - [wonderful_ai](https://x.com/wonderful_ai/status/2095125312929464388) (2026-09-03)
 - [x_belous](https://x.com/x_belous/status/2098161848482697302) (2026-09-11)
 - [xandurglar](https://x.com/xandurglar/status/2070179038417821777) (2026-06-29)
+- [xazaans](https://x.com/xazaans/status/2127590779690549759) (2026-12-01)
 - [xerocooleth](https://x.com/xerocooleth/status/2110475858209321367) (2026-10-15)
 - [yamanzdh](https://x.com/yamanzdh/status/2093504999158600161) (2026-08-30)
 - [ycombinator](https://x.com/ycombinator/status/2062202902543016140) (2026-06-05)
