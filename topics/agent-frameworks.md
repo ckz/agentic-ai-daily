@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 762
+last_seen: 2026-12-02
+total_mentions: 765
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -605,6 +605,7 @@ total_mentions: 762
 - [mentalium_](https://x.com/mentalium_/status/2110382934720929967) (2026-10-18)
 - [mentalium_](https://x.com/mentalium_/status/2118723483286778349) (2026-11-09)
 - [mentalium_](https://x.com/mentalium_/status/2126386656928571720) (2026-11-28)
+- [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [michealsathiya](https://x.com/michealsathiya/status/2120344258486178043) (2026-11-11)
 - [michyexe](https://x.com/michyexe/status/2000613204116844826) (2026-06-15)
 - [mihail_eric](https://x.com/mihail_eric/status/2126064875474685978) (2026-11-27)
@@ -726,6 +727,7 @@ total_mentions: 762
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2107169457365725616) (2026-10-06)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2112926633594364248) (2026-10-23)
 - [themahmud5](https://x.com/themahmud5/status/2104070146709168142) (2026-09-27)
+- [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
 - [thomasgauvin](https://x.com/thomasgauvin/status/2062512156076048447) (2026-06-06)
 - [thorstenball](https://x.com/thorstenball/status/2113480441537995037) (2026-10-24)
 - [threerouter](https://x.com/threerouter/status/2112438675136983275) (2026-10-20)
@@ -740,6 +742,7 @@ total_mentions: 762
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
+- [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
 - [tylerlum23](https://x.com/tylerlum23/status/2120278890870718714) (2026-11-11)
 - [uaghazadae](https://x.com/uaghazadae/status/2087580062593823004) (2026-08-13)
 - [uiuxshasankodas](https://x.com/uiuxshasankodas/status/2087148581899870551) (2026-08-13)

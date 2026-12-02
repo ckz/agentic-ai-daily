@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 265
+last_seen: 2026-12-02
+total_mentions: 267
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -144,6 +144,7 @@ total_mentions: 265
 - [creativedash](https://x.com/creativedash/status/2117800127675109468) (2026-11-04)
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/2038666497254433045) (2026-10-08)
 - [csaba_kissi](https://x.com/csaba_kissi/status/2097206925264118197) (2026-09-12)
+- [csaba_kissi](https://x.com/csaba_kissi/status/2125504364697747638) (2026-12-02)
 - [ctatedev](https://x.com/ctatedev/status/2116323148706771302) (2026-10-31)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2071058754905481234) (2026-06-28)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2071817627484250139) (2026-06-30)
@@ -206,6 +207,7 @@ total_mentions: 265
 - [mattpocockuk](https://x.com/mattpocockuk/status/2064663221718425660) (2026-06-11)
 - [mattpocockuk](https://x.com/mattpocockuk/status/2089701313676284316) (2026-09-23)
 - [mattyp](https://x.com/mattyp/status/2120953404310913453) (2026-11-16)
+- [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [mfishbein](https://x.com/mfishbein/status/2081031938228232360) (2026-07-27)
 - [mihail_eric](https://x.com/mihail_eric/status/2095166860740174273) (2026-09-03)
 - [mikeldking](https://x.com/mikeldking/status/2076724129185866076) (2026-07-14)

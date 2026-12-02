@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 437
+last_seen: 2026-12-02
+total_mentions: 445
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -30,6 +30,8 @@ total_mentions: 437
 - [AISystems_hq](https://x.com/AISystems_hq/status/2117973401264652324) (2026-11-06)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2095414392557068291) (2026-09-04)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2127921472115294230) (2026-12-02)
 - [AdelDeveloperX](https://x.com/AdelDeveloperX/status/2074195359199375745) (2026-07-07)
 - [AiForAmericans](https://x.com/AiForAmericans/status/2102751457279918346) (2026-09-25)
 - [AleksDoesCode](https://x.com/AleksDoesCode/status/2100500636940849250) (2026-09-20)
@@ -226,6 +228,7 @@ total_mentions: 437
 - [carverfomo](https://x.com/carverfomo/status/2064338010242490662) (2026-06-10)
 - [celineodier](https://x.com/celineodier/status/2094079187904610504) (2026-09-01)
 - [ch3nweiii](https://x.com/ch3nweiii/status/2117706928474161301) (2026-11-04)
+- [ch3nweiii](https://x.com/ch3nweiii/status/2125637262427697548) (2026-12-02)
 - [chasen_liao](https://x.com/chasen_liao/status/2111018007434858537) (2026-10-22)
 - [choopyplug1](https://x.com/choopyplug1/status/2114474303190086018) (2026-11-01)
 - [clapilot](https://x.com/clapilot/status/2063509258461642879) (2026-06-07)
@@ -268,6 +271,7 @@ total_mentions: 437
 - [distortgeekin](https://x.com/distortgeekin/status/2123031990622437426) (2026-11-24)
 - [doncoderlione](https://x.com/doncoderlione/status/2112638459089150151) (2026-10-21)
 - [dotey](https://x.com/dotey/status/2115667965328977920) (2026-10-29)
+- [double_burger_2](https://x.com/double_burger_2/status/2127367679514394754) (2026-12-02)
 - [doublenickk](https://x.com/doublenickk/status/2111836581929631794) (2026-10-22)
 - [dr_cintas](https://x.com/dr_cintas/status/2072714904650359130) (2026-07-03)
 - [dr_cintas](https://x.com/dr_cintas/status/2077450639068553433) (2026-07-16)
@@ -338,6 +342,7 @@ total_mentions: 437
 - [marfinxx](https://x.com/marfinxx/status/2114343835031441771) (2026-10-27)
 - [markgurman](https://x.com/markgurman/status/2123534050585460964) (2026-11-20)
 - [marvinmary99](https://x.com/marvinmary99/status/2124696879107817946) (2026-11-23)
+- [marvinmary99](https://x.com/marvinmary99/status/2126003863245435241) (2026-12-02)
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [matei_zaharia](https://x.com/matei_zaharia/status/2065827057624605146) (2026-06-14)
 - [mika_systems](https://x.com/mika_systems/status/2119080680021692927) (2026-11-08)
@@ -368,6 +373,7 @@ total_mentions: 437
 - [polydao](https://x.com/polydao/status/2104090661041369397) (2026-09-28)
 - [praveenTweets](https://x.com/praveenTweets/status/2125354369281618007) (2026-11-25)
 - [quadcode_ai](https://x.com/quadcode_ai/status/2123673923518882238) (2026-11-25)
+- [quantumaix8](https://x.com/quantumaix8/status/2127560849611182575) (2026-12-02)
 - [quinn_leng](https://x.com/quinn_leng/status/2110036327286886731) (2026-10-14)
 - [rakib_hossen_ai](https://x.com/rakib_hossen_ai/status/2113385135869735176) (2026-10-24)
 - [rawsalerts](https://x.com/rawsalerts/status/2048894059305975885) (2026-06-07)
@@ -380,6 +386,7 @@ total_mentions: 437
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2092970481423192328) (2026-09-03)
 - [rvaniaaaa](https://x.com/rvaniaaaa/status/2111904670226563170) (2026-10-20)
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)
+- [s_mohinii](https://x.com/s_mohinii/status/2127938128698909022) (2026-12-02)
 - [sairahul1](https://x.com/sairahul1/status/2072391955544412595) (2026-07-03)
 - [sairahul1](https://x.com/sairahul1/status/2077326742218539296) (2026-07-18)
 - [sairahul1](https://x.com/sairahul1/status/2090807997253726488) (2026-08-22)
@@ -414,6 +421,7 @@ total_mentions: 437
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2122398294152212851) (2026-11-20)
 - [thinking_slow](https://x.com/thinking_slow/status/2063989600729604310) (2026-06-10)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2081680037544427793) (2026-07-28)
+- [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
 - [timsneath](https://x.com/timsneath/status/2072479088661651612) (2026-07-02)
 - [tobiadonadon_](https://x.com/tobiadonadon_/status/2122454923103305879) (2026-11-17)
 - [tom_doerr](https://x.com/tom_doerr/status/2121471758234501493) (2026-11-14)

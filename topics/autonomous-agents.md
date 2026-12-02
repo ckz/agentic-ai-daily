@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 1890
+last_seen: 2026-12-02
+total_mentions: 1906
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -135,6 +135,8 @@ total_mentions: 1890
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2119699984941768960) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2122155151511437784) (2026-11-18)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2127921472115294230) (2026-12-02)
 - [ActionModelAI](https://x.com/ActionModelAI/status/2107492691420266808) (2026-10-07)
 - [AdamTornhill](https://x.com/AdamTornhill/status/2097973404179583225) (2026-09-12)
 - [AdegbolaJoshua8](https://x.com/AdegbolaJoshua8/status/2127658287650787798) (2026-12-01)
@@ -470,6 +472,7 @@ total_mentions: 1890
 - [HeyShobhan](https://x.com/HeyShobhan/status/2107810215680987529) (2026-10-11)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2122995323161493820) (2026-11-19)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2123655270899531794) (2026-11-20)
+- [HeyShobhan](https://x.com/HeyShobhan/status/2128008684030828664) (2026-12-02)
 - [Hey_Scarlett5](https://x.com/Hey_Scarlett5/status/2122347455572505067) (2026-11-17)
 - [HoodieFade_](https://x.com/HoodieFade_/status/2112634990542692708) (2026-10-25)
 - [HoodieFade_](https://x.com/HoodieFade_/status/2119824593753956844) (2026-11-10)
@@ -520,6 +523,7 @@ total_mentions: 1890
 - [KarineRangel7](https://x.com/KarineRangel7/status/2063810800587018439) (2026-06-08)
 - [KaveraMolt](https://x.com/KaveraMolt/status/2066029700875739345) (2026-06-14)
 - [Kavya_learns](https://x.com/Kavya_learns/status/2090383561635639754) (2026-08-21)
+- [Kenz_1604](https://x.com/Kenz_1604/status/2127968186360561891) (2026-12-02)
 - [KhushiPatil25](https://x.com/KhushiPatil25/status/2068311907925430767) (2026-06-21)
 - [Kiiiiira777](https://x.com/Kiiiiira777/status/2118759929947328571) (2026-11-07)
 - [Kimi_Moonshot](https://x.com/Kimi_Moonshot/status/2081762978391843020) (2026-07-29)
@@ -999,6 +1003,7 @@ total_mentions: 1890
 - [alexhalescoder](https://x.com/alexhalescoder/status/2110927990364438782) (2026-10-17)
 - [alexolegimas](https://x.com/alexolegimas/status/2115822019518370172) (2026-11-02)
 - [alexxubyte](https://x.com/alexxubyte/status/2076693603439817057) (2026-07-14)
+- [alibaba_cloud](https://x.com/alibaba_cloud/status/2123422481856033012) (2026-12-02)
 - [allen_lattimer](https://x.com/allen_lattimer/status/2095534151810338990) (2026-09-10)
 - [allen_lattimer](https://x.com/allen_lattimer/status/2098802988722815384) (2026-09-13)
 - [allen_lattimer](https://x.com/allen_lattimer/status/2102788618637226032) (2026-09-25)
@@ -1106,6 +1111,7 @@ total_mentions: 1890
 - [cecond_thoughts](https://x.com/cecond_thoughts/status/2072192741715443916) (2026-07-01)
 - [cerebras](https://x.com/cerebras/status/2080349251318530263) (2026-07-24)
 - [cfm_sol](https://x.com/cfm_sol/status/2098241212914565322) (2026-09-11)
+- [ch3nweiii](https://x.com/ch3nweiii/status/2125637262427697548) (2026-12-02)
 - [championswimmer](https://x.com/championswimmer/status/2084357787274891502) (2026-08-09)
 - [championswimmer](https://x.com/championswimmer/status/2087636883350122842) (2026-08-16)
 - [chandan1_](https://x.com/chandan1_/status/1874874423062278335) (2026-07-10)
@@ -1287,6 +1293,9 @@ total_mentions: 1890
 - [finkd](https://x.com/finkd/status/2075218444056707458) (2026-07-11)
 - [firstadopter](https://x.com/firstadopter/status/2110528384807956680) (2026-10-15)
 - [fishkiller](https://x.com/fishkiller/status/2090257850635596126) (2026-08-20)
+- [flock_io](https://x.com/flock_io/status/2029341320133919203) (2026-12-02)
+- [flock_io](https://x.com/flock_io/status/2095810360343503060) (2026-12-02)
+- [flock_io](https://x.com/flock_io/status/2103389702573502800) (2026-12-02)
 - [francescoX222](https://x.com/francescoX222/status/2104870718408184121) (2026-09-30)
 - [francescoswiss](https://x.com/francescoswiss/status/2085369251372658880) (2026-08-08)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2076517228267155961) (2026-07-13)
@@ -1489,6 +1498,7 @@ total_mentions: 1890
 - [markgurman](https://x.com/markgurman/status/2123534050585460964) (2026-11-20)
 - [marryevan999](https://x.com/marryevan999/status/2077795286332952816) (2026-07-18)
 - [marvinmary99](https://x.com/marvinmary99/status/2124696879107817946) (2026-11-23)
+- [marvinmary99](https://x.com/marvinmary99/status/2126003863245435241) (2026-12-02)
 - [mattyp](https://x.com/mattyp/status/2127121135586382159) (2026-11-30)
 - [maverickecom](https://x.com/maverickecom/status/2065145012065599749) (2026-06-13)
 - [maxescu](https://x.com/maxescu/status/2087195649561317511) (2026-08-13)
@@ -1500,6 +1510,7 @@ total_mentions: 1890
 - [mentalium_](https://x.com/mentalium_/status/2118723483286778349) (2026-11-09)
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
 - [mentalium_](https://x.com/mentalium_/status/2127030382339952727) (2026-12-01)
+- [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [merill](https://x.com/merill/status/2081882573551399136) (2026-08-01)
 - [meta_alchemist](https://x.com/meta_alchemist/status/2086949064177037782) (2026-08-11)
 - [michaeljburry](https://x.com/michaeljburry/status/2075836197230813517) (2026-07-11)
@@ -1617,6 +1628,7 @@ total_mentions: 1890
 - [promptparag](https://x.com/promptparag/status/2064311991842574695) (2026-06-10)
 - [pushmeet](https://x.com/pushmeet/status/2065917699222560928) (2026-06-15)
 - [quantscience_](https://x.com/quantscience_/status/2073741980526313859) (2026-07-06)
+- [quantumaix8](https://x.com/quantumaix8/status/2127560849611182575) (2026-12-02)
 - [radbrowndads](https://x.com/radbrowndads/status/2111822563613790584) (2026-10-24)
 - [rajivayyangar](https://x.com/rajivayyangar/status/2112192667241074976) (2026-10-20)
 - [rakib_hossen_ai](https://x.com/rakib_hossen_ai/status/2113385135869735176) (2026-10-24)
@@ -1798,6 +1810,7 @@ total_mentions: 1890
 - [teddypowday](https://x.com/teddypowday/status/2116226983122420021) (2026-10-31)
 - [teneo_protocol](https://x.com/teneo_protocol/status/2085770833843167351) (2026-08-08)
 - [testingcatalog](https://x.com/testingcatalog/status/2104715471841034537) (2026-09-29)
+- [testingcatalog](https://x.com/testingcatalog/status/2123104328609071560) (2026-12-02)
 - [tetsuoai](https://x.com/tetsuoai/status/2071775282420445427) (2026-06-30)
 - [tetsuoai](https://x.com/tetsuoai/status/2071817609742532884) (2026-06-30)
 - [tetsuoai](https://x.com/tetsuoai/status/2073653059314688465) (2026-07-05)
@@ -1830,6 +1843,7 @@ total_mentions: 1890
 - [tom_doerr](https://x.com/tom_doerr/status/2071321553296412706) (2026-07-01)
 - [tom_doerr](https://x.com/tom_doerr/status/2072500678119817273) (2026-07-07)
 - [tom_doerr](https://x.com/tom_doerr/status/2072636601033715736) (2026-07-08)
+- [tomazstolfa](https://x.com/tomazstolfa/status/2127668000786403724) (2026-12-02)
 - [tomik99](https://x.com/tomik99/status/2090325415038489061) (2026-08-20)
 - [trending_repos](https://x.com/trending_repos/status/2086424362635206986) (2026-08-11)
 - [trevin](https://x.com/trevin/status/2092011026242027644) (2026-08-30)
@@ -1838,6 +1852,7 @@ total_mentions: 1890
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
+- [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
 - [trreo7](https://x.com/trreo7/status/2122342232158277998) (2026-11-22)
 - [trreo7](https://x.com/trreo7/status/2125073055361995137) (2026-11-26)
 - [trythreews](https://x.com/trythreews/status/2075519714890334698) (2026-07-12)
@@ -1878,6 +1893,7 @@ total_mentions: 1890
 - [xiaomovps](https://x.com/xiaomovps/status/2123605050014748713) (2026-11-20)
 - [xiaoying_eth](https://x.com/xiaoying_eth/status/2064183483795460502) (2026-06-10)
 - [xoggai](https://x.com/xoggai/status/2071621434619957408) (2026-06-30)
+- [xxxpizzaboss](https://x.com/xxxpizzaboss/status/2127988023602315672) (2026-12-02)
 - [yabebets](https://x.com/yabebets/status/2109566114426732649) (2026-10-15)
 - [yacineMTB](https://x.com/yacineMTB/status/2083360208403767762) (2026-08-06)
 - [yangcao_](https://x.com/yangcao_/status/2127201017309921384) (2026-11-30)

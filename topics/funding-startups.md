@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 1002
+last_seen: 2026-12-02
+total_mentions: 1010
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -15,6 +15,7 @@ total_mentions: 1002
 - [0x_rody](https://x.com/0x_rody/status/2102403963865759871) (2026-09-24)
 - [0x_rody](https://x.com/0x_rody/status/2106413848982880695) (2026-10-04)
 - [0x_zoda](https://x.com/0x_zoda/status/2111666133845594507) (2026-10-18)
+- [0xgabyy](https://x.com/0xgabyy/status/2128007809241321734) (2026-12-02)
 - [0xkryzer](https://x.com/0xkryzer/status/2126075539861434858) (2026-12-01)
 - [0xmarginman](https://x.com/0xmarginman/status/2093147453058863316) (2026-08-30)
 - [0xvietnguyen](https://x.com/0xvietnguyen/status/2088504476865081410) (2026-08-21)
@@ -73,6 +74,7 @@ total_mentions: 1002
 - [AroraBhavyam](https://x.com/AroraBhavyam/status/2108793649605861426) (2026-10-10)
 - [ArrushAdityadev](https://x.com/ArrushAdityadev/status/2061674017929703768) (2026-06-08)
 - [ArslyTech](https://x.com/ArslyTech/status/2063153998518235584) (2026-06-06)
+- [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2127986314566115655) (2026-12-02)
 - [AscendLaunch](https://x.com/AscendLaunch/status/2112637060364320900) (2026-10-22)
 - [AsteraInstitute](https://x.com/AsteraInstitute/status/2121285945681199241) (2026-11-14)
 - [AtomsNotBits](https://x.com/AtomsNotBits/status/2072429730788413662) (2026-07-02)
@@ -262,6 +264,7 @@ total_mentions: 1002
 - [NizNellie3](https://x.com/NizNellie3/status/2104225696184721618) (2026-10-01)
 - [NousResearch](https://x.com/NousResearch/status/2107874963382538469) (2026-10-08)
 - [OfficialNiya_Ng](https://x.com/OfficialNiya_Ng/status/2090025562467192889) (2026-08-25)
+- [OfirEhrlich](https://x.com/OfirEhrlich/status/2127794757376065934) (2026-12-02)
 - [Okada_DeFi0x](https://x.com/Okada_DeFi0x/status/2070769365763449051) (2026-06-28)
 - [Olataslayer](https://x.com/Olataslayer/status/2101979838294986886) (2026-09-23)
 - [OliverMolander](https://x.com/OliverMolander/status/2118061256217391421) (2026-11-08)
@@ -700,6 +703,7 @@ total_mentions: 1002
 - [kamath_sutra](https://x.com/kamath_sutra/status/2083224374728093907) (2026-08-01)
 - [kapilansh_twt](https://x.com/kapilansh_twt/status/2086328186393247796) (2026-08-09)
 - [kathrynwu1](https://x.com/kathrynwu1/status/2108633616741785725) (2026-10-12)
+- [katibmoe](https://x.com/katibmoe/status/2127825428555428028) (2026-12-02)
 - [kenziyuliu](https://x.com/kenziyuliu/status/2122755334305669625) (2026-11-30)
 - [khemraj57_](https://x.com/khemraj57_/status/2066358919690404087) (2026-06-15)
 - [khodeSL](https://x.com/khodeSL/status/2120435717251781068) (2026-11-12)
@@ -776,6 +780,7 @@ total_mentions: 1002
 - [nc_tea2024](https://x.com/nc_tea2024/status/2106005188091777143) (2026-10-08)
 - [neerajjj6785](https://x.com/neerajjj6785/status/2088897032283181080) (2026-08-17)
 - [nextjs](https://x.com/nextjs/status/2071647669467201657) (2026-07-02)
+- [nguyenvann6_24](https://x.com/nguyenvann6_24/status/2127950027075310063) (2026-12-02)
 - [nick_realm_01](https://x.com/nick_realm_01/status/2110215203506037029) (2026-10-14)
 - [nickshirleyy](https://x.com/nickshirleyy/status/2005557376288784872) (2026-10-16)
 - [nicochristie](https://x.com/nicochristie/status/2093729344871170219) (2026-08-30)
@@ -953,6 +958,7 @@ total_mentions: 1002
 - [ti_morse](https://x.com/ti_morse/status/2081068670478880854) (2026-08-01)
 - [tiovikram](https://x.com/tiovikram/status/2081559019978907975) (2026-07-27)
 - [tomadesanmi](https://x.com/tomadesanmi/status/2115443106787336423) (2026-10-29)
+- [tomazstolfa](https://x.com/tomazstolfa/status/2127668000786403724) (2026-12-02)
 - [tradeifyforex](https://x.com/tradeifyforex/status/2103469713619648770) (2026-09-30)
 - [trajektoriePL](https://x.com/trajektoriePL/status/2088167040175526258) (2026-08-15)
 - [trikcode](https://x.com/trikcode/status/2078755471205253481) (2026-07-20)
@@ -987,9 +993,11 @@ total_mentions: 1002
 - [wizaj](https://x.com/wizaj/status/2109060277371093274) (2026-10-13)
 - [wonderful_ai](https://x.com/wonderful_ai/status/2095125312929464388) (2026-09-03)
 - [x_belous](https://x.com/x_belous/status/2098161848482697302) (2026-09-11)
+- [x_insider4](https://x.com/x_insider4/status/2127855103835271201) (2026-12-02)
 - [xandurglar](https://x.com/xandurglar/status/2070179038417821777) (2026-06-29)
 - [xazaans](https://x.com/xazaans/status/2127590779690549759) (2026-12-01)
 - [xerocooleth](https://x.com/xerocooleth/status/2110475858209321367) (2026-10-15)
+- [xxxpizzaboss](https://x.com/xxxpizzaboss/status/2127988023602315672) (2026-12-02)
 - [yamanzdh](https://x.com/yamanzdh/status/2093504999158600161) (2026-08-30)
 - [ycombinator](https://x.com/ycombinator/status/2062202902543016140) (2026-06-05)
 - [ycombinator](https://x.com/ycombinator/status/2069110874242252853) (2026-06-28)

@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 1484
+last_seen: 2026-12-02
+total_mentions: 1497
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -62,6 +62,8 @@ total_mentions: 1484
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
+- [AbirOnAI](https://x.com/AbirOnAI/status/2127921472115294230) (2026-12-02)
 - [AgenticAIFdn](https://x.com/AgenticAIFdn/status/2077740129284764108) (2026-07-17)
 - [AiAircle34052](https://x.com/AiAircle34052/status/2095375741093572997) (2026-09-03)
 - [Ai_Vaidehi](https://x.com/Ai_Vaidehi/status/2090828742432333970) (2026-08-26)
@@ -259,6 +261,7 @@ total_mentions: 1484
 - [HeyShobhan](https://x.com/HeyShobhan/status/2107810215680987529) (2026-10-11)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2122995323161493820) (2026-11-19)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2123655270899531794) (2026-11-20)
+- [HeyShobhan](https://x.com/HeyShobhan/status/2128008684030828664) (2026-12-02)
 - [Hey_Scarlett5](https://x.com/Hey_Scarlett5/status/2122347455572505067) (2026-11-17)
 - [Hey_karl](https://x.com/Hey_karl/status/2120742712270020841) (2026-11-12)
 - [HoodAI0x](https://x.com/HoodAI0x/status/2079228983309176849) (2026-07-21)
@@ -738,6 +741,7 @@ total_mentions: 1484
 - [cb_doge](https://x.com/cb_doge/status/2095904642668618229) (2026-09-05)
 - [cb_doge](https://x.com/cb_doge/status/2098446690806362589) (2026-09-15)
 - [celineodier](https://x.com/celineodier/status/2094079187904610504) (2026-09-01)
+- [ch3nweiii](https://x.com/ch3nweiii/status/2125637262427697548) (2026-12-02)
 - [chanducore](https://x.com/chanducore/status/2065670751781589413) (2026-06-13)
 - [charliejhills](https://x.com/charliejhills/status/2061702209310761142) (2026-06-06)
 - [charliejhills](https://x.com/charliejhills/status/2076221471375122811) (2026-07-14)
@@ -779,6 +783,7 @@ total_mentions: 1484
 - [creativedash](https://x.com/creativedash/status/2117800127675109468) (2026-11-04)
 - [cryptobuilder_](https://x.com/cryptobuilder_/status/2118380004769980611) (2026-11-06)
 - [cryptobuzzer03](https://x.com/cryptobuzzer03/status/2067855094327001574) (2026-06-19)
+- [csaba_kissi](https://x.com/csaba_kissi/status/2125504364697747638) (2026-12-02)
 - [ctatedev](https://x.com/ctatedev/status/2115835185816289372) (2026-10-31)
 - [cursor_ai](https://x.com/cursor_ai/status/2085464617694777762) (2026-08-07)
 - [customuse](https://x.com/customuse/status/2087961834791858592) (2026-08-14)
@@ -810,6 +815,7 @@ total_mentions: 1484
 - [david263146](https://x.com/david263146/status/2124335988365541690) (2026-11-22)
 - [dawoodkhan254](https://x.com/dawoodkhan254/status/2081031854371819912) (2026-07-26)
 - [de1lymoon](https://x.com/de1lymoon/status/2118347988028346702) (2026-11-06)
+- [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [deanwperkins](https://x.com/deanwperkins/status/2099488798572687489) (2026-09-16)
 - [deanwperkins](https://x.com/deanwperkins/status/2119741991202312662) (2026-11-10)
 - [deanwperkins](https://x.com/deanwperkins/status/2120509133463986668) (2026-11-16)
@@ -1081,6 +1087,7 @@ total_mentions: 1484
 - [marorhab](https://x.com/marorhab/status/2063163950850609431) (2026-06-06)
 - [martinyeza](https://x.com/martinyeza/status/2105388834452132338) (2026-10-07)
 - [marvinmary99](https://x.com/marvinmary99/status/2124696879107817946) (2026-11-23)
+- [marvinmary99](https://x.com/marvinmary99/status/2126003863245435241) (2026-12-02)
 - [masahirochaen](https://x.com/masahirochaen/status/2111939889185107987) (2026-10-19)
 - [mattrothenberg](https://x.com/mattrothenberg/status/2088019847875526913) (2026-08-16)
 - [mattyp](https://x.com/mattyp/status/2120953404310913453) (2026-11-16)
@@ -1097,6 +1104,7 @@ total_mentions: 1484
 - [mentalium_](https://x.com/mentalium_/status/2110382934720929967) (2026-10-18)
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
 - [mentalium_](https://x.com/mentalium_/status/2126386656928571720) (2026-11-28)
+- [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [michaelgold](https://x.com/michaelgold/status/2097072609351405641) (2026-09-11)
 - [michaelgold](https://x.com/michaelgold/status/2098516800107348175) (2026-09-12)
 - [midjourney](https://x.com/midjourney/status/2108717365068509447) (2026-10-10)
@@ -1214,6 +1222,7 @@ total_mentions: 1484
 - [priors_trade](https://x.com/priors_trade/status/2113914433466486996) (2026-10-28)
 - [promptparag](https://x.com/promptparag/status/2064311991842574695) (2026-06-10)
 - [pvergadia](https://x.com/pvergadia/status/2126156378524045372) (2026-11-27)
+- [quantumaix8](https://x.com/quantumaix8/status/2127560849611182575) (2026-12-02)
 - [quipnetwork](https://x.com/quipnetwork/status/2120989605663031685) (2026-11-13)
 - [r_alx_z](https://x.com/r_alx_z/status/2120034468207706181) (2026-11-10)
 - [rauchg](https://x.com/rauchg/status/2096065378598441431) (2026-09-07)
@@ -1288,6 +1297,7 @@ total_mentions: 1484
 - [sean_t_strong](https://x.com/sean_t_strong/status/2120211018295238665) (2026-11-11)
 - [seeconvm](https://x.com/seeconvm/status/2084114434973171763) (2026-08-04)
 - [seeconvm](https://x.com/seeconvm/status/2087453527190745345) (2026-08-13)
+- [shadcn](https://x.com/shadcn/status/2125650883761332700) (2026-12-02)
 - [shannholmberg](https://x.com/shannholmberg/status/2099166725396922524) (2026-09-16)
 - [shao__meng](https://x.com/shao__meng/status/2114164780986679331) (2026-10-27)
 - [shao__meng](https://x.com/shao__meng/status/2115975663148765204) (2026-10-30)
@@ -1392,6 +1402,7 @@ total_mentions: 1484
 - [thinking_slow](https://x.com/thinking_slow/status/2063989600729604310) (2026-06-10)
 - [thirteenua](https://x.com/thirteenua/status/2088201568235491584) (2026-08-15)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2070445026233172314) (2026-06-27)
+- [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
 - [thomasgauvin](https://x.com/thomasgauvin/status/2062512156076048447) (2026-06-06)
 - [thsottiaux](https://x.com/thsottiaux/status/2093801758665715784) (2026-08-30)
 - [thsottiaux](https://x.com/thsottiaux/status/2100645454245720513) (2026-09-19)
@@ -1419,6 +1430,7 @@ total_mentions: 1484
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
+- [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
 - [trq212](https://x.com/trq212/status/2099958388230873165) (2026-09-16)
 - [trreo7](https://x.com/trreo7/status/2122342232158277998) (2026-11-22)
 - [trreo7](https://x.com/trreo7/status/2125073055361995137) (2026-11-26)
@@ -1449,6 +1461,7 @@ total_mentions: 1484
 - [victormustar](https://x.com/victormustar/status/2098439548275409385) (2026-09-14)
 - [viktoroddy](https://x.com/viktoroddy/status/2085737284692041743) (2026-08-08)
 - [viktoroddy](https://x.com/viktoroddy/status/2123457763175268599) (2026-11-22)
+- [viktoroddy](https://x.com/viktoroddy/status/2125553641956462678) (2026-12-02)
 - [vinayjain404](https://x.com/vinayjain404/status/2084326541631099270) (2026-08-04)
 - [vinayjain404](https://x.com/vinayjain404/status/2085046962777121180) (2026-08-06)
 - [virgilxbt](https://x.com/virgilxbt/status/2092605992953332128) (2026-08-27)

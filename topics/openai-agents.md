@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 132
+last_seen: 2026-12-02
+total_mentions: 137
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -67,6 +67,7 @@ total_mentions: 132
 - [TokenGremlin](https://x.com/TokenGremlin/status/2104985693319500226) (2026-10-06)
 - [VaibhavSisinty](https://x.com/VaibhavSisinty/status/2079823267750408589) (2026-07-28)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2082582856182989263) (2026-07-30)
+- [WSJ](https://x.com/WSJ/status/1899517944117203404) (2026-12-02)
 - [WatcherGuru](https://x.com/WatcherGuru/status/2080780405179904206) (2026-07-28)
 - [XQOPTRX](https://x.com/XQOPTRX/status/2098308310143238516) (2026-09-11)
 - [ZaStocks](https://x.com/ZaStocks/status/2101864007338459217) (2026-09-21)
@@ -89,6 +90,7 @@ total_mentions: 132
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/2077467370616967277) (2026-07-20)
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
 - [danikkk_wqs](https://x.com/danikkk_wqs/status/2127081307427459521) (2026-11-30)
+- [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [doodlestein](https://x.com/doodlestein/status/2090862143402860859) (2026-08-22)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)
@@ -121,6 +123,7 @@ total_mentions: 132
 - [pankajkumar_dev](https://x.com/pankajkumar_dev/status/2083391622939815963) (2026-08-01)
 - [petergyang](https://x.com/petergyang/status/2101862331345154469) (2026-09-21)
 - [rchen1386](https://x.com/rchen1386/status/2124465845284008268) (2026-11-23)
+- [rowancheung](https://x.com/rowancheung/status/2127892142786015439) (2026-12-02)
 - [rynorhn](https://x.com/rynorhn/status/2103645298237014334) (2026-09-27)
 - [sairahul1](https://x.com/sairahul1/status/2090807997253726488) (2026-08-22)
 - [sharongoldman](https://x.com/sharongoldman/status/2085121826418831484) (2026-08-07)
@@ -129,10 +132,12 @@ total_mentions: 132
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [testingcatalog](https://x.com/testingcatalog/status/2096949150755471510) (2026-09-08)
 - [testingcatalog](https://x.com/testingcatalog/status/2104715471841034537) (2026-09-29)
+- [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
 - [triptitips](https://x.com/triptitips/status/2101682470655758391) (2026-09-21)
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
+- [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
 - [unusual_whales](https://x.com/unusual_whales/status/2079958900032655634) (2026-07-23)
 - [viticci](https://x.com/viticci/status/2103942910165287369) (2026-09-27)
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)

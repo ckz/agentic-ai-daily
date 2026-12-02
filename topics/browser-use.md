@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-11-30
-total_mentions: 70
+last_seen: 2026-12-02
+total_mentions: 71
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -49,6 +49,7 @@ total_mentions: 70
 - [clapilot](https://x.com/clapilot/status/2063510331716952191) (2026-06-07)
 - [cwmasaki](https://x.com/cwmasaki/status/2088433897445171301) (2026-08-15)
 - [davidmarcus](https://x.com/davidmarcus/status/2103915341751685283) (2026-09-30)
+- [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [deanwperkins](https://x.com/deanwperkins/status/2120509133463986668) (2026-11-16)
 - [eze_is_1](https://x.com/eze_is_1/status/2109850538045264151) (2026-10-20)
 - [garrytan](https://x.com/garrytan/status/2099876434114494962) (2026-09-17)

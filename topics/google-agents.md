@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 167
+last_seen: 2026-12-02
+total_mentions: 169
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -108,6 +108,7 @@ total_mentions: 167
 - [codyschneider](https://x.com/codyschneider/status/2081816893376057413) (2026-07-28)
 - [coreyganim](https://x.com/coreyganim/status/2084312288786276484) (2026-08-04)
 - [danikkk_wqs](https://x.com/danikkk_wqs/status/2119535297541070962) (2026-11-13)
+- [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [dkare1009](https://x.com/dkare1009/status/2112461317965590931) (2026-10-23)
 - [eigenlabs](https://x.com/eigenlabs/status/2062540745601384785) (2026-06-08)
@@ -165,6 +166,7 @@ total_mentions: 167
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
+- [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
 - [trreo7](https://x.com/trreo7/status/2122342232158277998) (2026-11-22)
 - [trreo7](https://x.com/trreo7/status/2125073055361995137) (2026-11-26)
 - [undefinedKi](https://x.com/undefinedKi/status/2070221446786215970) (2026-06-27)

@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-01
-total_mentions: 477
+last_seen: 2026-12-02
+total_mentions: 481
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -363,6 +363,7 @@ total_mentions: 477
 - [maverickecom](https://x.com/maverickecom/status/2065145012065599749) (2026-06-13)
 - [maverickecom](https://x.com/maverickecom/status/2081715179914412252) (2026-07-30)
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
+- [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [michaeljburry](https://x.com/michaeljburry/status/2075836197230813517) (2026-07-11)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2087754775496699923) (2026-08-13)
 - [mirku21](https://x.com/mirku21/status/2103952805715492895) (2026-09-28)
@@ -419,6 +420,7 @@ total_mentions: 477
 - [seeconvm](https://x.com/seeconvm/status/2096406550839537729) (2026-09-07)
 - [seelffff](https://x.com/seelffff/status/2071259582970691661) (2026-06-29)
 - [sentient_agency](https://x.com/sentient_agency/status/2062510703215546623) (2026-06-11)
+- [shadcn](https://x.com/shadcn/status/2125650883761332700) (2026-12-02)
 - [shao__meng](https://x.com/shao__meng/status/2115975663148765204) (2026-10-30)
 - [shedntcare_](https://x.com/shedntcare_/status/2066124333559480395) (2026-06-21)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2110817965658571181) (2026-10-17)
@@ -473,6 +475,8 @@ total_mentions: 477
 - [undefinedKi](https://x.com/undefinedKi/status/2097302662026870996) (2026-09-09)
 - [undefinedKi](https://x.com/undefinedKi/status/2119786452858904989) (2026-11-11)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2088581651332805021) (2026-08-22)
+- [usenaive](https://x.com/usenaive/status/2126925848968331727) (2026-12-02)
+- [usenaive](https://x.com/usenaive/status/2126925849027076313) (2026-12-02)
 - [vincentweisser](https://x.com/vincentweisser/status/2085101151146696820) (2026-08-06)
 - [vincentweisser](https://x.com/vincentweisser/status/2104623970662371472) (2026-10-03)
 - [virtuals_io](https://x.com/virtuals_io/status/1881340149503857151) (2026-06-11)
