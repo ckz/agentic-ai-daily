@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-02
-total_mentions: 765
+last_seen: 2026-12-03
+total_mentions: 773
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -19,6 +19,7 @@ total_mentions: 765
 - [0xPritom](https://x.com/0xPritom/status/2114193806929297550) (2026-10-26)
 - [0xSammy](https://x.com/0xSammy/status/1873182401347846319) (2026-06-06)
 - [0x_aster](https://x.com/0x_aster/status/2106467164408758656) (2026-10-06)
+- [0xintrepid__](https://x.com/0xintrepid__/status/2128354693004894218) (2026-12-03)
 - [0xopencitizen](https://x.com/0xopencitizen/status/2121490191907000707) (2026-11-14)
 - [51bodila](https://x.com/51bodila/status/2126442784148337083) (2026-11-28)
 - [5eniorDeveloper](https://x.com/5eniorDeveloper/status/2097029277434757251) (2026-09-08)
@@ -36,6 +37,7 @@ total_mentions: 765
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2107745162344734922) (2026-10-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)
 - [AaronxShepherd](https://x.com/AaronxShepherd/status/2103922782400590334) (2026-09-27)
 - [AdegbolaJoshua8](https://x.com/AdegbolaJoshua8/status/2127658287650787798) (2026-12-01)
@@ -240,6 +242,7 @@ total_mentions: 765
 - [LunarResearcher](https://x.com/LunarResearcher/status/2120864524286726539) (2026-11-13)
 - [LuxTomX](https://x.com/LuxTomX/status/2121875429023977734) (2026-11-15)
 - [MAXdeg0](https://x.com/MAXdeg0/status/2092142425879855254) (2026-08-28)
+- [MaartenGr](https://x.com/MaartenGr/status/2127442346551791642) (2026-12-03)
 - [Mafiabd69](https://x.com/Mafiabd69/status/2123672693736341743) (2026-11-20)
 - [MarcoSalzmann80](https://x.com/MarcoSalzmann80/status/2104518722400522384) (2026-11-04)
 - [MarcoSalzmann80](https://x.com/MarcoSalzmann80/status/2111738172015046745) (2026-10-24)
@@ -371,6 +374,7 @@ total_mentions: 765
 - [Ziven_Coder](https://x.com/Ziven_Coder/status/2113088158904840515) (2026-10-22)
 - [_LuoFuli](https://x.com/_LuoFuli/status/2102162926802968749) (2026-09-25)
 - [_aj](https://x.com/_aj/status/2120235515828183083) (2026-11-13)
+- [_aj](https://x.com/_aj/status/2128189133357007234) (2026-12-03)
 - [_akhaliq](https://x.com/_akhaliq/status/2072347990337954042) (2026-07-03)
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
 - [_avichawla](https://x.com/_avichawla/status/2076952441728459082) (2026-07-15)
@@ -451,6 +455,7 @@ total_mentions: 765
 - [businessbarista](https://x.com/businessbarista/status/2120572730554671453) (2026-11-12)
 - [capttaco](https://x.com/capttaco/status/2118001155842449602) (2026-11-05)
 - [carm1nee](https://x.com/carm1nee/status/2115936358003052667) (2026-11-02)
+- [carm1nee](https://x.com/carm1nee/status/2126091144488431826) (2026-12-03)
 - [cb_doge](https://x.com/cb_doge/status/2076291436283396496) (2026-07-18)
 - [chandan1_](https://x.com/chandan1_/status/1874874423062278335) (2026-07-10)
 - [charliejhills](https://x.com/charliejhills/status/2098351074755457321) (2026-09-17)
@@ -585,6 +590,7 @@ total_mentions: 765
 - [lennysan](https://x.com/lennysan/status/2114747753968644359) (2026-10-27)
 - [leopardracer](https://x.com/leopardracer/status/2074442479739318455) (2026-07-09)
 - [lqg_togo](https://x.com/lqg_togo/status/2113510660407804034) (2026-10-23)
+- [ludoonchart](https://x.com/ludoonchart/status/2127173334777622752) (2026-12-03)
 - [maestrooth](https://x.com/maestrooth/status/2117321301761110314) (2026-11-04)
 - [maestrooth](https://x.com/maestrooth/status/2126325340608102797) (2026-11-28)
 - [manthanguptaa](https://x.com/manthanguptaa/status/2084895891559981558) (2026-08-12)
@@ -656,6 +662,7 @@ total_mentions: 765
 - [rseroter](https://x.com/rseroter/status/2118391337213161746) (2026-11-06)
 - [rustaceans_rs](https://x.com/rustaceans_rs/status/2095655918956372209) (2026-09-08)
 - [rvaniaaaa](https://x.com/rvaniaaaa/status/2121333850819407969) (2026-11-16)
+- [rvaniaaaa](https://x.com/rvaniaaaa/status/2127740716407243157) (2026-12-03)
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)
 - [s4yonnara](https://x.com/s4yonnara/status/2116286728872792488) (2026-11-04)
 - [s4yonnara](https://x.com/s4yonnara/status/2116992286764790064) (2026-11-02)
@@ -667,6 +674,7 @@ total_mentions: 765
 - [sairahul1](https://x.com/sairahul1/status/2083882252619092334) (2026-08-04)
 - [sairahul1](https://x.com/sairahul1/status/2084557703226036536) (2026-08-05)
 - [sajidnahvi](https://x.com/sajidnahvi/status/2124739726984769832) (2026-11-23)
+- [sakhil_ai](https://x.com/sakhil_ai/status/2062362843526389942) (2026-12-03)
 - [salesforce](https://x.com/salesforce/status/2066491445586858173) (2026-06-28)
 - [salesforce](https://x.com/salesforce/status/2098034380912365589) (2026-09-11)
 - [sandy4kad](https://x.com/sandy4kad/status/2074948658953593102) (2026-07-09)

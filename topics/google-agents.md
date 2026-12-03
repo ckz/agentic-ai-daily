@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-02
-total_mentions: 169
+last_seen: 2026-12-03
+total_mentions: 174
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -20,6 +20,7 @@ total_mentions: 169
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2117150813403730105) (2026-11-03)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2119777775095869557) (2026-11-11)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2125571869483110638) (2026-11-26)
+- [AlexRiad84837](https://x.com/AlexRiad84837/status/2128387254670557437) (2026-12-03)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2070541643518775354) (2026-06-27)
 - [Arcane_Aii](https://x.com/Arcane_Aii/status/2064316482071171261) (2026-06-11)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2076747075036045645) (2026-07-14)
@@ -104,6 +105,7 @@ total_mentions: 169
 - [arena](https://x.com/arena/status/2123169189397709174) (2026-11-19)
 - [aslater](https://x.com/aslater/status/2101045956695449691) (2026-09-22)
 - [beamnxw](https://x.com/beamnxw/status/2084288199237517417) (2026-08-05)
+- [carm1nee](https://x.com/carm1nee/status/2126091144488431826) (2026-12-03)
 - [codewithimanshu](https://x.com/codewithimanshu/status/2117795556500394210) (2026-11-09)
 - [codyschneider](https://x.com/codyschneider/status/2081816893376057413) (2026-07-28)
 - [coreyganim](https://x.com/coreyganim/status/2084312288786276484) (2026-08-04)
@@ -135,6 +137,7 @@ total_mentions: 169
 - [hot_town](https://x.com/hot_town/status/2084999228439376119) (2026-08-06)
 - [huxlab](https://x.com/huxlab/status/2089564429054554267) (2026-08-19)
 - [iiiichigo_chan](https://x.com/iiiichigo_chan/status/2097752959526330501) (2026-09-10)
+- [imsanzida](https://x.com/imsanzida/status/2128088181379838121) (2026-12-03)
 - [jnagal](https://x.com/jnagal/status/2113347021616943202) (2026-10-23)
 - [karpathy](https://x.com/karpathy/status/2109361546505966046) (2026-10-13)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
@@ -151,6 +154,8 @@ total_mentions: 169
 - [quinn_leng](https://x.com/quinn_leng/status/2110036327286886731) (2026-10-14)
 - [res1dualedge](https://x.com/res1dualedge/status/2102492495674221032) (2026-09-24)
 - [res1dualedge](https://x.com/res1dualedge/status/2103237038778835331) (2026-09-26)
+- [rosemoni18](https://x.com/rosemoni18/status/2126452169406845249) (2026-12-03)
+- [rvaniaaaa](https://x.com/rvaniaaaa/status/2127740716407243157) (2026-12-03)
 - [ryouxbt](https://x.com/ryouxbt/status/2115111318541783228) (2026-10-31)
 - [sairahul1](https://x.com/sairahul1/status/2084557703226036536) (2026-08-05)
 - [sandy4kad](https://x.com/sandy4kad/status/2074948658953593102) (2026-07-09)

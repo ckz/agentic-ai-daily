@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-02
-total_mentions: 445
+last_seen: 2026-12-03
+total_mentions: 449
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -231,6 +231,7 @@ total_mentions: 445
 - [ch3nweiii](https://x.com/ch3nweiii/status/2125637262427697548) (2026-12-02)
 - [chasen_liao](https://x.com/chasen_liao/status/2111018007434858537) (2026-10-22)
 - [choopyplug1](https://x.com/choopyplug1/status/2114474303190086018) (2026-11-01)
+- [chrisbeetweets](https://x.com/chrisbeetweets/status/2128188215253487973) (2026-12-03)
 - [clapilot](https://x.com/clapilot/status/2063509258461642879) (2026-06-07)
 - [clapilot](https://x.com/clapilot/status/2063510331716952191) (2026-06-07)
 - [claudeai](https://x.com/claudeai/status/2107574195978641911) (2026-10-08)
@@ -296,6 +297,7 @@ total_mentions: 445
 - [gregisenberg](https://x.com/gregisenberg/status/2086534549341610457) (2026-08-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2088988857417044432) (2026-08-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2099202686377742576) (2026-09-15)
+- [guikyoki](https://x.com/guikyoki/status/2128252325185937858) (2026-12-03)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hany99dev](https://x.com/hany99dev/status/2117679730594119745) (2026-11-04)
 - [harris_p10](https://x.com/harris_p10/status/2127081884102574530) (2026-11-30)
@@ -367,6 +369,7 @@ total_mentions: 445
 - [om_patel5](https://x.com/om_patel5/status/2099683744781111419) (2026-09-17)
 - [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
+- [phyre_0x](https://x.com/phyre_0x/status/2127993089465696562) (2026-12-03)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
 - [polydao](https://x.com/polydao/status/2088516287098159531) (2026-08-21)
 - [polydao](https://x.com/polydao/status/2097642088506487020) (2026-09-10)
@@ -374,6 +377,7 @@ total_mentions: 445
 - [praveenTweets](https://x.com/praveenTweets/status/2125354369281618007) (2026-11-25)
 - [quadcode_ai](https://x.com/quadcode_ai/status/2123673923518882238) (2026-11-25)
 - [quantumaix8](https://x.com/quantumaix8/status/2127560849611182575) (2026-12-02)
+- [quantumaix8](https://x.com/quantumaix8/status/2128254657630031956) (2026-12-03)
 - [quinn_leng](https://x.com/quinn_leng/status/2110036327286886731) (2026-10-14)
 - [rakib_hossen_ai](https://x.com/rakib_hossen_ai/status/2113385135869735176) (2026-10-24)
 - [rawsalerts](https://x.com/rawsalerts/status/2048894059305975885) (2026-06-07)

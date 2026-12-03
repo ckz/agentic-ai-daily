@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-02
-total_mentions: 1010
+last_seen: 2026-12-03
+total_mentions: 1018
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -44,6 +44,7 @@ total_mentions: 1010
 - [AIwithSajid](https://x.com/AIwithSajid/status/2108742053710762420) (2026-10-10)
 - [AOC](https://x.com/AOC/status/1145766311794040834) (2026-10-01)
 - [AOC](https://x.com/AOC/status/1310384989524185093) (2026-10-01)
+- [AaronLCannon](https://x.com/AaronLCannon/status/2128170428447494324) (2026-12-03)
 - [AbdulElSayed](https://x.com/AbdulElSayed/status/2105317680643182735) (2026-10-01)
 - [AbdullahMashat](https://x.com/AbdullahMashat/status/2110993741100036220) (2026-10-16)
 - [AdityaShipsHQ](https://x.com/AdityaShipsHQ/status/2107796573552062478) (2026-10-09)
@@ -52,6 +53,7 @@ total_mentions: 1010
 - [AggrNews](https://x.com/AggrNews/status/2110911030905692537) (2026-10-16)
 - [AiEvolutio58513](https://x.com/AiEvolutio58513/status/2107471089215721965) (2026-10-11)
 - [Alan_Earn](https://x.com/Alan_Earn/status/2063516737908457584) (2026-06-07)
+- [AlecInRealTime](https://x.com/AlecInRealTime/status/2128196446528954854) (2026-12-03)
 - [AlexMasonCrypto](https://x.com/AlexMasonCrypto/status/2090133773081854263) (2026-08-22)
 - [Alexkphillips](https://x.com/Alexkphillips/status/2099142554407051336) (2026-09-14)
 - [AlfiFromToasty](https://x.com/AlfiFromToasty/status/2111438352214086019) (2026-10-18)
@@ -86,6 +88,7 @@ total_mentions: 1010
 - [Axel_bitblaze69](https://x.com/Axel_bitblaze69/status/2078578545429991768) (2026-07-24)
 - [BarabiloT](https://x.com/BarabiloT/status/2102262834444882342) (2026-10-20)
 - [BarbaraPocock](https://x.com/BarbaraPocock/status/2110115000732074339) (2026-10-14)
+- [BenSyne](https://x.com/BenSyne/status/2128351213095702824) (2026-12-03)
 - [BenjaminPopp4](https://x.com/BenjaminPopp4/status/2123297684014481621) (2026-11-19)
 - [BensonRubby](https://x.com/BensonRubby/status/2122151705282486618) (2026-11-17)
 - [BernieSanders](https://x.com/BernieSanders/status/2080047245433438469) (2026-07-26)
@@ -200,6 +203,7 @@ total_mentions: 1010
 - [Jacobsklug](https://x.com/Jacobsklug/status/2104914597606273395) (2026-10-06)
 - [JakaBavdek](https://x.com/JakaBavdek/status/2126412964517544177) (2026-11-28)
 - [JasonL_Capital](https://x.com/JasonL_Capital/status/2082434168235954267) (2026-08-05)
+- [Jason](https://x.com/Jason/status/2128199579451474308) (2026-12-03)
 - [JensenHuang](https://x.com/JensenHuang/status/2095482647355244762) (2026-09-05)
 - [JeremyHornHQ](https://x.com/JeremyHornHQ/status/2123146770029117766) (2026-11-20)
 - [JonathanGeige18](https://x.com/JonathanGeige18/status/2088972748953461219) (2026-08-17)
@@ -291,6 +295,7 @@ total_mentions: 1010
 - [Polymarket](https://x.com/Polymarket/status/2109010490223456716) (2026-10-13)
 - [Polymarket](https://x.com/Polymarket/status/2118816856350069243) (2026-11-08)
 - [Polymarket](https://x.com/Polymarket/status/2118907039162245228) (2026-11-09)
+- [PontusLenell](https://x.com/PontusLenell/status/2127357204629971132) (2026-12-03)
 - [Prasanjit_ui](https://x.com/Prasanjit_ui/status/2072617513079251312) (2026-07-07)
 - [PrimareApp](https://x.com/PrimareApp/status/2075974349173961017) (2026-07-12)
 - [ProfBrianCox](https://x.com/ProfBrianCox/status/2082427049109602580) (2026-08-03)
@@ -397,6 +402,7 @@ total_mentions: 1010
 - [XFreeze](https://x.com/XFreeze/status/2107687399509913967) (2026-10-07)
 - [XFreeze](https://x.com/XFreeze/status/2108780374851793006) (2026-10-10)
 - [XammieCrypt](https://x.com/XammieCrypt/status/2100356306632691984) (2026-09-23)
+- [YajasSardana](https://x.com/YajasSardana/status/2128089740264325188) (2026-12-03)
 - [YhungProf0](https://x.com/YhungProf0/status/2071829780270391531) (2026-07-02)
 - [YugoEnjoyer](https://x.com/YugoEnjoyer/status/2109992334448382282) (2026-10-17)
 - [Yusufkarim_](https://x.com/Yusufkarim_/status/2127088599070093654) (2026-11-30)
@@ -728,6 +734,7 @@ total_mentions: 1010
 - [launchwhasmik](https://x.com/launchwhasmik/status/2104542307680719043) (2026-10-02)
 - [lennysan](https://x.com/lennysan/status/2114747753968644359) (2026-10-27)
 - [lennysan](https://x.com/lennysan/status/2119957080492966371) (2026-11-10)
+- [lennysan](https://x.com/lennysan/status/2127906616913928675) (2026-12-03)
 - [leo_mercerr](https://x.com/leo_mercerr/status/2120971525205774837) (2026-11-13)
 - [levelsio](https://x.com/levelsio/status/2102739359715774665) (2026-09-25)
 - [levelsio](https://x.com/levelsio/status/2112686345617547538) (2026-10-23)
@@ -899,6 +906,7 @@ total_mentions: 1010
 - [solana](https://x.com/solana/status/2018920649935192139) (2026-10-28)
 - [solovaultinfo](https://x.com/solovaultinfo/status/2068553835598241965) (2026-06-21)
 - [solyatic](https://x.com/solyatic/status/2116891764220891560) (2026-11-02)
+- [sophie_launch](https://x.com/sophie_launch/status/2128202610561949919) (2026-12-03)
 - [soundboy](https://x.com/soundboy/status/2097607789929443537) (2026-09-10)
 - [spaceandtech_](https://x.com/spaceandtech_/status/2087905670595223735) (2026-08-16)
 - [spacedevin](https://x.com/spacedevin/status/2109526752808902799) (2026-10-12)
