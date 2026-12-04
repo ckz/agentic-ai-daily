@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 1018
+last_seen: 2026-12-04
+total_mentions: 1023
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -68,6 +68,7 @@ total_mentions: 1018
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2121978076833943986) (2026-11-17)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2124231397267144766) (2026-11-23)
 - [Anaya_sharma876](https://x.com/Anaya_sharma876/status/2086431301498966480) (2026-08-14)
+- [AniC_dev](https://x.com/AniC_dev/status/2128759304803229985) (2026-12-04)
 - [AnimaAnandkumar](https://x.com/AnimaAnandkumar/status/2092236528898675014) (2026-09-01)
 - [AnishJaitwar](https://x.com/AnishJaitwar/status/2086661433593360839) (2026-08-10)
 - [AnthonyAguero](https://x.com/AnthonyAguero/status/2105367891222909372) (2026-10-01)
@@ -161,6 +162,7 @@ total_mentions: 1018
 - [FishAudio](https://x.com/FishAudio/status/2082152596739862853) (2026-07-29)
 - [FlockonUS](https://x.com/FlockonUS/status/2124979934515036339) (2026-11-25)
 - [ForwardEditor](https://x.com/ForwardEditor/status/2091534492603220452) (2026-08-24)
+- [FoundationOAI](https://x.com/FoundationOAI/status/2128536043704185020) (2026-12-04)
 - [FoxNews](https://x.com/FoxNews/status/2085811250995372229) (2026-08-12)
 - [FundedPartners](https://x.com/FundedPartners/status/2066006946860110328) (2026-06-14)
 - [FundingPerps](https://x.com/FundingPerps/status/2079290842624279026) (2026-07-21)
@@ -350,6 +352,7 @@ total_mentions: 1018
 - [Suhail](https://x.com/Suhail/status/2096400764126318843) (2026-09-06)
 - [Suhail](https://x.com/Suhail/status/2096611718445285438) (2026-09-07)
 - [SultanAlFardan](https://x.com/SultanAlFardan/status/2089552684491657307) (2026-08-18)
+- [SuperteamUK](https://x.com/SuperteamUK/status/2127712839464800317) (2026-12-04)
 - [SureLeverage](https://x.com/SureLeverage/status/2074846284838846589) (2026-07-11)
 - [Suryanshti777](https://x.com/Suryanshti777/status/2062153533630415305) (2026-06-08)
 - [Suryanshti777](https://x.com/Suryanshti777/status/2076764516764008524) (2026-07-14)
@@ -464,6 +467,7 @@ total_mentions: 1018
 - [artchad](https://x.com/artchad/status/2090555717875015956) (2026-08-23)
 - [arthur__penn](https://x.com/arthur__penn/status/2074352731238916503) (2026-07-07)
 - [arthurkatcher](https://x.com/arthurkatcher/status/2108536207680631087) (2026-10-11)
+- [arthurkatcher](https://x.com/arthurkatcher/status/2128503337775493372) (2026-12-04)
 - [aryamman_bhatia](https://x.com/aryamman_bhatia/status/2115818576854831547) (2026-11-04)
 - [ashikruben369](https://x.com/ashikruben369/status/2083601432507478089) (2026-08-02)
 - [ashikruben369](https://x.com/ashikruben369/status/2086121193569153346) (2026-08-14)
@@ -715,6 +719,7 @@ total_mentions: 1018
 - [khodeSL](https://x.com/khodeSL/status/2120435717251781068) (2026-11-12)
 - [khodeSL](https://x.com/khodeSL/status/2121527775374807509) (2026-11-15)
 - [kidpakerot](https://x.com/kidpakerot/status/2126735323787116921) (2026-11-29)
+- [kimmonismus](https://x.com/kimmonismus/status/2128748022334931399) (2026-12-04)
 - [kirillk_web3](https://x.com/kirillk_web3/status/2098902710120743088) (2026-09-14)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2019152438910165393) (2026-06-13)
 - [kmr_dilip](https://x.com/kmr_dilip/status/2084154599183929363) (2026-08-06)

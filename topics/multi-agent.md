@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 484
+last_seen: 2026-12-04
+total_mentions: 488
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -127,6 +127,8 @@ total_mentions: 484
 - [DrDatta_AIIMS](https://x.com/DrDatta_AIIMS/status/2085258786403655808) (2026-08-13)
 - [Dr_Singularity](https://x.com/Dr_Singularity/status/2094797783601414196) (2026-09-03)
 - [EXM7777](https://x.com/EXM7777/status/2079949851648053760) (2026-07-23)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
+- [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [FinchTechAI](https://x.com/FinchTechAI/status/2127305882543276252) (2026-11-30)
 - [GermeyAce](https://x.com/GermeyAce/status/2115337804330733915) (2026-11-01)
 - [GoogleAI](https://x.com/GoogleAI/status/2062942864288387430) (2026-06-06)
@@ -375,6 +377,7 @@ total_mentions: 484
 - [mirku21](https://x.com/mirku21/status/2108301507955396970) (2026-10-11)
 - [mirku21](https://x.com/mirku21/status/2110838213988532675) (2026-10-18)
 - [mirku21](https://x.com/mirku21/status/2111200540772221418) (2026-10-20)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [monokern](https://x.com/monokern/status/2088233393817288974) (2026-08-21)
 - [nabeelqu](https://x.com/nabeelqu/status/2094208251688595676) (2026-09-06)
 - [neviannn](https://x.com/neviannn/status/2087254502210490739) (2026-08-13)
@@ -427,6 +430,7 @@ total_mentions: 484
 - [shao__meng](https://x.com/shao__meng/status/2115975663148765204) (2026-10-30)
 - [shedntcare_](https://x.com/shedntcare_/status/2066124333559480395) (2026-06-21)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2110817965658571181) (2026-10-17)
+- [shmidtqq](https://x.com/shmidtqq/status/2126389049795444949) (2026-12-04)
 - [shushant_l](https://x.com/shushant_l/status/2065026285882257918) (2026-06-13)
 - [shushant_l](https://x.com/shushant_l/status/2066053040600449381) (2026-06-14)
 - [shushant_l](https://x.com/shushant_l/status/2071096264339620159) (2026-06-28)

@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 449
+last_seen: 2026-12-04
+total_mentions: 454
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -82,10 +82,12 @@ total_mentions: 449
 - [Divyyanshishrma](https://x.com/Divyyanshishrma/status/2116143104390787517) (2026-10-31)
 - [Dzola17](https://x.com/Dzola17/status/2118324858467856879) (2026-11-06)
 - [EXM7777](https://x.com/EXM7777/status/2086512844594679820) (2026-08-14)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
 - [FReza1984](https://x.com/FReza1984/status/2096123028774252831) (2026-09-05)
 - [Faazsh](https://x.com/Faazsh/status/2068572996076540315) (2026-06-21)
 - [FareaNFts](https://x.com/FareaNFts/status/2092673671676727314) (2026-08-27)
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
+- [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2125652569779249416) (2026-11-26)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2072410041945075729) (2026-07-04)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2074600211364692029) (2026-07-08)
@@ -173,6 +175,7 @@ total_mentions: 449
 - [WesRoth](https://x.com/WesRoth/status/2062398945607725142) (2026-06-10)
 - [WesRoth](https://x.com/WesRoth/status/2088188889378836786) (2026-08-16)
 - [Wunderion](https://x.com/Wunderion/status/2123441614265741548) (2026-11-22)
+- [XiaominLi98](https://x.com/XiaominLi98/status/2128574099517784571) (2026-12-04)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2109441921471205608) (2026-10-14)
 - [_0xpainn](https://x.com/_0xpainn/status/2062890740724703585) (2026-06-05)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)
@@ -298,6 +301,7 @@ total_mentions: 449
 - [gregisenberg](https://x.com/gregisenberg/status/2088988857417044432) (2026-08-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2099202686377742576) (2026-09-15)
 - [guikyoki](https://x.com/guikyoki/status/2128252325185937858) (2026-12-03)
+- [guikyoki](https://x.com/guikyoki/status/2128628075349037371) (2026-12-04)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hany99dev](https://x.com/hany99dev/status/2117679730594119745) (2026-11-04)
 - [harris_p10](https://x.com/harris_p10/status/2127081884102574530) (2026-11-30)
@@ -361,6 +365,7 @@ total_mentions: 449
 - [mohua_coder](https://x.com/mohua_coder/status/2118627178556637437) (2026-11-11)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2085273824413503536) (2026-08-09)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2100505456129019911) (2026-09-18)

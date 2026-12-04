@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 137
+last_seen: 2026-12-04
+total_mentions: 139
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -70,6 +70,7 @@ total_mentions: 137
 - [WSJ](https://x.com/WSJ/status/1899517944117203404) (2026-12-02)
 - [WatcherGuru](https://x.com/WatcherGuru/status/2080780405179904206) (2026-07-28)
 - [XQOPTRX](https://x.com/XQOPTRX/status/2098308310143238516) (2026-09-11)
+- [XiaominLi98](https://x.com/XiaominLi98/status/2128574099517784571) (2026-12-04)
 - [ZaStocks](https://x.com/ZaStocks/status/2101864007338459217) (2026-09-21)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)
 - [adiix_official](https://x.com/adiix_official/status/2098425574377107724) (2026-09-14)
@@ -94,6 +95,7 @@ total_mentions: 137
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [doodlestein](https://x.com/doodlestein/status/2090862143402860859) (2026-08-22)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)
+- [double_burger_2](https://x.com/double_burger_2/status/2127967916993954129) (2026-12-04)
 - [dr_cintas](https://x.com/dr_cintas/status/1912954389221851524) (2026-08-26)
 - [dschwarz26](https://x.com/dschwarz26/status/2093352278627684644) (2026-08-29)
 - [ekkostudio](https://x.com/ekkostudio/status/2107329859580047871) (2026-10-06)

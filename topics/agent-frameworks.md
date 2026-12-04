@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 773
+last_seen: 2026-12-04
+total_mentions: 781
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -22,6 +22,7 @@ total_mentions: 773
 - [0xintrepid__](https://x.com/0xintrepid__/status/2128354693004894218) (2026-12-03)
 - [0xopencitizen](https://x.com/0xopencitizen/status/2121490191907000707) (2026-11-14)
 - [51bodila](https://x.com/51bodila/status/2126442784148337083) (2026-11-28)
+- [51bodila](https://x.com/51bodila/status/2128631968644420022) (2026-12-04)
 - [5eniorDeveloper](https://x.com/5eniorDeveloper/status/2097029277434757251) (2026-09-08)
 - [AIHighlight](https://x.com/AIHighlight/status/2072712459857645721) (2026-07-04)
 - [AIStockSavvy](https://x.com/AIStockSavvy/status/2079941971108405580) (2026-07-25)
@@ -146,6 +147,7 @@ total_mentions: 773
 - [DrJimFan](https://x.com/DrJimFan/status/2111128797181567466) (2026-10-17)
 - [DrJimFan](https://x.com/DrJimFan/status/2120186651741655428) (2026-11-14)
 - [DrJoyee](https://x.com/DrJoyee/status/2122131178128130346) (2026-11-20)
+- [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [EmmanuelInvest](https://x.com/EmmanuelInvest/status/2076724041302319246) (2026-07-14)
 - [EthenaFndtn](https://x.com/EthenaFndtn/status/2092976592738001383) (2026-08-28)
 - [Ewhachain](https://x.com/Ewhachain/status/2065335748807823612) (2026-06-12)
@@ -155,6 +157,7 @@ total_mentions: 773
 - [FishAudio](https://x.com/FishAudio/status/2120924589429522457) (2026-11-13)
 - [FourPillarsFP](https://x.com/FourPillarsFP/status/2079870751247609871) (2026-07-28)
 - [Freistyle_AI](https://x.com/Freistyle_AI/status/2120789070846541885) (2026-11-12)
+- [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2087121081098224122) (2026-08-18)
 - [GhostOfSocrates](https://x.com/GhostOfSocrates/status/2118470575287083109) (2026-11-09)
 - [Girlgym67](https://x.com/Girlgym67/status/2125092296308015268) (2026-11-24)
@@ -227,6 +230,7 @@ total_mentions: 773
 - [KirkDBorne](https://x.com/KirkDBorne/status/2084357801359347866) (2026-08-09)
 - [LailaMaryzn](https://x.com/LailaMaryzn/status/2125806875711332683) (2026-11-27)
 - [LangChain](https://x.com/LangChain/status/2127417454183801328) (2026-12-01)
+- [LangChain](https://x.com/LangChain/status/2128490777533653091) (2026-12-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2057515213314998328) (2026-06-27)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
@@ -497,6 +501,7 @@ total_mentions: 773
 - [dkare1009](https://x.com/dkare1009/status/2073383916832985331) (2026-07-05)
 - [dkare1009](https://x.com/dkare1009/status/2088483412919128437) (2026-08-16)
 - [dotta](https://x.com/dotta/status/2077029848602874009) (2026-07-15)
+- [double_burger_2](https://x.com/double_burger_2/status/2127967916993954129) (2026-12-04)
 - [dr_cintas](https://x.com/dr_cintas/status/2077450639068553433) (2026-07-16)
 - [dr_cintas](https://x.com/dr_cintas/status/2082568767586894179) (2026-07-31)
 - [du_yilun](https://x.com/du_yilun/status/2111143189222404427) (2026-10-17)
@@ -618,6 +623,7 @@ total_mentions: 773
 - [mikenevermiss](https://x.com/mikenevermiss/status/2071513914504802525) (2026-07-01)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2080208806043406646) (2026-07-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2085273824413503536) (2026-08-09)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [myshell_ai](https://x.com/myshell_ai/status/1874804449023266943) (2026-07-10)
 - [nestframework](https://x.com/nestframework/status/2109575242121449478) (2026-10-13)
 - [neuralnow](https://x.com/neuralnow/status/2067804236231160299) (2026-06-19)
@@ -644,6 +650,7 @@ total_mentions: 773
 - [polydao](https://x.com/polydao/status/2097642088506487020) (2026-09-10)
 - [praneethsamine](https://x.com/praneethsamine/status/2123296390050652520) (2026-11-19)
 - [princeNFA](https://x.com/princeNFA/status/2115674627313692811) (2026-10-29)
+- [princeNFA](https://x.com/princeNFA/status/2128718823960215782) (2026-12-04)
 - [profacer_w](https://x.com/profacer_w/status/2117847006118838529) (2026-11-04)
 - [py_kanade0404](https://x.com/py_kanade0404/status/2079825109083467821) (2026-07-22)
 - [radiyal_agency](https://x.com/radiyal_agency/status/2072183621176504669) (2026-07-01)
@@ -751,6 +758,7 @@ total_mentions: 773
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
 - [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
+- [tsunghan_wu](https://x.com/tsunghan_wu/status/2128242201700548902) (2026-12-04)
 - [tylerlum23](https://x.com/tylerlum23/status/2120278890870718714) (2026-11-11)
 - [uaghazadae](https://x.com/uaghazadae/status/2087580062593823004) (2026-08-13)
 - [uiuxshasankodas](https://x.com/uiuxshasankodas/status/2087148581899870551) (2026-08-13)

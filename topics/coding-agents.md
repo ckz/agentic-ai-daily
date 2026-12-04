@@ -1,7 +1,7 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
+last_seen: 2026-12-04
 total_mentions: 268
 
 ## Related Tweets

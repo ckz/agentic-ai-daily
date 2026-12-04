@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 1924
+last_seen: 2026-12-04
+total_mentions: 1931
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -79,6 +79,7 @@ total_mentions: 1924
 - [0xWassie](https://x.com/0xWassie/status/2115526580445340110) (2026-11-03)
 - [0x_aster](https://x.com/0x_aster/status/2106467164408758656) (2026-10-06)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
+- [0x_tisha](https://x.com/0x_tisha/status/2126540460739190989) (2026-12-04)
 - [0x_zoda](https://x.com/0x_zoda/status/2111666133845594507) (2026-10-18)
 - [0xchadx](https://x.com/0xchadx/status/2067862587174244810) (2026-06-19)
 - [0xgilbert](https://x.com/0xgilbert/status/2062624582977179796) (2026-06-06)
@@ -409,6 +410,8 @@ total_mentions: 1924
 - [ELANGO27RAJ](https://x.com/ELANGO27RAJ/status/2120023212507509064) (2026-11-10)
 - [ET_Edge](https://x.com/ET_Edge/status/2083446599729254520) (2026-08-01)
 - [EaStEnRaY1](https://x.com/EaStEnRaY1/status/2116365106934333555) (2026-11-04)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
+- [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [EmmanuelInvest](https://x.com/EmmanuelInvest/status/2072720009520873611) (2026-07-04)
 - [EmmanuelInvest](https://x.com/EmmanuelInvest/status/2076724041302319246) (2026-07-14)
 - [EntelligenceAI](https://x.com/EntelligenceAI/status/2078496011321065474) (2026-07-19)
@@ -426,6 +429,7 @@ total_mentions: 1924
 - [FundamentEdge](https://x.com/FundamentEdge/status/2086632605466915006) (2026-08-10)
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
 - [GAZZFUN](https://x.com/GAZZFUN/status/2111362817097966050) (2026-10-20)
+- [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
 - [GavinSBaker](https://x.com/GavinSBaker/status/2096257640884027500) (2026-09-06)
 - [Gegam245074](https://x.com/Gegam245074/status/2119465960134295609) (2026-11-09)
 - [George_Kurtz](https://x.com/George_Kurtz/status/2099263605900255575) (2026-09-14)
@@ -1638,6 +1642,7 @@ total_mentions: 1924
 - [princeNFA](https://x.com/princeNFA/status/2112773639351214586) (2026-10-21)
 - [princeNFA](https://x.com/princeNFA/status/2127631667950997800) (2026-12-01)
 - [princeNFA](https://x.com/princeNFA/status/2128357609682125146) (2026-12-03)
+- [princeNFA](https://x.com/princeNFA/status/2128718823960215782) (2026-12-04)
 - [proAlishke](https://x.com/proAlishke/status/2114102351246033204) (2026-10-25)
 - [promptparag](https://x.com/promptparag/status/2064311991842574695) (2026-06-10)
 - [pushmeet](https://x.com/pushmeet/status/2065917699222560928) (2026-06-15)
@@ -1758,6 +1763,7 @@ total_mentions: 1924
 - [shiri_shh](https://x.com/shiri_shh/status/2060434223299998179) (2026-06-05)
 - [shiri_shh](https://x.com/shiri_shh/status/2061426931162288614) (2026-06-06)
 - [shmidtqq](https://x.com/shmidtqq/status/2106020975724658989) (2026-10-08)
+- [shmidtqq](https://x.com/shmidtqq/status/2126389049795444949) (2026-12-04)
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
 - [shushant_l](https://x.com/shushant_l/status/2065026285882257918) (2026-06-13)
 - [shushant_l](https://x.com/shushant_l/status/2071096264339620159) (2026-06-28)
@@ -1878,6 +1884,7 @@ total_mentions: 1924
 - [tsawada_ml](https://x.com/tsawada_ml/status/1714111919550759368) (2026-11-27)
 - [tsukiema_](https://x.com/tsukiema_/status/2113988709150261313) (2026-10-25)
 - [tsukiema_](https://x.com/tsukiema_/status/2124167616981869019) (2026-11-23)
+- [tsunghan_wu](https://x.com/tsunghan_wu/status/2128242201700548902) (2026-12-04)
 - [tylerlum23](https://x.com/tylerlum23/status/2120278890870718714) (2026-11-11)
 - [typesfast](https://x.com/typesfast/status/2086837223148962283) (2026-08-11)
 - [ungoai_bnb](https://x.com/ungoai_bnb/status/2112692052333125866) (2026-10-21)

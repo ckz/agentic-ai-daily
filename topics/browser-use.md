@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-03
-total_mentions: 71
+last_seen: 2026-12-04
+total_mentions: 73
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -19,6 +19,7 @@ total_mentions: 71
 - [DivyanshT91162](https://x.com/DivyanshT91162/status/2074977577576591680) (2026-07-14)
 - [DivyanshT91162](https://x.com/DivyanshT91162/status/2093286019697418608) (2026-09-03)
 - [EXM7777](https://x.com/EXM7777/status/2094425738778964465) (2026-09-01)
+- [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [Kimi_Moonshot](https://x.com/Kimi_Moonshot/status/2063990409903112344) (2026-06-09)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2105607355262009622) (2026-10-02)
@@ -51,6 +52,7 @@ total_mentions: 71
 - [davidmarcus](https://x.com/davidmarcus/status/2103915341751685283) (2026-09-30)
 - [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [deanwperkins](https://x.com/deanwperkins/status/2120509133463986668) (2026-11-16)
+- [double_burger_2](https://x.com/double_burger_2/status/2127967916993954129) (2026-12-04)
 - [eze_is_1](https://x.com/eze_is_1/status/2109850538045264151) (2026-10-20)
 - [garrytan](https://x.com/garrytan/status/2099876434114494962) (2026-09-17)
 - [gregpr07](https://x.com/gregpr07/status/2100411066966749359) (2026-09-17)

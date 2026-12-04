@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-02
-total_mentions: 218
+last_seen: 2026-12-04
+total_mentions: 220
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -187,6 +187,7 @@ total_mentions: 218
 - [rileybrown](https://x.com/rileybrown/status/2097080191163998488) (2026-09-08)
 - [rileybrown](https://x.com/rileybrown/status/2104329604471398616) (2026-09-28)
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2094414982251413529) (2026-09-01)
+- [romainhuet](https://x.com/romainhuet/status/2128283985193402508) (2026-12-04)
 - [rubenhassid](https://x.com/rubenhassid/status/2063138819856101667) (2026-06-07)
 - [ryanvogel](https://x.com/ryanvogel/status/2098875111558328570) (2026-09-13)
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)
@@ -206,6 +207,7 @@ total_mentions: 218
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
+- [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)
 - [theapplehub](https://x.com/theapplehub/status/2114792894863442255) (2026-10-27)
 - [trevin](https://x.com/trevin/status/2116372306331373986) (2026-10-31)
 - [trycua](https://x.com/trycua/status/2100649543079502213) (2026-09-20)

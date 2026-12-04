@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-03
-total_mentions: 1515
+last_seen: 2026-12-04
+total_mentions: 1525
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -13,6 +13,7 @@ total_mentions: 1515
 - [0xCodez](https://x.com/0xCodez/status/2077758938938818714) (2026-07-17)
 - [0xCodez](https://x.com/0xCodez/status/2088263101158146337) (2026-08-18)
 - [0xCodila](https://x.com/0xCodila/status/2082515252445655186) (2026-07-30)
+- [0xCodila](https://x.com/0xCodila/status/2128583831670383051) (2026-12-04)
 - [0xDesigner](https://x.com/0xDesigner/status/2105028261558493219) (2026-09-30)
 - [0xDing](https://x.com/0xDing/status/2117883383489675593) (2026-11-07)
 - [0xForce_](https://x.com/0xForce_/status/2123984179293516250) (2026-11-21)
@@ -43,6 +44,7 @@ total_mentions: 1515
 - [51bodila](https://x.com/51bodila/status/2085020463290290504) (2026-08-06)
 - [51bodila](https://x.com/51bodila/status/2122076270942892034) (2026-11-17)
 - [51bodila](https://x.com/51bodila/status/2126442784148337083) (2026-11-28)
+- [51bodila](https://x.com/51bodila/status/2128631968644420022) (2026-12-04)
 - [ABAOProductions](https://x.com/ABAOProductions/status/2113284807056556198) (2026-10-23)
 - [AICodingSummit](https://x.com/AICodingSummit/status/2108615765033382184) (2026-11-27)
 - [AICodingSummit](https://x.com/AICodingSummit/status/2123755466518040812) (2026-11-25)
@@ -203,6 +205,7 @@ total_mentions: 1515
 - [EHuanglu](https://x.com/EHuanglu/status/2077091952252875189) (2026-07-15)
 - [EHuanglu](https://x.com/EHuanglu/status/2097399073951322516) (2026-09-13)
 - [EXM7777](https://x.com/EXM7777/status/2087176716901023834) (2026-08-13)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2110747896819929300) (2026-10-16)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2117980490661785753) (2026-11-07)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2120025947709837525) (2026-11-14)
@@ -210,6 +213,7 @@ total_mentions: 1515
 - [ElevenLabsDevs](https://x.com/ElevenLabsDevs/status/2092365474038255823) (2026-11-29)
 - [ElevenLabsDevs](https://x.com/ElevenLabsDevs/status/2092365834983219575) (2026-11-25)
 - [ElevenLabs](https://x.com/ElevenLabs/status/2099547227223908568) (2026-09-18)
+- [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [Emdad_AI](https://x.com/Emdad_AI/status/2091364911628910857) (2026-08-23)
 - [EngMoElgaraihy](https://x.com/EngMoElgaraihy/status/2083197718818611544) (2026-08-02)
 - [Enno_Insinuator](https://x.com/Enno_Insinuator/status/2100459162996023773) (2026-09-22)
@@ -569,6 +573,7 @@ total_mentions: 1515
 - [Y0urDumble](https://x.com/Y0urDumble/status/2116341413755453670) (2026-11-04)
 - [Y0urDumble](https://x.com/Y0urDumble/status/2119023461267833047) (2026-11-08)
 - [Y0urDumble](https://x.com/Y0urDumble/status/2120197632500887856) (2026-11-13)
+- [Y0urDumble](https://x.com/Y0urDumble/status/2126764498581131625) (2026-12-04)
 - [YassirL2o](https://x.com/YassirL2o/status/2106032588892615142) (2026-10-04)
 - [Yellow](https://x.com/Yellow/status/2118230254506631372) (2026-11-06)
 - [YorichiiCrypto](https://x.com/YorichiiCrypto/status/2107563475555823957) (2026-10-07)
@@ -850,6 +855,7 @@ total_mentions: 1515
 - [domwhyte42](https://x.com/domwhyte42/status/2095512675996639300) (2026-09-04)
 - [doncoderlione](https://x.com/doncoderlione/status/2112638459089150151) (2026-10-21)
 - [doodlestein](https://x.com/doodlestein/status/2090855048204972038) (2026-08-22)
+- [double_burger_2](https://x.com/double_burger_2/status/2127967916993954129) (2026-12-04)
 - [doublenickk](https://x.com/doublenickk/status/2090549121421570189) (2026-08-22)
 - [dr_cintas](https://x.com/dr_cintas/status/2065260939134280044) (2026-06-12)
 - [dr_cintas](https://x.com/dr_cintas/status/2072714904650359130) (2026-07-03)
@@ -935,6 +941,7 @@ total_mentions: 1515
 - [gippp69](https://x.com/gippp69/status/2061110941509419435) (2026-06-07)
 - [gippp69](https://x.com/gippp69/status/2088997859400032707) (2026-08-17)
 - [gippp69](https://x.com/gippp69/status/2089315791669805154) (2026-08-18)
+- [github](https://x.com/github/status/2128591162822782983) (2026-12-04)
 - [gkisokay](https://x.com/gkisokay/status/1931559290382459105) (2026-10-20)
 - [gkxspace](https://x.com/gkxspace/status/2068546908360999331) (2026-06-21)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2117620332060172594) (2026-11-04)
@@ -1156,8 +1163,10 @@ total_mentions: 1515
 - [missbaddieella1](https://x.com/missbaddieella1/status/2120786266753028605) (2026-11-12)
 - [mmmikhaeel](https://x.com/mmmikhaeel/status/2118046210879823905) (2026-11-05)
 - [moalsufi](https://x.com/moalsufi/status/2118932471559405786) (2026-11-07)
+- [mobilerun_ai](https://x.com/mobilerun_ai/status/2128480853546442789) (2026-12-04)
 - [mohj2100](https://x.com/mohj2100/status/2125871026286293358) (2026-11-29)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [morpheusdv](https://x.com/morpheusdv/status/2108921930791419918) (2026-10-12)
 - [motion_so](https://x.com/motion_so/status/2099542179697902025) (2026-09-16)
 - [motion_so](https://x.com/motion_so/status/2100280160234721660) (2026-09-19)
@@ -1469,6 +1478,7 @@ total_mentions: 1515
 - [undefinedKi](https://x.com/undefinedKi/status/2104235566921379944) (2026-09-30)
 - [undefinedKi](https://x.com/undefinedKi/status/2110483138413801661) (2026-10-19)
 - [undefinedKi](https://x.com/undefinedKi/status/2119786452858904989) (2026-11-11)
+- [undefinedKi](https://x.com/undefinedKi/status/2128505981051048441) (2026-12-04)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2082200846243143795) (2026-07-30)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
 - [unity](https://x.com/unity/status/2079389530260414898) (2026-07-24)
