@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 454
+last_seen: 2026-12-05
+total_mentions: 458
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -258,6 +258,7 @@ total_mentions: 454
 - [cyrilXBT](https://x.com/cyrilXBT/status/2084862461078077848) (2026-08-06)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2085683119320133685) (2026-08-08)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2124771209753887155) (2026-11-23)
+- [cyrilXBT](https://x.com/cyrilXBT/status/2126564274395127832) (2026-12-05)
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
 - [damkina7](https://x.com/damkina7/status/2124495648489623579) (2026-11-23)
 - [dani_avila7](https://x.com/dani_avila7/status/2123135599833964893) (2026-11-19)
@@ -280,6 +281,7 @@ total_mentions: 454
 - [dr_cintas](https://x.com/dr_cintas/status/2072714904650359130) (2026-07-03)
 - [dr_cintas](https://x.com/dr_cintas/status/2077450639068553433) (2026-07-16)
 - [dreyethh](https://x.com/dreyethh/status/2094460468941218188) (2026-09-01)
+- [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [ekcheungAI](https://x.com/ekcheungAI/status/2068544526084386969) (2026-06-21)
 - [elder_plinius](https://x.com/elder_plinius/status/2073579120135664102) (2026-07-05)
 - [eliebakouch](https://x.com/eliebakouch/status/2087904176357437820) (2026-08-14)
@@ -366,6 +368,7 @@ total_mentions: 454
 - [mojeskoqq](https://x.com/mojeskoqq/status/2085273824413503536) (2026-08-09)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2100505456129019911) (2026-09-18)
@@ -449,6 +452,7 @@ total_mentions: 454
 - [vercel_dev](https://x.com/vercel_dev/status/2065509970775519569) (2026-06-13)
 - [virgilxbt](https://x.com/virgilxbt/status/2092605992953332128) (2026-08-27)
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)
+- [wadefoster](https://x.com/wadefoster/status/2127830689961717796) (2026-12-05)
 - [web3_tech_](https://x.com/web3_tech_/status/2119670067172683833) (2026-11-09)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
 - [yurshevv](https://x.com/yurshevv/status/2113602375583719648) (2026-10-24)

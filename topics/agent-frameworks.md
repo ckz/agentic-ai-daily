@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 781
+last_seen: 2026-12-05
+total_mentions: 791
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -39,6 +39,7 @@ total_mentions: 781
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2127017226054299820) (2026-12-05)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)
 - [AaronxShepherd](https://x.com/AaronxShepherd/status/2103922782400590334) (2026-09-27)
 - [AdegbolaJoshua8](https://x.com/AdegbolaJoshua8/status/2127658287650787798) (2026-12-01)
@@ -80,6 +81,7 @@ total_mentions: 781
 - [BensonRubby](https://x.com/BensonRubby/status/2122151705282486618) (2026-11-17)
 - [Berci](https://x.com/Berci/status/2111050047072743541) (2026-10-21)
 - [BestAIToolFind](https://x.com/BestAIToolFind/status/2087737224456732920) (2026-08-13)
+- [BioProtocol](https://x.com/BioProtocol/status/1958118400703803785) (2026-12-05)
 - [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BradfordHuber4](https://x.com/BradfordHuber4/status/2095221538979188899) (2026-09-05)
 - [BrianRoemmele](https://x.com/BrianRoemmele/status/2072680780829212923) (2026-07-04)
@@ -291,6 +293,7 @@ total_mentions: 781
 - [Priyannkaaaa](https://x.com/Priyannkaaaa/status/2083851157324046649) (2026-08-03)
 - [Promixyz](https://x.com/Promixyz/status/2110310642422780309) (2026-10-17)
 - [PyTorch](https://x.com/PyTorch/status/2086817394010280372) (2026-08-11)
+- [PythonDvz](https://x.com/PythonDvz/status/1987748553024848376) (2026-12-05)
 - [PythonDvz](https://x.com/PythonDvz/status/2063623261678698575) (2026-06-10)
 - [PythonDvz](https://x.com/PythonDvz/status/2099725396895727629) (2026-09-17)
 - [PythonHub](https://x.com/PythonHub/status/2095425383000650201) (2026-09-09)
@@ -314,7 +317,9 @@ total_mentions: 781
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Rukkssss__](https://x.com/Rukkssss__/status/2068218163414642701) (2026-06-20)
 - [Saanvi_dhillon](https://x.com/Saanvi_dhillon/status/2120332556453446129) (2026-11-11)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
+- [SaiMano61799714](https://x.com/SaiMano61799714/status/2127661595136553435) (2026-12-05)
 - [SciFi](https://x.com/SciFi/status/2110997214726123929) (2026-10-16)
 - [SciFi](https://x.com/SciFi/status/2118525619923263709) (2026-11-06)
 - [SciTechera](https://x.com/SciTechera/status/2087580473560269065) (2026-08-16)
@@ -475,6 +480,7 @@ total_mentions: 781
 - [codewithimanshu](https://x.com/codewithimanshu/status/2117795556500394210) (2026-11-09)
 - [codyschneider](https://x.com/codyschneider/status/2095934965049360760) (2026-09-06)
 - [coinbureau](https://x.com/coinbureau/status/2031222262112858286) (2026-06-09)
+- [colorosglobal](https://x.com/colorosglobal/status/2109941565292732465) (2026-12-05)
 - [coreyganim](https://x.com/coreyganim/status/2074426194418926020) (2026-07-08)
 - [csaba_kissi](https://x.com/csaba_kissi/status/2074745257099485319) (2026-07-09)
 - [cwolferesearch](https://x.com/cwolferesearch/status/2091872097723359673) (2026-08-26)
@@ -512,6 +518,8 @@ total_mentions: 781
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2109509666392707497) (2026-10-17)
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
+- [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [ecomchigga](https://x.com/ecomchigga/status/2065176267637297566) (2026-06-13)
 - [ekkostudio](https://x.com/ekkostudio/status/2107329859580047871) (2026-10-06)
 - [elizaOS](https://x.com/elizaOS/status/1874223078403682672) (2026-07-10)
@@ -569,6 +577,7 @@ total_mentions: 781
 - [islam_naserr](https://x.com/islam_naserr/status/2065299167560257970) (2026-06-12)
 - [isssa0x](https://x.com/isssa0x/status/2097348621272317987) (2026-09-09)
 - [it_unprofession](https://x.com/it_unprofession/status/2074958200663953854) (2026-07-11)
+- [itsharmanjot](https://x.com/itsharmanjot/status/2061108656754851868) (2026-12-05)
 - [jack_gor](https://x.com/jack_gor/status/2081246839345643609) (2026-07-26)
 - [jakezward](https://x.com/jakezward/status/2077014538000482693) (2026-07-16)
 - [jdegoes](https://x.com/jdegoes/status/2124498906696618035) (2026-11-23)
@@ -624,6 +633,7 @@ total_mentions: 781
 - [milesdeutscher](https://x.com/milesdeutscher/status/2080208806043406646) (2026-07-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2085273824413503536) (2026-08-09)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
+- [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
 - [myshell_ai](https://x.com/myshell_ai/status/1874804449023266943) (2026-07-10)
 - [nestframework](https://x.com/nestframework/status/2109575242121449478) (2026-10-13)
 - [neuralnow](https://x.com/neuralnow/status/2067804236231160299) (2026-06-19)

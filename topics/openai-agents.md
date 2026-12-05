@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 139
+last_seen: 2026-12-05
+total_mentions: 140
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -55,6 +55,7 @@ total_mentions: 139
 - [RihardJarc](https://x.com/RihardJarc/status/2112562002958692392) (2026-10-21)
 - [RishiUvaach](https://x.com/RishiUvaach/status/2082699300648431635) (2026-07-30)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2094119206132535493) (2026-08-31)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [SakanaAILabs](https://x.com/SakanaAILabs/status/2098233826816205275) (2026-09-11)
 - [Scobleizer](https://x.com/Scobleizer/status/2070664770416754775) (2026-06-27)
 - [SenseTime_AI](https://x.com/SenseTime_AI/status/2125586674830959069) (2026-11-27)

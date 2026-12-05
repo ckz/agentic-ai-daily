@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 174
+last_seen: 2026-12-05
+total_mentions: 180
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -79,6 +79,7 @@ total_mentions: 174
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080846750290784693) (2026-07-25)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2082945580012065191) (2026-08-04)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
 - [SaurabhDub28465](https://x.com/SaurabhDub28465/status/2063452536972124604) (2026-06-07)
 - [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
@@ -87,6 +88,7 @@ total_mentions: 174
 - [ThomasOrTK](https://x.com/ThomasOrTK/status/2072005642727158247) (2026-07-01)
 - [WesRoth](https://x.com/WesRoth/status/2043871865513619560) (2026-07-24)
 - [ZaraAi56190](https://x.com/ZaraAi56190/status/2108372681808924831) (2026-10-11)
+- [ZenAI_Lab7](https://x.com/ZenAI_Lab7/status/2126104879076888957) (2026-12-05)
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
 - [_avichawla](https://x.com/_avichawla/status/2092688897558089897) (2026-08-30)
 - [_avichawla](https://x.com/_avichawla/status/2126230926518890644) (2026-12-01)
@@ -113,11 +115,14 @@ total_mentions: 174
 - [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [dkare1009](https://x.com/dkare1009/status/2112461317965590931) (2026-10-23)
+- [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [eigenlabs](https://x.com/eigenlabs/status/2062540745601384785) (2026-06-08)
 - [ekkostudio](https://x.com/ekkostudio/status/2107329859580047871) (2026-10-06)
 - [elune0x](https://x.com/elune0x/status/2086565685904211976) (2026-08-15)
+- [ethanplusai](https://x.com/ethanplusai/status/2128554870391161173) (2026-12-05)
 - [firstadopter](https://x.com/firstadopter/status/2102758807189197006) (2026-09-25)
 - [fromzerotomill](https://x.com/fromzerotomill/status/2081100925641367899) (2026-07-26)
+- [future_shichang](https://x.com/future_shichang/status/2128644222702305669) (2026-12-05)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2124496621677277492) (2026-11-24)
 - [gokulr](https://x.com/gokulr/status/2071692278582890889) (2026-08-02)
 - [googlecloud](https://x.com/googlecloud/status/2063244517575200828) (2026-06-09)
@@ -143,6 +148,7 @@ total_mentions: 174
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
 - [mardehaym](https://x.com/mardehaym/status/2125655962480713798) (2026-11-26)
 - [marfinxx](https://x.com/marfinxx/status/2090409251940319349) (2026-08-21)
+- [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [mhp_guy](https://x.com/mhp_guy/status/2103594518453055700) (2026-09-28)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072629472306528655) (2026-07-03)

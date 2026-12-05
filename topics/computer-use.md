@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-04
-total_mentions: 220
+last_seen: 2026-12-05
+total_mentions: 225
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -120,12 +120,15 @@ total_mentions: 220
 - [david263146](https://x.com/david263146/status/2124335988365541690) (2026-11-22)
 - [deedydas](https://x.com/deedydas/status/1898444603071795378) (2026-06-06)
 - [deedydas](https://x.com/deedydas/status/2099880100770849001) (2026-09-16)
+- [demiyang12](https://x.com/demiyang12/status/2128851959205486786) (2026-12-05)
 - [deviparikh](https://x.com/deviparikh/status/2092647579163251007) (2026-08-30)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)
 - [dotey](https://x.com/dotey/status/2127649137634021661) (2026-12-01)
 - [dummerspast39](https://x.com/dummerspast39/status/2091205904662249886) (2026-08-23)
 - [dwarkesh_sp](https://x.com/dwarkesh_sp/status/2070672008946589922) (2026-06-27)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
+- [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [ehsanik](https://x.com/ehsanik/status/2070544602164330561) (2026-06-27)
 - [ephraim888sun](https://x.com/ephraim888sun/status/2122911791126614166) (2026-11-20)
 - [evilrabbit_](https://x.com/evilrabbit_/status/2116581580995194985) (2026-11-01)
@@ -143,6 +146,7 @@ total_mentions: 220
 - [illscience](https://x.com/illscience/status/2103941433883557983) (2026-09-27)
 - [imryven](https://x.com/imryven/status/2119045823342223411) (2026-11-10)
 - [instantricecook](https://x.com/instantricecook/status/2100814590300889426) (2026-09-23)
+- [intheworldofai](https://x.com/intheworldofai/status/2056260021428633681) (2026-12-05)
 - [jackyk02](https://x.com/jackyk02/status/2102905335925424285) (2026-09-24)
 - [jakevin7](https://x.com/jakevin7/status/2096850696964325472) (2026-09-07)
 - [jasonzhou1993](https://x.com/jasonzhou1993/status/2098251709214761387) (2026-09-11)
@@ -205,6 +209,7 @@ total_mentions: 220
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2114718696551952769) (2026-11-02)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2117587605982527581) (2026-11-06)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
 - [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)

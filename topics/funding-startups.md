@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 1023
+last_seen: 2026-12-05
+total_mentions: 1027
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -34,6 +34,7 @@ total_mentions: 1023
 - [83dollaroring](https://x.com/83dollaroring/status/2113693907532005806) (2026-10-24)
 - [86pushkar24](https://x.com/86pushkar24/status/2114470304940486881) (2026-10-26)
 - [90daysliquidity](https://x.com/90daysliquidity/status/2088026533860409432) (2026-08-16)
+- [AEON_Community](https://x.com/AEON_Community/status/2120479154827039209) (2026-12-05)
 - [AFpost](https://x.com/AFpost/status/2078881670162202801) (2026-07-20)
 - [AIDuckLabs](https://x.com/AIDuckLabs/status/2126452508495364143) (2026-11-28)
 - [AISafetyMemes](https://x.com/AISafetyMemes/status/2087549262427263014) (2026-08-15)
@@ -463,6 +464,7 @@ total_mentions: 1023
 - [anushankjain](https://x.com/anushankjain/status/2099371656833896850) (2026-09-15)
 - [apexstars0531](https://x.com/apexstars0531/status/2123267009169297422) (2026-11-19)
 - [apnmrev](https://x.com/apnmrev/status/2082074585017823365) (2026-07-30)
+- [arasakik](https://x.com/arasakik/status/2128980687449702489) (2026-12-05)
 - [araseb_](https://x.com/araseb_/status/2103436900560261564) (2026-09-26)
 - [artchad](https://x.com/artchad/status/2090555717875015956) (2026-08-23)
 - [arthur__penn](https://x.com/arthur__penn/status/2074352731238916503) (2026-07-07)
@@ -535,6 +537,7 @@ total_mentions: 1023
 - [codyschneider](https://x.com/codyschneider/status/2081817171202920732) (2026-08-02)
 - [codyschneider](https://x.com/codyschneider/status/2084369982918406433) (2026-08-04)
 - [codyschneider](https://x.com/codyschneider/status/2103907470322143521) (2026-09-27)
+- [codyschneider](https://x.com/codyschneider/status/2127764719935029279) (2026-12-05)
 - [cohere](https://x.com/cohere/status/2115833490126336507) (2026-10-30)
 - [coinbureau](https://x.com/coinbureau/status/2098641504767983918) (2026-09-13)
 - [coingecko](https://x.com/coingecko/status/2064572347433075107) (2026-06-10)
@@ -943,6 +946,7 @@ total_mentions: 1023
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2116478856320159910) (2026-11-06)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127326779731763377) (2026-12-01)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
 - [swerikcodes](https://x.com/swerikcodes/status/2120607221860245678) (2026-11-18)
 - [swyx](https://x.com/swyx/status/2122746401482592549) (2026-11-19)
 - [synapz_group](https://x.com/synapz_group/status/2075492590288351469) (2026-07-11)

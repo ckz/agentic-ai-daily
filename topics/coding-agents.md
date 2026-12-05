@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-04
-total_mentions: 268
+last_seen: 2026-12-05
+total_mentions: 272
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -89,6 +89,7 @@ total_mentions: 268
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112449992346517755) (2026-10-23)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [SIGKITTEN](https://x.com/SIGKITTEN/status/1980809995823591805) (2026-06-12)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [SarvamAI](https://x.com/SarvamAI/status/2074116231461011764) (2026-07-07)
 - [ShenSeanChen](https://x.com/ShenSeanChen/status/2086931006376784130) (2026-08-13)
 - [Sirhassan21](https://x.com/Sirhassan21/status/2100448401154339293) (2026-09-21)
@@ -160,6 +161,8 @@ total_mentions: 268
 - [du_yilun](https://x.com/du_yilun/status/2111143189222404427) (2026-10-17)
 - [dzhng](https://x.com/dzhng/status/2103920741481848861) (2026-09-27)
 - [e_opore](https://x.com/e_opore/status/2109509666392707497) (2026-10-17)
+- [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [elder_plinius](https://x.com/elder_plinius/status/2073579120135664102) (2026-07-05)
 - [emmanuel_2m](https://x.com/emmanuel_2m/status/2103097017073361137) (2026-09-25)
 - [ephraim888sun](https://x.com/ephraim888sun/status/2122911791126614166) (2026-11-20)
@@ -203,6 +206,7 @@ total_mentions: 268
 - [liamottley_](https://x.com/liamottley_/status/2106542593597198765) (2026-10-04)
 - [linear](https://x.com/linear/status/2118448741703397573) (2026-11-10)
 - [lmoroney](https://x.com/lmoroney/status/2108071329790370027) (2026-11-04)
+- [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [martinfowler](https://x.com/martinfowler/status/2087173563144912985) (2026-08-12)
 - [matanSF](https://x.com/matanSF/status/2105335179502064038) (2026-10-05)
 - [mattpocockuk](https://x.com/mattpocockuk/status/2064663221718425660) (2026-06-11)
