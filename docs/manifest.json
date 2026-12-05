@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "date": "2026-12-05",
+      "filename": "2026-12-05.md",
+      "url": "../daily/2026-12-05.md",
+      "summary": "Key themes today:",
+      "tweet_count": 101,
+      "topics": [
+        "Daily Summary",
+        "🆕 New Findings",
+        "Updates (known topics with new developments)",
+        "♻️ Known / Ongoing",
+        "Trending Topics Today",
+        "All Sources"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "filename": "2026-12-04.md",
       "url": "../daily/2026-12-04.md",
@@ -2642,33 +2657,33 @@
   "topics": [
     {
       "name": "Daily Summary",
-      "count": 176
+      "count": 177
     },
     {
       "name": "🆕 New Findings",
-      "count": 176
+      "count": 177
     },
     {
       "name": "Trending Topics Today",
-      "count": 176
+      "count": 177
     },
     {
       "name": "All Sources",
-      "count": 176
+      "count": 177
     },
     {
       "name": "Updates (known topics with new developments)",
-      "count": 175
+      "count": 176
     },
     {
       "name": "♻️ Known / Ongoing",
-      "count": 175
+      "count": 176
     }
   ],
-  "last_updated": "2026-12-04T08:01:37Z",
+  "last_updated": "2026-12-05T08:01:55Z",
   "stats": {
-    "total_reports": 176,
+    "total_reports": 177,
     "topics_tracked": 6,
-    "days_active": 186
+    "days_active": 187
   }
 }
