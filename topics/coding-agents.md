@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 272
+last_seen: 2026-12-06
+total_mentions: 274
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -79,6 +79,7 @@ total_mentions: 272
 - [NickADobos](https://x.com/NickADobos/status/2090867101028540684) (2026-08-22)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2075275868268789885) (2026-07-11)
 - [Osint613](https://x.com/Osint613/status/2048888305874264484) (2026-06-12)
+- [Pavan_Belagatti](https://x.com/Pavan_Belagatti/status/2127986042179571930) (2026-12-06)
 - [Peak__Twilight](https://x.com/Peak__Twilight/status/2119475616030630059) (2026-11-13)
 - [PetrBrzek](https://x.com/PetrBrzek/status/2100231804032610657) (2026-09-20)
 - [Pirat_Nation](https://x.com/Pirat_Nation/status/2096267361066356859) (2026-09-10)
@@ -221,6 +222,7 @@ total_mentions: 272
 - [monmiglobal](https://x.com/monmiglobal/status/2071399421997359236) (2026-06-29)
 - [monokern](https://x.com/monokern/status/2118370857647018335) (2026-11-07)
 - [neropursue](https://x.com/neropursue/status/2089263766428950683) (2026-10-09)
+- [nicklaunches](https://x.com/nicklaunches/status/2129380343417540988) (2026-12-06)
 - [noechague](https://x.com/noechague/status/2115881352822493630) (2026-10-30)
 - [nutlope](https://x.com/nutlope/status/2095890193957962077) (2026-09-07)
 - [nutlope](https://x.com/nutlope/status/2099547343112564921) (2026-09-16)

@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 1027
+last_seen: 2026-12-06
+total_mentions: 1033
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -28,6 +28,7 @@ total_mentions: 1027
 - [3blue1brown](https://x.com/3blue1brown/status/2111135480116850944) (2026-10-18)
 - [3saprod](https://x.com/3saprod/status/2127270200492146991) (2026-11-30)
 - [505_Games](https://x.com/505_Games/status/2082400795060773202) (2026-08-03)
+- [51bodila](https://x.com/51bodila/status/2128257229107208474) (2026-12-06)
 - [5eniorDeveloper](https://x.com/5eniorDeveloper/status/2097029277434757251) (2026-09-08)
 - [5harath](https://x.com/5harath/status/2082161680516063294) (2026-07-29)
 - [60Minutes](https://x.com/60Minutes/status/2106897544764678602) (2026-10-05)
@@ -307,6 +308,7 @@ total_mentions: 1027
 - [RafaelFQL](https://x.com/RafaelFQL/status/2079943052261457977) (2026-07-23)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2118939309990354971) (2026-11-07)
 - [RealNickMugalli](https://x.com/RealNickMugalli/status/2114725345756614889) (2026-10-27)
+- [RebeccahAdson](https://x.com/RebeccahAdson/status/2068959847534719388) (2026-12-06)
 - [RepThomasMassie](https://x.com/RepThomasMassie/status/2088582666157232308) (2026-09-14)
 - [Ric_RTP](https://x.com/Ric_RTP/status/2088261230054060274) (2026-08-15)
 - [RiceFarmerNFT](https://x.com/RiceFarmerNFT/status/2115307056551051272) (2026-10-28)
@@ -640,6 +642,7 @@ total_mentions: 1027
 - [gregisenberg](https://x.com/gregisenberg/status/1949836925952508324) (2026-10-24)
 - [gregisenberg](https://x.com/gregisenberg/status/1984641062527197234) (2026-07-16)
 - [gregisenberg](https://x.com/gregisenberg/status/2052110589682749869) (2026-07-03)
+- [gregisenberg](https://x.com/gregisenberg/status/2053909333847491012) (2026-12-06)
 - [gregisenberg](https://x.com/gregisenberg/status/2059274608759480367) (2026-07-16)
 - [gregisenberg](https://x.com/gregisenberg/status/2065184897296146724) (2026-06-15)
 - [gregisenberg](https://x.com/gregisenberg/status/2065773938915889253) (2026-06-15)
@@ -660,6 +663,7 @@ total_mentions: 1027
 - [hanifproduktif](https://x.com/hanifproduktif/status/2108025812448600435) (2026-10-09)
 - [harbingerofwoke](https://x.com/harbingerofwoke/status/2090178064399613976) (2026-10-01)
 - [hasantoxr](https://x.com/hasantoxr/status/2065664402301575438) (2026-06-14)
+- [henrythe9ths](https://x.com/henrythe9ths/status/1983558192006103464) (2026-12-06)
 - [heyblake](https://x.com/heyblake/status/2125983503544205481) (2026-11-27)
 - [heynavtoor](https://x.com/heynavtoor/status/2090103120399655356) (2026-08-20)
 - [holonabove](https://x.com/holonabove/status/2098020577269141795) (2026-09-14)
@@ -783,6 +787,7 @@ total_mentions: 1027
 - [milesdeutscher](https://x.com/milesdeutscher/status/2070112027780280630) (2026-06-27)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2095409961958514851) (2026-09-03)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2100041731614150901) (2026-09-16)
+- [mindcase_co](https://x.com/mindcase_co/status/2127409235055272163) (2026-12-06)
 - [mitchellh](https://x.com/mitchellh/status/2126047712596631876) (2026-11-30)
 - [mitchellsniffle](https://x.com/mitchellsniffle/status/2108954459308978613) (2026-10-17)
 - [moneyacademyKE](https://x.com/moneyacademyKE/status/2080286044813926579) (2026-07-29)
@@ -793,6 +798,7 @@ total_mentions: 1027
 - [mynameisdesmond](https://x.com/mynameisdesmond/status/2122721423445885034) (2026-11-18)
 - [nanransohoff](https://x.com/nanransohoff/status/2069761661456601188) (2026-06-28)
 - [nc_tea2024](https://x.com/nc_tea2024/status/2106005188091777143) (2026-10-08)
+- [nearcyan](https://x.com/nearcyan/status/1885860214077018221) (2026-12-06)
 - [neerajjj6785](https://x.com/neerajjj6785/status/2088897032283181080) (2026-08-17)
 - [nextjs](https://x.com/nextjs/status/2071647669467201657) (2026-07-02)
 - [nguyenvann6_24](https://x.com/nguyenvann6_24/status/2127950027075310063) (2026-12-02)

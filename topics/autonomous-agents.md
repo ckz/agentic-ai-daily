@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 1962
+last_seen: 2026-12-06
+total_mentions: 1969
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -708,6 +708,7 @@ total_mentions: 1962
 - [Overdriveagents](https://x.com/Overdriveagents/status/2127742507870011609) (2026-12-03)
 - [PTrubey](https://x.com/PTrubey/status/2086293046489182599) (2026-08-14)
 - [PalantirTech](https://x.com/PalantirTech/status/2077032712578199604) (2026-07-15)
+- [Pavan_Belagatti](https://x.com/Pavan_Belagatti/status/2127986042179571930) (2026-12-06)
 - [PayGo402](https://x.com/PayGo402/status/2068523046814859613) (2026-06-21)
 - [PayGo402](https://x.com/PayGo402/status/2072924369614262742) (2026-07-03)
 - [PayGo402](https://x.com/PayGo402/status/2076560560162820116) (2026-07-13)
@@ -867,6 +868,7 @@ total_mentions: 1962
 - [TeachTheMachine](https://x.com/TeachTheMachine/status/2107883727473062003) (2026-10-08)
 - [TechByArti](https://x.com/TechByArti/status/2102669545131712912) (2026-09-24)
 - [TechByKillian](https://x.com/TechByKillian/status/2122902955087011928) (2026-11-18)
+- [TechByKillian](https://x.com/TechByKillian/status/2129074374137512276) (2026-12-06)
 - [TechCrunch](https://x.com/TechCrunch/status/2062622464362881423) (2026-06-08)
 - [TechWithLucy](https://x.com/TechWithLucy/status/2063195128379158819) (2026-12-05)
 - [TechWithTimm](https://x.com/TechWithTimm/status/2107108551172993387) (2026-10-12)
@@ -909,6 +911,7 @@ total_mentions: 1962
 - [UTobyM](https://x.com/UTobyM/status/2073349386596483135) (2026-07-05)
 - [UberEng](https://x.com/UberEng/status/2107546431854707085) (2026-10-07)
 - [Ukachukwu_CC](https://x.com/Ukachukwu_CC/status/2087412332565553387) (2026-08-12)
+- [Unnati_builds24](https://x.com/Unnati_builds24/status/2129114892317655531) (2026-12-06)
 - [Uty_bby](https://x.com/Uty_bby/status/2078013819444420734) (2026-07-17)
 - [VaibhavSisinty](https://x.com/VaibhavSisinty/status/2070741416649850898) (2026-06-28)
 - [VaibhavSisinty](https://x.com/VaibhavSisinty/status/2079823267750408589) (2026-07-28)
@@ -1080,6 +1083,7 @@ total_mentions: 1962
 - [ataiiam](https://x.com/ataiiam/status/2120951334665150885) (2026-11-13)
 - [athanzxyt](https://x.com/athanzxyt/status/2067660560607613032) (2026-06-19)
 - [atishayhyperke](https://x.com/atishayhyperke/status/2091163553893925326) (2026-08-23)
+- [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
 - [autonxyz](https://x.com/autonxyz/status/2107540605203034490) (2026-10-07)
 - [avilewis](https://x.com/avilewis/status/2079969472614633662) (2026-07-24)
 - [awesomekling](https://x.com/awesomekling/status/2102089363631059199) (2026-09-22)
@@ -1613,6 +1617,7 @@ total_mentions: 1962
 - [nmkr_io](https://x.com/nmkr_io/status/1857069687034523933) (2026-06-06)
 - [norvex1029](https://x.com/norvex1029/status/2087230353035440452) (2026-08-13)
 - [norvex1029](https://x.com/norvex1029/status/2091528114534863055) (2026-08-26)
+- [novaspivack](https://x.com/novaspivack/status/2129264332483776961) (2026-12-06)
 - [nsharma0813](https://x.com/nsharma0813/status/2117828707259920721) (2026-11-04)
 - [nukonuko](https://x.com/nukonuko/status/2102459898911203813) (2026-09-23)
 - [numerai](https://x.com/numerai/status/2111140758552277458) (2026-10-17)
@@ -1762,6 +1767,7 @@ total_mentions: 1962
 - [sauda_coder](https://x.com/sauda_coder/status/2100195671039160435) (2026-09-18)
 - [saudaziz](https://x.com/saudaziz/status/2110905004127408400) (2026-10-16)
 - [seeconvm](https://x.com/seeconvm/status/2096406550839537729) (2026-09-07)
+- [seeconvm](https://x.com/seeconvm/status/2128960172236132484) (2026-12-06)
 - [semrush](https://x.com/semrush/status/2107038587866804617) (2026-10-07)
 - [sentient_agency](https://x.com/sentient_agency/status/2062510703215546623) (2026-06-11)
 - [sentient_zh](https://x.com/sentient_zh/status/2066417986467189164) (2026-06-15)
@@ -1851,6 +1857,7 @@ total_mentions: 1962
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [svonava](https://x.com/svonava/status/2117664970762846449) (2026-11-04)
+- [svpino](https://x.com/svpino/status/2050593671326883974) (2026-12-06)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [swyx](https://x.com/swyx/status/2076155833428431012) (2026-07-12)
 - [synapz_group](https://x.com/synapz_group/status/2075492590288351469) (2026-07-11)

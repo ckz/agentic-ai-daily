@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 1538
+last_seen: 2026-12-06
+total_mentions: 1544
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -520,6 +520,7 @@ total_mentions: 1538
 - [Tailscale](https://x.com/Tailscale/status/2120173484202410393) (2026-11-15)
 - [Tanaypawar27](https://x.com/Tanaypawar27/status/2065300113254388162) (2026-06-12)
 - [Tanaypawar27](https://x.com/Tanaypawar27/status/2074344040125091936) (2026-07-07)
+- [TechByKillian](https://x.com/TechByKillian/status/2129074374137512276) (2026-12-06)
 - [TechCrunch](https://x.com/TechCrunch/status/2099955188467405227) (2026-09-16)
 - [TechCrunch](https://x.com/TechCrunch/status/2100269763549176222) (2026-09-20)
 - [TechWithTimm](https://x.com/TechWithTimm/status/2107108551172993387) (2026-10-12)
@@ -540,6 +541,7 @@ total_mentions: 1538
 - [TripoAI_Japan](https://x.com/TripoAI_Japan/status/2127611238373015791) (2026-12-01)
 - [UPing123zzz](https://x.com/UPing123zzz/status/2118624242556399660) (2026-11-09)
 - [UnTalNixon_exe](https://x.com/UnTalNixon_exe/status/2088051348331762012) (2026-08-16)
+- [Unnati_builds24](https://x.com/Unnati_builds24/status/2129114892317655531) (2026-12-06)
 - [UnrealEngine](https://x.com/UnrealEngine/status/2118025496571367475) (2026-11-05)
 - [UnslothAI](https://x.com/UnslothAI/status/2087177146662072546) (2026-08-12)
 - [V8X_Team](https://x.com/V8X_Team/status/2076066812458885461) (2026-07-12)
@@ -706,6 +708,7 @@ total_mentions: 1538
 - [askOkara](https://x.com/askOkara/status/2122351489104609554) (2026-11-18)
 - [astridtgtz](https://x.com/astridtgtz/status/2076645768471908554) (2026-07-14)
 - [athrix_codes](https://x.com/athrix_codes/status/2079987918660333709) (2026-07-25)
+- [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
 - [avastudio_](https://x.com/avastudio_/status/2122736603194094052) (2026-11-18)
 - [aymducking](https://x.com/aymducking/status/2126035832029303120) (2026-11-27)
 - [bakigulai](https://x.com/bakigulai/status/2089258113475944539) (2026-08-19)
@@ -1050,6 +1053,7 @@ total_mentions: 1538
 - [jescalan](https://x.com/jescalan/status/2098166165000306728) (2026-09-11)
 - [jessesibley_](https://x.com/jessesibley_/status/2107847162604450288) (2026-10-10)
 - [jkudish](https://x.com/jkudish/status/2100413576284712999) (2026-09-23)
+- [johnrush](https://x.com/johnrush/status/1897655569101779201) (2026-12-06)
 - [johnrush](https://x.com/johnrush/status/2100557934493131200) (2026-09-18)
 - [joncphillips](https://x.com/joncphillips/status/2099523736567255171) (2026-09-17)
 - [jonson_coder](https://x.com/jonson_coder/status/2124423564262871342) (2026-11-28)
@@ -1327,6 +1331,7 @@ total_mentions: 1538
 - [sairahul1](https://x.com/sairahul1/status/2102100799212146720) (2026-09-26)
 - [sakhil_ai](https://x.com/sakhil_ai/status/2067798126279397885) (2026-06-19)
 - [samgrows](https://x.com/samgrows/status/2088347296014446772) (2026-08-16)
+- [samuelbushii](https://x.com/samuelbushii/status/2129220853577531543) (2026-12-06)
 - [sanjeevSab17827](https://x.com/sanjeevSab17827/status/2096081496448913595) (2026-09-05)
 - [santtiagom_](https://x.com/santtiagom_/status/2095685798402064550) (2026-09-04)
 - [santtiagom_](https://x.com/santtiagom_/status/2097374607997084024) (2026-09-14)
@@ -1334,6 +1339,7 @@ total_mentions: 1538
 - [sean_t_strong](https://x.com/sean_t_strong/status/2120211018295238665) (2026-11-11)
 - [seeconvm](https://x.com/seeconvm/status/2084114434973171763) (2026-08-04)
 - [seeconvm](https://x.com/seeconvm/status/2087453527190745345) (2026-08-13)
+- [seeconvm](https://x.com/seeconvm/status/2128960172236132484) (2026-12-06)
 - [shadcn](https://x.com/shadcn/status/2125650883761332700) (2026-12-02)
 - [shannholmberg](https://x.com/shannholmberg/status/2099166725396922524) (2026-09-16)
 - [shao__meng](https://x.com/shao__meng/status/2114164780986679331) (2026-10-27)

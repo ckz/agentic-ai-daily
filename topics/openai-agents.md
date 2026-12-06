@@ -1,7 +1,7 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
+last_seen: 2026-12-06
 total_mentions: 140
 
 ## Related Tweets

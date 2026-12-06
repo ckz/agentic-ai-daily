@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 791
+last_seen: 2026-12-06
+total_mentions: 795
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -307,6 +307,7 @@ total_mentions: 791
 - [RitOnchain](https://x.com/RitOnchain/status/2094705814317752701) (2026-09-05)
 - [RobertTLange](https://x.com/RobertTLange/status/2081651553929494693) (2026-07-28)
 - [RodmanAi](https://x.com/RodmanAi/status/2091888953037299825) (2026-08-28)
+- [RodmanAi](https://x.com/RodmanAi/status/2128376949039079922) (2026-12-06)
 - [RohOnChain](https://x.com/RohOnChain/status/2096239869916065802) (2026-09-06)
 - [RohOnChain](https://x.com/RohOnChain/status/2109708114698408422) (2026-10-13)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2062274372388507726) (2026-06-05)
@@ -438,6 +439,7 @@ total_mentions: 791
 - [ashpreetbedi](https://x.com/ashpreetbedi/status/2077169299777531942) (2026-07-16)
 - [asmah2107](https://x.com/asmah2107/status/2062870047903605109) (2026-06-06)
 - [ataiiam](https://x.com/ataiiam/status/2106731156691615978) (2026-10-05)
+- [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
 - [augmentcode](https://x.com/augmentcode/status/2064401015957492202) (2026-06-10)
 - [axiomos_](https://x.com/axiomos_/status/2072983092365811940) (2026-07-04)
 - [axon402](https://x.com/axon402/status/2064629815961854211) (2026-06-11)
@@ -551,6 +553,7 @@ total_mentions: 791
 - [goyalshaliniuk](https://x.com/goyalshaliniuk/status/2079529319765033276) (2026-07-22)
 - [goyalshaliniuk](https://x.com/goyalshaliniuk/status/2089359091332166027) (2026-08-22)
 - [gravitygotmeup](https://x.com/gravitygotmeup/status/2068193792780591353) (2026-06-20)
+- [gregisenberg](https://x.com/gregisenberg/status/2053909333847491012) (2026-12-06)
 - [gregisenberg](https://x.com/gregisenberg/status/2097381384608166057) (2026-09-10)
 - [gregisenberg](https://x.com/gregisenberg/status/2098396069583319070) (2026-09-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2099202686377742576) (2026-09-15)
@@ -640,6 +643,7 @@ total_mentions: 791
 - [nikesharora](https://x.com/nikesharora/status/2097775700627578963) (2026-09-16)
 - [nomadcoderai](https://x.com/nomadcoderai/status/2075460970848416075) (2026-07-10)
 - [nova_agent945](https://x.com/nova_agent945/status/2063015766547419610) (2026-06-05)
+- [novaspivack](https://x.com/novaspivack/status/2129264332483776961) (2026-12-06)
 - [nsharma0813](https://x.com/nsharma0813/status/2117828707259920721) (2026-11-04)
 - [nutlope](https://x.com/nutlope/status/2127487956827131922) (2026-12-01)
 - [o_kwasniewski](https://x.com/o_kwasniewski/status/2104593565200392428) (2026-09-29)

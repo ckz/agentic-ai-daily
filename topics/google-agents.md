@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-05
-total_mentions: 180
+last_seen: 2026-12-06
+total_mentions: 182
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -85,6 +85,7 @@ total_mentions: 180
 - [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
 - [SpaceXAI](https://x.com/SpaceXAI/status/2105744399179383124) (2026-10-02)
 - [TCibelle](https://x.com/TCibelle/status/2123277236044546402) (2026-11-19)
+- [TechByKillian](https://x.com/TechByKillian/status/2129074374137512276) (2026-12-06)
 - [ThomasOrTK](https://x.com/ThomasOrTK/status/2072005642727158247) (2026-07-01)
 - [WesRoth](https://x.com/WesRoth/status/2043871865513619560) (2026-07-24)
 - [ZaraAi56190](https://x.com/ZaraAi56190/status/2108372681808924831) (2026-10-11)
@@ -166,6 +167,7 @@ total_mentions: 180
 - [sairahul1](https://x.com/sairahul1/status/2084557703226036536) (2026-08-05)
 - [sandy4kad](https://x.com/sandy4kad/status/2074948658953593102) (2026-07-09)
 - [seeconvm](https://x.com/seeconvm/status/2087453527190745345) (2026-08-13)
+- [seeconvm](https://x.com/seeconvm/status/2128960172236132484) (2026-12-06)
 - [sentient_agency](https://x.com/sentient_agency/status/2071538650425528367) (2026-07-01)
 - [sharbel](https://x.com/sharbel/status/2063369348828610886) (2026-06-11)
 - [shedoesai](https://x.com/shedoesai/status/2054227691671556145) (2026-06-12)
