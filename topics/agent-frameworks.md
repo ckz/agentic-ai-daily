@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 795
+last_seen: 2026-12-07
+total_mentions: 796
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -38,6 +38,7 @@ total_mentions: 795
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2107745162344734922) (2026-10-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2127017226054299820) (2026-12-05)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)

@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 182
+last_seen: 2026-12-07
+total_mentions: 184
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -27,6 +27,7 @@ total_mentions: 182
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2082991648703930561) (2026-08-05)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2120220567038984212) (2026-11-11)
 - [CNBC](https://x.com/CNBC/status/2104511561335181591) (2026-09-29)
+- [ChrisGPT](https://x.com/ChrisGPT/status/2010804702313652647) (2026-12-07)
 - [Creatify_AI](https://x.com/Creatify_AI/status/2064400985288802621) (2026-06-11)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2089423549379559718) (2026-08-19)
 - [DanKornas](https://x.com/DanKornas/status/2077647155179782297) (2026-07-16)
@@ -152,6 +153,7 @@ total_mentions: 182
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [mhp_guy](https://x.com/mhp_guy/status/2103594518453055700) (2026-09-28)
+- [mikefutia](https://x.com/mikefutia/status/2018758250674671714) (2026-12-07)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072629472306528655) (2026-07-03)
 - [painter_ja96705](https://x.com/painter_ja96705/status/2118197692870643911) (2026-11-05)
 - [petergyang](https://x.com/petergyang/status/2101862331345154469) (2026-09-21)

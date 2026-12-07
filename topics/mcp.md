@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 1544
+last_seen: 2026-12-07
+total_mentions: 1549
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -63,6 +63,7 @@ total_mentions: 1544
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2113197047943975145) (2026-10-27)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2123326198323568853) (2026-11-20)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2127017226054299820) (2026-12-05)
 - [AaronScottAI](https://x.com/AaronScottAI/status/2114690488779567313) (2026-10-30)
@@ -627,6 +628,7 @@ total_mentions: 1544
 - [abxxai](https://x.com/abxxai/status/2120909485971853791) (2026-11-13)
 - [abyssallD](https://x.com/abyssallD/status/2082264319492804953) (2026-07-30)
 - [adamuchigabriel](https://x.com/adamuchigabriel/status/2066299409894109286) (2026-06-15)
+- [adiix_official](https://x.com/adiix_official/status/2129587117969863015) (2026-12-07)
 - [adilinthewild](https://x.com/adilinthewild/status/2095177775422538130) (2026-09-08)
 - [adilinthewild](https://x.com/adilinthewild/status/2096501790774817240) (2026-09-08)
 - [adocomplete](https://x.com/adocomplete/status/2095186019067048044) (2026-09-08)
@@ -735,6 +737,7 @@ total_mentions: 1544
 - [birmeya](https://x.com/birmeya/status/2121346750602698801) (2026-11-15)
 - [birmeya](https://x.com/birmeya/status/2121673796088471868) (2026-11-16)
 - [birmeya](https://x.com/birmeya/status/2121966114091544944) (2026-11-16)
+- [birmeya](https://x.com/birmeya/status/2129292306331193441) (2026-12-07)
 - [biswaasen](https://x.com/biswaasen/status/2072065994152145370) (2026-07-01)
 - [blueemi99](https://x.com/blueemi99/status/2095984946846355510) (2026-09-11)
 - [blurmask](https://x.com/blurmask/status/2125952804053291517) (2026-11-28)
@@ -1405,6 +1408,7 @@ total_mentions: 1544
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
 - [svpino](https://x.com/svpino/status/2065079108959363290) (2026-06-12)
+- [swapnakpanda](https://x.com/swapnakpanda/status/2126398856330117177) (2026-12-07)
 - [swarms_corp](https://x.com/swarms_corp/status/2106141570047054003) (2026-10-03)
 - [swing_ka_sultan](https://x.com/swing_ka_sultan/status/2124827809042579635) (2026-11-28)
 - [systemdesignone](https://x.com/systemdesignone/status/2097389489408594192) (2026-09-09)
@@ -1528,6 +1532,7 @@ total_mentions: 1544
 - [xikhar](https://x.com/xikhar/status/2082220460486639929) (2026-07-29)
 - [y_sugi_it](https://x.com/y_sugi_it/status/2095302562505449951) (2026-09-03)
 - [yacineMTB](https://x.com/yacineMTB/status/2098181692447924655) (2026-09-11)
+- [ycombinator](https://x.com/ycombinator/status/2044445649538809985) (2026-12-07)
 - [yetone](https://x.com/yetone/status/2115666512396906824) (2026-10-29)
 - [yousefrol](https://x.com/yousefrol/status/2095443270604108143) (2026-09-10)
 - [yozm_it](https://x.com/yozm_it/status/2071417501792211397) (2026-06-29)

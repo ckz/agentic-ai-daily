@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 1033
+last_seen: 2026-12-07
+total_mentions: 1037
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -149,6 +149,7 @@ total_mentions: 1033
 - [DevanshuXi](https://x.com/DevanshuXi/status/2094134298266026161) (2026-09-02)
 - [Dhruvam987](https://x.com/Dhruvam987/status/2067811478485582025) (2026-06-19)
 - [Didotxyz_](https://x.com/Didotxyz_/status/2121211483660972451) (2026-11-14)
+- [DinoAlabre23](https://x.com/DinoAlabre23/status/2112631067807039550) (2026-12-07)
 - [Dylan_txa_](https://x.com/Dylan_txa_/status/2095140253149352266) (2026-09-03)
 - [Dylan_txa_](https://x.com/Dylan_txa_/status/2095443899015663890) (2026-09-05)
 - [Dylan_txa_](https://x.com/Dylan_txa_/status/2106877880416215342) (2026-10-06)
@@ -350,6 +351,7 @@ total_mentions: 1033
 - [StartupArchive_](https://x.com/StartupArchive_/status/2061052571876520406) (2026-06-07)
 - [StephNass](https://x.com/StephNass/status/2127024799197102516) (2026-11-30)
 - [Steve8708](https://x.com/Steve8708/status/2041909436059615442) (2026-06-06)
+- [Steve_GTM](https://x.com/Steve_GTM/status/2117036830902427931) (2026-12-07)
 - [StockSavvyShay](https://x.com/StockSavvyShay/status/2106121027948605702) (2026-10-04)
 - [StockSavvyShay](https://x.com/StockSavvyShay/status/2113744308063076439) (2026-10-24)
 - [Suhail](https://x.com/Suhail/status/2096400764126318843) (2026-09-06)
@@ -551,6 +553,7 @@ total_mentions: 1033
 - [craigweiss](https://x.com/craigweiss/status/2072127436310110488) (2026-07-01)
 - [creem_io](https://x.com/creem_io/status/2100479871466020889) (2026-09-20)
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/1872809091799875592) (2026-06-29)
+- [cv_alphas](https://x.com/cv_alphas/status/2099516930042605904) (2026-12-07)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2076868034812096748) (2026-07-14)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2120739625841123546) (2026-11-12)
 - [cyvanessali](https://x.com/cyvanessali/status/2114083981549515019) (2026-10-25)
@@ -730,6 +733,7 @@ total_mentions: 1033
 - [kirillk_web3](https://x.com/kirillk_web3/status/2098902710120743088) (2026-09-14)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2019152438910165393) (2026-06-13)
 - [kmr_dilip](https://x.com/kmr_dilip/status/2084154599183929363) (2026-08-06)
+- [konig0000](https://x.com/konig0000/status/2112741419412840808) (2026-12-07)
 - [kseniam0s](https://x.com/kseniam0s/status/2069540568615604610) (2026-06-27)
 - [kseniam0s](https://x.com/kseniam0s/status/2099194454758523021) (2026-09-16)
 - [kseniam0s](https://x.com/kseniam0s/status/2099593754659459507) (2026-09-16)

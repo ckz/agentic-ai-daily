@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 1969
+last_seen: 2026-12-07
+total_mentions: 1978
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -137,6 +137,7 @@ total_mentions: 1969
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2119699984941768960) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2122155151511437784) (2026-11-18)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2127017226054299820) (2026-12-05)
 - [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
@@ -163,6 +164,7 @@ total_mentions: 1969
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2110558782862340205) (2026-10-21)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2123710445630726223) (2026-11-27)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2125416684924358968) (2026-11-27)
+- [Akanimo_dx](https://x.com/Akanimo_dx/status/2129273595733884985) (2026-12-07)
 - [Akasheth_](https://x.com/Akasheth_/status/2063933265954918837) (2026-06-10)
 - [Alacritic_Super](https://x.com/Alacritic_Super/status/2088341517744361787) (2026-08-19)
 - [AleksDoesCode](https://x.com/AleksDoesCode/status/2100500636940849250) (2026-09-20)
@@ -310,6 +312,7 @@ total_mentions: 1969
 - [ChillTRD](https://x.com/ChillTRD/status/2113024030261563775) (2026-10-22)
 - [ChiomaChukwura2](https://x.com/ChiomaChukwura2/status/2085162277288976842) (2026-08-09)
 - [ChiomaChukwura2](https://x.com/ChiomaChukwura2/status/2085542169385836992) (2026-08-09)
+- [ChrisGPT](https://x.com/ChrisGPT/status/2010804702313652647) (2026-12-07)
 - [ClaudeDevs](https://x.com/ClaudeDevs/status/2113328526413996100) (2026-10-23)
 - [ClaudeDevs](https://x.com/ClaudeDevs/status/2125289794871963935) (2026-11-25)
 - [Clawnch_Bot](https://x.com/Clawnch_Bot/status/2069463550788067626) (2026-06-29)
@@ -660,6 +663,7 @@ total_mentions: 1969
 - [N01ennn](https://x.com/N01ennn/status/2089455117716406706) (2026-08-18)
 - [N01ennn](https://x.com/N01ennn/status/2111888466829303973) (2026-10-19)
 - [NFTCPS](https://x.com/NFTCPS/status/2063088254560407926) (2026-06-13)
+- [NFT_Nadiyaa](https://x.com/NFT_Nadiyaa/status/2097910220253167876) (2026-12-07)
 - [NFT_Nadiyaa](https://x.com/NFT_Nadiyaa/status/2121828069585621433) (2026-11-15)
 - [NVIDIAAI](https://x.com/NVIDIAAI/status/2111488462264410553) (2026-10-22)
 - [NVIDIAAP](https://x.com/NVIDIAAP/status/2066370113733787732) (2026-06-15)
@@ -802,6 +806,7 @@ total_mentions: 1969
 - [Sainoleno](https://x.com/Sainoleno/status/2103681716833615944) (2026-09-27)
 - [SakanaAILabs](https://x.com/SakanaAILabs/status/2077528494775603313) (2026-07-16)
 - [SalesforceNews](https://x.com/SalesforceNews/status/2118804327473250564) (2026-12-01)
+- [SamMobiles](https://x.com/SamMobiles/status/2121643264134574368) (2026-12-07)
 - [SandeepanNandi](https://x.com/SandeepanNandi/status/2068236605144580536) (2026-06-20)
 - [Saronic](https://x.com/Saronic/status/2077801200477421981) (2026-07-19)
 - [Sau5ai](https://x.com/Sau5ai/status/2068580594448261325) (2026-06-21)
@@ -898,6 +903,7 @@ total_mentions: 1969
 - [TokenGremlin](https://x.com/TokenGremlin/status/2104985693319500226) (2026-10-06)
 - [TokenizedPod](https://x.com/TokenizedPod/status/2079219793299746929) (2026-07-22)
 - [TollyLabs](https://x.com/TollyLabs/status/2114681464176447898) (2026-10-29)
+- [TollyLabs](https://x.com/TollyLabs/status/2115077702604513696) (2026-12-07)
 - [Tolu_Atanda](https://x.com/Tolu_Atanda/status/2077969124701990988) (2026-07-17)
 - [TonyTheAristotl](https://x.com/TonyTheAristotl/status/2075243763891364291) (2026-07-10)
 - [TracNetwork](https://x.com/TracNetwork/status/2072687224844382340) (2026-07-03)
@@ -988,6 +994,7 @@ total_mentions: 1969
 - [aaron520bin](https://x.com/aaron520bin/status/2116737284603257259) (2026-11-01)
 - [abacusai](https://x.com/abacusai/status/2067833694665261522) (2026-06-19)
 - [abhishek__AI](https://x.com/abhishek__AI/status/2068588008648142910) (2026-06-21)
+- [abhshkdz](https://x.com/abhshkdz/status/1998799861983170986) (2026-12-07)
 - [adamgoldstein13](https://x.com/adamgoldstein13/status/2086784922950484125) (2026-08-11)
 - [adxtyahq](https://x.com/adxtyahq/status/2062090077296283932) (2026-06-08)
 - [agensix](https://x.com/agensix/status/2128277533929943498) (2026-12-03)
@@ -1379,6 +1386,7 @@ total_mentions: 1969
 - [grinich](https://x.com/grinich/status/2118743983912624590) (2026-11-07)
 - [gudanglifehack](https://x.com/gudanglifehack/status/2068581325767102474) (2026-06-21)
 - [gumterver100](https://x.com/gumterver100/status/2087078337235628286) (2026-08-11)
+- [guohao_li](https://x.com/guohao_li/status/2120593905502785600) (2026-12-07)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2078979637804187793) (2026-07-21)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2083932817738666010) (2026-08-04)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2084341524125397142) (2026-08-04)
@@ -1898,6 +1906,7 @@ total_mentions: 1969
 - [thomasgauvin](https://x.com/thomasgauvin/status/2062512156076048447) (2026-06-06)
 - [thompson_akhat](https://x.com/thompson_akhat/status/2065333327314276641) (2026-06-12)
 - [tiger_research_](https://x.com/tiger_research_/status/2080227252134879655) (2026-07-24)
+- [tison1096](https://x.com/tison1096/status/2128793535063511337) (2026-12-07)
 - [toady_hawk](https://x.com/toady_hawk/status/2119175952559403134) (2026-11-08)
 - [tobi](https://x.com/tobi/status/2102090718546198790) (2026-09-22)
 - [tom_doerr](https://x.com/tom_doerr/status/2064801113354711438) (2026-06-15)

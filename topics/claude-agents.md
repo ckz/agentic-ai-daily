@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 458
+last_seen: 2026-12-07
+total_mentions: 464
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -30,6 +30,7 @@ total_mentions: 458
 - [AISystems_hq](https://x.com/AISystems_hq/status/2117973401264652324) (2026-11-06)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2095414392557068291) (2026-09-04)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2121101551074742645) (2026-11-13)
+- [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
 - [AbirOnAI](https://x.com/AbirOnAI/status/2127921472115294230) (2026-12-02)
 - [AdelDeveloperX](https://x.com/AdelDeveloperX/status/2074195359199375745) (2026-07-07)
@@ -107,6 +108,7 @@ total_mentions: 458
 - [Ishh_021](https://x.com/Ishh_021/status/2111323046527312082) (2026-10-24)
 - [ItsSnibby](https://x.com/ItsSnibby/status/2115465295502639441) (2026-10-29)
 - [JJEnglert](https://x.com/JJEnglert/status/2064420538798260388) (2026-06-10)
+- [JayBisen473370](https://x.com/JayBisen473370/status/2086661690381451284) (2026-12-07)
 - [JesseisCooking](https://x.com/JesseisCooking/status/2103383326543495485) (2026-10-01)
 - [Jeyxbt](https://x.com/Jeyxbt/status/2067866973497868794) (2026-06-19)
 - [Kiiiiira777](https://x.com/Kiiiiira777/status/2118759929947328571) (2026-11-07)
@@ -211,6 +213,7 @@ total_mentions: 458
 - [ataiiam](https://x.com/ataiiam/status/2120951334665150885) (2026-11-13)
 - [atulkumarzz](https://x.com/atulkumarzz/status/2108191514811842742) (2026-10-09)
 - [bcherny](https://x.com/bcherny/status/2064431111154053187) (2026-06-15)
+- [bcherny](https://x.com/bcherny/status/2102543349102338309) (2026-12-07)
 - [bcherny](https://x.com/bcherny/status/2113333859907747871) (2026-10-23)
 - [beamnxw](https://x.com/beamnxw/status/2080600136456060958) (2026-08-01)
 - [beamnxw](https://x.com/beamnxw/status/2090553472865419568) (2026-08-21)
@@ -269,6 +272,7 @@ total_mentions: 458
 - [davidim](https://x.com/davidim/status/2098353617816461689) (2026-09-12)
 - [deanwperkins](https://x.com/deanwperkins/status/2120509133463986668) (2026-11-16)
 - [dee_hw](https://x.com/dee_hw/status/2089388227971219643) (2026-08-18)
+- [dejavucoder](https://x.com/dejavucoder/status/1996207749382987966) (2026-12-07)
 - [dhruvalgolakiya](https://x.com/dhruvalgolakiya/status/2105224441357840830) (2026-10-02)
 - [digitalocean](https://x.com/digitalocean/status/2102414817797550320) (2026-09-24)
 - [dioscuri](https://x.com/dioscuri/status/2103848836469084516) (2026-09-30)
@@ -337,6 +341,7 @@ total_mentions: 458
 - [kloss_xyz](https://x.com/kloss_xyz/status/2099714012867178531) (2026-09-19)
 - [kobaHUB](https://x.com/kobaHUB/status/2071874384466198957) (2026-07-04)
 - [kunalstwt](https://x.com/kunalstwt/status/2073978095644643520) (2026-07-06)
+- [learnbyIsmail](https://x.com/learnbyIsmail/status/2047930624867242233) (2026-12-07)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
 - [leviackermanft](https://x.com/leviackermanft/status/2126545157957063096) (2026-11-28)
 - [lionel_mora](https://x.com/lionel_mora/status/2123464205525221709) (2026-11-20)
@@ -398,6 +403,7 @@ total_mentions: 458
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2092970481423192328) (2026-09-03)
 - [rvaniaaaa](https://x.com/rvaniaaaa/status/2111904670226563170) (2026-10-20)
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)
+- [s_mohinii](https://x.com/s_mohinii/status/2027005238775853261) (2026-12-07)
 - [s_mohinii](https://x.com/s_mohinii/status/2127938128698909022) (2026-12-02)
 - [sairahul1](https://x.com/sairahul1/status/2072391955544412595) (2026-07-03)
 - [sairahul1](https://x.com/sairahul1/status/2077326742218539296) (2026-07-18)

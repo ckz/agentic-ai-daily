@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-06
-total_mentions: 140
+last_seen: 2026-12-07
+total_mentions: 142
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -28,6 +28,7 @@ total_mentions: 140
 - [Brainm8ion](https://x.com/Brainm8ion/status/2087751034944803135) (2026-08-13)
 - [CNBC](https://x.com/CNBC/status/2104511561335181591) (2026-09-29)
 - [CerfiaFR](https://x.com/CerfiaFR/status/2105003667736973625) (2026-10-04)
+- [ChrisGPT](https://x.com/ChrisGPT/status/2010804702313652647) (2026-12-07)
 - [ChrisGPT](https://x.com/ChrisGPT/status/2102252424232648898) (2026-09-22)
 - [ClementDelangue](https://x.com/ClementDelangue/status/2104597818606338298) (2026-09-29)
 - [Cointelegraph](https://x.com/Cointelegraph/status/2064900509933175066) (2026-06-11)
@@ -93,6 +94,7 @@ total_mentions: 140
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
 - [danikkk_wqs](https://x.com/danikkk_wqs/status/2127081307427459521) (2026-11-30)
 - [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
+- [dejavucoder](https://x.com/dejavucoder/status/1996207749382987966) (2026-12-07)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [doodlestein](https://x.com/doodlestein/status/2090862143402860859) (2026-08-22)
 - [dotey](https://x.com/dotey/status/2105035958831718416) (2026-10-06)
