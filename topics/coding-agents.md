@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 275
+last_seen: 2026-12-08
+total_mentions: 280
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -86,6 +86,7 @@ total_mentions: 275
 - [Polymarket](https://x.com/Polymarket/status/2048890643934482809) (2026-11-14)
 - [Priyannkaaaa](https://x.com/Priyannkaaaa/status/2083851157324046649) (2026-08-03)
 - [Promixyz](https://x.com/Promixyz/status/2107053360700375520) (2026-10-12)
+- [RealMarvelX](https://x.com/RealMarvelX/status/2129165422322675820) (2026-12-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2102318232296415677) (2026-09-29)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112449992346517755) (2026-10-23)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
@@ -178,6 +179,7 @@ total_mentions: 275
 - [flxrnc](https://x.com/flxrnc/status/2125681086722097551) (2026-12-01)
 - [ginacostag_](https://x.com/ginacostag_/status/2107123580672541113) (2026-10-12)
 - [gippp69](https://x.com/gippp69/status/2088943002467115352) (2026-08-17)
+- [github](https://x.com/github/status/2129988989159633268) (2026-12-08)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2124496621677277492) (2026-11-24)
 - [gokulr](https://x.com/gokulr/status/2062638283100930085) (2026-06-08)
 - [gokulr](https://x.com/gokulr/status/2071692278582890889) (2026-08-02)
@@ -222,6 +224,8 @@ total_mentions: 275
 - [moalsufi](https://x.com/moalsufi/status/2118932471559405786) (2026-11-07)
 - [monmiglobal](https://x.com/monmiglobal/status/2071399421997359236) (2026-06-29)
 - [monokern](https://x.com/monokern/status/2118370857647018335) (2026-11-07)
+- [monokern](https://x.com/monokern/status/2127451414196531219) (2026-12-08)
+- [monokern](https://x.com/monokern/status/2128473121065677199) (2026-12-08)
 - [neropursue](https://x.com/neropursue/status/2089263766428950683) (2026-10-09)
 - [nicklaunches](https://x.com/nicklaunches/status/2129380343417540988) (2026-12-06)
 - [noechague](https://x.com/noechague/status/2115881352822493630) (2026-10-30)
@@ -266,6 +270,7 @@ total_mentions: 275
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2112926633594364248) (2026-10-23)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2081680037544427793) (2026-07-28)
 - [tomgreenwald](https://x.com/tomgreenwald/status/2068008885018062868) (2026-06-20)
+- [trq212](https://x.com/trq212/status/1975243734083379662) (2026-12-08)
 - [unclejohnny101](https://x.com/unclejohnny101/status/2079728030310969809) (2026-07-22)
 - [undefinedKi](https://x.com/undefinedKi/status/2071931934012211642) (2026-07-02)
 - [undefinedKi](https://x.com/undefinedKi/status/2086440382808600645) (2026-08-10)

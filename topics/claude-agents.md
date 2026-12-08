@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 464
+last_seen: 2026-12-08
+total_mentions: 468
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -149,6 +149,7 @@ total_mentions: 464
 - [Revolt_Fi](https://x.com/Revolt_Fi/status/2079266777163522467) (2026-07-21)
 - [RihardJarc](https://x.com/RihardJarc/status/2112562002958692392) (2026-10-21)
 - [RohOnChain](https://x.com/RohOnChain/status/2102790572281139213) (2026-09-25)
+- [RohOnChain](https://x.com/RohOnChain/status/2128860237600116961) (2026-12-08)
 - [Rose_MaryIRL](https://x.com/Rose_MaryIRL/status/2120129373454074233) (2026-11-13)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2074618209073078367) (2026-07-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080046477322105256) (2026-07-23)
@@ -374,6 +375,7 @@ total_mentions: 464
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
+- [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2100505456129019911) (2026-09-18)
@@ -381,6 +383,7 @@ total_mentions: 464
 - [officialbunnyos](https://x.com/officialbunnyos/status/2089938164916060444) (2026-08-19)
 - [om_patel5](https://x.com/om_patel5/status/2099683744781111419) (2026-09-17)
 - [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
+- [omooretweets](https://x.com/omooretweets/status/2130055092103700841) (2026-12-08)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
 - [phyre_0x](https://x.com/phyre_0x/status/2127993089465696562) (2026-12-03)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
@@ -443,6 +446,7 @@ total_mentions: 464
 - [timsneath](https://x.com/timsneath/status/2072479088661651612) (2026-07-02)
 - [tobiadonadon_](https://x.com/tobiadonadon_/status/2122454923103305879) (2026-11-17)
 - [tom_doerr](https://x.com/tom_doerr/status/2121471758234501493) (2026-11-14)
+- [trq212](https://x.com/trq212/status/1975243734083379662) (2026-12-08)
 - [trq212](https://x.com/trq212/status/2108689101503566319) (2026-10-10)
 - [trycua](https://x.com/trycua/status/2112228154651881479) (2026-10-20)
 - [tylertracy321](https://x.com/tylertracy321/status/2110598651609489889) (2026-10-16)

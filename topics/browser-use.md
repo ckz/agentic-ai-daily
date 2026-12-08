@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-07
-total_mentions: 73
+last_seen: 2026-12-08
+total_mentions: 74
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -63,6 +63,7 @@ total_mentions: 73
 - [kylejeong](https://x.com/kylejeong/status/2100622054945095934) (2026-09-24)
 - [mfishbein](https://x.com/mfishbein/status/2081031938228232360) (2026-07-27)
 - [mvanhorn](https://x.com/mvanhorn/status/2100788572316139655) (2026-09-18)
+- [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [omarsar0](https://x.com/omarsar0/status/1715491139053121839) (2026-09-08)
 - [omooretweets](https://x.com/omooretweets/status/2117784346430197880) (2026-11-04)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)

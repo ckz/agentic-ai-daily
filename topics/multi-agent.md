@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 503
+last_seen: 2026-12-08
+total_mentions: 506
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -312,6 +312,8 @@ total_mentions: 503
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
+- [e_opore](https://x.com/e_opore/status/2129884554194289034) (2026-12-08)
 - [eigenlabs](https://x.com/eigenlabs/status/2062540745601384785) (2026-06-08)
 - [elder_plinius](https://x.com/elder_plinius/status/2073579120135664102) (2026-07-05)
 - [elora_khatun](https://x.com/elora_khatun/status/2074711871069032615) (2026-07-08)
@@ -505,6 +507,7 @@ total_mentions: 503
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)
 - [vishalsingh2972](https://x.com/vishalsingh2972/status/2107389299633405956) (2026-10-07)
 - [witcheer](https://x.com/witcheer/status/2110324741567287779) (2026-10-19)
+- [wtf4uk](https://x.com/wtf4uk/status/2128903471575261237) (2026-12-08)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)
 - [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)

@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 1978
+last_seen: 2026-12-08
+total_mentions: 1989
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -245,6 +245,7 @@ total_mentions: 1978
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2110893784422908225) (2026-10-16)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2113688083145314416) (2026-10-24)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2120220567038984212) (2026-11-11)
+- [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2128177998482588033) (2026-12-08)
 - [Artificialunbox](https://x.com/Artificialunbox/status/2068215362114715908) (2026-06-20)
 - [Atinux](https://x.com/Atinux/status/2115749030957547715) (2026-10-30)
 - [Aura_Assistant](https://x.com/Aura_Assistant/status/2116191580063404100) (2026-10-31)
@@ -654,6 +655,7 @@ total_mentions: 1978
 - [MoonDevOnYT](https://x.com/MoonDevOnYT/status/2072462757379612916) (2026-07-07)
 - [Motionfly_co](https://x.com/Motionfly_co/status/2089054633121419468) (2026-08-17)
 - [MrOnsase](https://x.com/MrOnsase/status/2075841247223165124) (2026-07-11)
+- [Mr_Buzzoni](https://x.com/Mr_Buzzoni/status/2129880937781432822) (2026-12-08)
 - [Mr_CryptoNest](https://x.com/Mr_CryptoNest/status/2077018071340912776) (2026-07-16)
 - [Mr_Salio](https://x.com/Mr_Salio/status/2079174410330935630) (2026-07-26)
 - [MunnaDomainer](https://x.com/MunnaDomainer/status/2068581514678518144) (2026-06-21)
@@ -686,6 +688,7 @@ total_mentions: 1978
 - [Nozelcode](https://x.com/Nozelcode/status/2098804780659286041) (2026-09-16)
 - [NuryVittachi](https://x.com/NuryVittachi/status/2085178025055031587) (2026-08-11)
 - [OGFIGO](https://x.com/OGFIGO/status/2119994856189902896) (2026-11-17)
+- [OMOREYY___](https://x.com/OMOREYY___/status/2129802991750262980) (2026-12-08)
 - [OSACrypto1](https://x.com/OSACrypto1/status/2093684531731603613) (2026-08-30)
 - [OSODaycom](https://x.com/OSODaycom/status/2126729621995679834) (2026-11-30)
 - [OfirEhrlich](https://x.com/OfirEhrlich/status/2118357800648659127) (2026-11-07)
@@ -780,6 +783,7 @@ total_mentions: 1978
 - [RohOnChain](https://x.com/RohOnChain/status/2083255916221370588) (2026-08-01)
 - [RohOnChain](https://x.com/RohOnChain/status/2088307915967070413) (2026-08-16)
 - [RohOnChain](https://x.com/RohOnChain/status/2109708114698408422) (2026-10-13)
+- [RohOnChain](https://x.com/RohOnChain/status/2128860237600116961) (2026-12-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2019422133395611915) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2055668343743590615) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080046477322105256) (2026-07-23)
@@ -1296,6 +1300,8 @@ total_mentions: 1978
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
+- [e_opore](https://x.com/e_opore/status/2129884554194289034) (2026-12-08)
 - [edinsoncode](https://x.com/edinsoncode/status/2089677825125368297) (2026-08-19)
 - [efecim1sn](https://x.com/efecim1sn/status/2070586181566538161) (2026-06-27)
 - [efipm](https://x.com/efipm/status/2031736307781611664) (2026-10-12)
@@ -1360,6 +1366,7 @@ total_mentions: 1978
 - [gippp69](https://x.com/gippp69/status/2088689999076352156) (2026-08-16)
 - [gippp69](https://x.com/gippp69/status/2088943002467115352) (2026-08-17)
 - [github](https://x.com/github/status/2064402372961484864) (2026-06-11)
+- [github](https://x.com/github/status/2129988989159633268) (2026-12-08)
 - [gkisokay](https://x.com/gkisokay/status/1931559290382459105) (2026-10-20)
 - [gkisokay](https://x.com/gkisokay/status/2020853629306212478) (2026-07-25)
 - [gneubig](https://x.com/gneubig/status/2072730570304430183) (2026-07-03)
@@ -1605,6 +1612,7 @@ total_mentions: 1978
 - [mvanhorn](https://x.com/mvanhorn/status/2061978364391592110) (2026-06-07)
 - [mvanhorn](https://x.com/mvanhorn/status/2074955232728281432) (2026-07-09)
 - [mvanhorn](https://x.com/mvanhorn/status/2122500988968022290) (2026-11-17)
+- [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [mynameisdesmond](https://x.com/mynameisdesmond/status/2122721423445885034) (2026-11-18)
 - [myshell_ai](https://x.com/myshell_ai/status/1874804449023266943) (2026-07-10)
 - [nabeelqu](https://x.com/nabeelqu/status/2094208251688595676) (2026-09-06)
@@ -1655,6 +1663,7 @@ total_mentions: 1978
 - [omarsar0](https://x.com/omarsar0/status/2116942815150157871) (2026-11-02)
 - [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
 - [omooretweets](https://x.com/omooretweets/status/2117784346430197880) (2026-11-04)
+- [omooretweets](https://x.com/omooretweets/status/2130055092103700841) (2026-12-08)
 - [open_founder](https://x.com/open_founder/status/2104953677031055649) (2026-10-02)
 - [open_founder](https://x.com/open_founder/status/2108596016001785940) (2026-10-10)
 - [openart_ai](https://x.com/openart_ai/status/2067650953478652126) (2026-06-19)
@@ -1802,6 +1811,7 @@ total_mentions: 1978
 - [shikamarutsai](https://x.com/shikamarutsai/status/2119197676415877128) (2026-11-08)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2120275993088925734) (2026-11-12)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2121682208532688904) (2026-11-15)
+- [shikamarutsai](https://x.com/shikamarutsai/status/2129936079340151065) (2026-12-08)
 - [shiqway92](https://x.com/shiqway92/status/2081403424986239014) (2026-07-28)
 - [shiri_shh](https://x.com/shiri_shh/status/2060434223299998179) (2026-06-05)
 - [shiri_shh](https://x.com/shiri_shh/status/2061426931162288614) (2026-06-06)
@@ -1942,6 +1952,7 @@ total_mentions: 1978
 - [useAtelier](https://x.com/useAtelier/status/2069432826827583560) (2026-06-29)
 - [useOttoAI](https://x.com/useOttoAI/status/2072002562748780717) (2026-07-01)
 - [usedotai](https://x.com/usedotai/status/2110400512025637104) (2026-10-21)
+- [usekernel](https://x.com/usekernel/status/2127753489153507704) (2026-12-08)
 - [usmanconsulting](https://x.com/usmanconsulting/status/2067820450856792274) (2026-06-19)
 - [vicky_grok](https://x.com/vicky_grok/status/2070074685669470672) (2026-06-29)
 - [victor_explore](https://x.com/victor_explore/status/2068553997624201627) (2026-06-21)

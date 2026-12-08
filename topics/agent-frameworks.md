@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 796
+last_seen: 2026-12-08
+total_mentions: 800
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -238,6 +238,7 @@ total_mentions: 796
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2108252913621692754) (2026-10-10)
+- [LearnWithBrij](https://x.com/LearnWithBrij/status/2129643569757753825) (2026-12-08)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LimestoneHQ](https://x.com/LimestoneHQ/status/2076310897660772466) (2026-07-13)
 - [Liyana_Coder](https://x.com/Liyana_Coder/status/2125925127967899922) (2026-12-01)
@@ -311,6 +312,7 @@ total_mentions: 796
 - [RodmanAi](https://x.com/RodmanAi/status/2128376949039079922) (2026-12-06)
 - [RohOnChain](https://x.com/RohOnChain/status/2096239869916065802) (2026-09-06)
 - [RohOnChain](https://x.com/RohOnChain/status/2109708114698408422) (2026-10-13)
+- [RohOnChain](https://x.com/RohOnChain/status/2128860237600116961) (2026-12-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2062274372388507726) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2093183037475536942) (2026-08-28)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2098060174460424208) (2026-09-11)
@@ -523,6 +525,8 @@ total_mentions: 796
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
+- [e_opore](https://x.com/e_opore/status/2129884554194289034) (2026-12-08)
 - [ecomchigga](https://x.com/ecomchigga/status/2065176267637297566) (2026-06-13)
 - [ekkostudio](https://x.com/ekkostudio/status/2107329859580047871) (2026-10-06)
 - [elizaOS](https://x.com/elizaOS/status/1874223078403682672) (2026-07-10)

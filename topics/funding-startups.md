@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 1037
+last_seen: 2026-12-08
+total_mentions: 1039
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -858,6 +858,7 @@ total_mentions: 1037
 - [pulkitology](https://x.com/pulkitology/status/2112564529905221861) (2026-10-22)
 - [qasimbizs](https://x.com/qasimbizs/status/2108213013027373084) (2026-10-09)
 - [quantbagel](https://x.com/quantbagel/status/2125650766438523377) (2026-11-28)
+- [quietoraclex](https://x.com/quietoraclex/status/2130062940418039997) (2026-12-08)
 - [rahulbais136](https://x.com/rahulbais136/status/2077192536335192463) (2026-07-15)
 - [rauchg](https://x.com/rauchg/status/2088735125744070932) (2026-08-18)
 - [ravikiran_dev7](https://x.com/ravikiran_dev7/status/2088373187981828420) (2026-08-16)
@@ -1000,6 +1001,7 @@ total_mentions: 1037
 - [undefinedKi](https://x.com/undefinedKi/status/2096224107121516997) (2026-09-06)
 - [unusual_whales](https://x.com/unusual_whales/status/2069766741404844484) (2026-07-01)
 - [unusual_whales](https://x.com/unusual_whales/status/2079702282443293037) (2026-07-24)
+- [usekernel](https://x.com/usekernel/status/2127753489153507704) (2026-12-08)
 - [vahidf24](https://x.com/vahidf24/status/2101063577838764467) (2026-09-19)
 - [vanshuETH](https://x.com/vanshuETH/status/2098766183726227823) (2026-09-17)
 - [var_epsilon](https://x.com/var_epsilon/status/2113024401147085241) (2026-10-23)

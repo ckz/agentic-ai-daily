@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-07
-total_mentions: 184
+last_seen: 2026-12-08
+total_mentions: 185
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -155,6 +155,7 @@ total_mentions: 184
 - [mhp_guy](https://x.com/mhp_guy/status/2103594518453055700) (2026-09-28)
 - [mikefutia](https://x.com/mikefutia/status/2018758250674671714) (2026-12-07)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072629472306528655) (2026-07-03)
+- [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [painter_ja96705](https://x.com/painter_ja96705/status/2118197692870643911) (2026-11-05)
 - [petergyang](https://x.com/petergyang/status/2101862331345154469) (2026-09-21)
 - [pitdesi](https://x.com/pitdesi/status/2090579987778937159) (2026-08-25)

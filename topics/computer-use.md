@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-07
-total_mentions: 227
+last_seen: 2026-12-08
+total_mentions: 230
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -131,6 +131,7 @@ total_mentions: 227
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
+- [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
 - [ehsanik](https://x.com/ehsanik/status/2070544602164330561) (2026-06-27)
 - [ephraim888sun](https://x.com/ephraim888sun/status/2122911791126614166) (2026-11-20)
 - [evilrabbit_](https://x.com/evilrabbit_/status/2116581580995194985) (2026-11-01)
@@ -179,6 +180,7 @@ total_mentions: 227
 - [mikoto2000](https://x.com/mikoto2000/status/2099270333522186365) (2026-09-14)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2075469825514824153) (2026-07-10)
 - [milindlabs](https://x.com/milindlabs/status/2087289803964559746) (2026-08-14)
+- [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [n2parko](https://x.com/n2parko/status/2113664565858975758) (2026-10-24)
 - [nealkhosla](https://x.com/nealkhosla/status/2106494469118013844) (2026-10-04)
 - [nicbstme](https://x.com/nicbstme/status/2088014852954669300) (2026-08-14)
@@ -223,6 +225,7 @@ total_mentions: 227
 - [trycua](https://x.com/trycua/status/2103498682532253734) (2026-09-26)
 - [trycua](https://x.com/trycua/status/2118754889329230241) (2026-11-07)
 - [trycua](https://x.com/trycua/status/2122394591139975251) (2026-11-21)
+- [usekernel](https://x.com/usekernel/status/2127753489153507704) (2026-12-08)
 - [vishalsingh2972](https://x.com/vishalsingh2972/status/2107389299633405956) (2026-10-07)
 - [vista8](https://x.com/vista8/status/2106647309102825969) (2026-10-05)
 - [wallstengine](https://x.com/wallstengine/status/2094155293261435063) (2026-09-01)
