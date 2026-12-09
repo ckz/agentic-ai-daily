@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-08
-total_mentions: 1989
+last_seen: 2026-12-09
+total_mentions: 1995
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -525,6 +525,7 @@ total_mentions: 1989
 - [IvanRomanteev](https://x.com/IvanRomanteev/status/2117899963837636728) (2026-11-06)
 - [JCMH_ETH](https://x.com/JCMH_ETH/status/2076935191226916990) (2026-07-14)
 - [JJEnglert](https://x.com/JJEnglert/status/2064420538798260388) (2026-06-10)
+- [JacklouisP](https://x.com/JacklouisP/status/2130329499149451609) (2026-12-09)
 - [Jadzo1_](https://x.com/Jadzo1_/status/2072437174071636126) (2026-07-02)
 - [JasonPLowery](https://x.com/JasonPLowery/status/2103619213579653220) (2026-09-26)
 - [JayminSOfficial](https://x.com/JayminSOfficial/status/2112258390915445173) (2026-10-21)
@@ -898,6 +899,7 @@ total_mentions: 1989
 - [TheValueist](https://x.com/TheValueist/status/2072334968940900744) (2026-07-03)
 - [TheYotg](https://x.com/TheYotg/status/2079150076392358363) (2026-07-27)
 - [The_Cyber_News](https://x.com/The_Cyber_News/status/2096594188003676213) (2026-09-12)
+- [The_techAI](https://x.com/The_techAI/status/2129870076740534378) (2026-12-09)
 - [ThiboNeveu](https://x.com/ThiboNeveu/status/2125160854374973638) (2026-11-27)
 - [Tim_Dettmers](https://x.com/Tim_Dettmers/status/2102044298350899591) (2026-09-22)
 - [TimesOfAI_](https://x.com/TimesOfAI_/status/2085233016067211331) (2026-08-12)
@@ -962,6 +964,7 @@ total_mentions: 1989
 - [Yudhaweelah](https://x.com/Yudhaweelah/status/2110986745760428167) (2026-10-16)
 - [Yudhaweelah](https://x.com/Yudhaweelah/status/2112783405402530269) (2026-10-21)
 - [Z1hanW](https://x.com/Z1hanW/status/2127845773748674854) (2026-12-05)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2129969887938220530) (2026-12-09)
 - [Zai_org](https://x.com/Zai_org/status/2066938937344495629) (2026-06-20)
 - [Zainabiliyasu10](https://x.com/Zainabiliyasu10/status/2099324482468958581) (2026-09-19)
 - [ZaraAi56190](https://x.com/ZaraAi56190/status/2108372681808924831) (2026-10-11)
@@ -1616,6 +1619,7 @@ total_mentions: 1989
 - [mynameisdesmond](https://x.com/mynameisdesmond/status/2122721423445885034) (2026-11-18)
 - [myshell_ai](https://x.com/myshell_ai/status/1874804449023266943) (2026-07-10)
 - [nabeelqu](https://x.com/nabeelqu/status/2094208251688595676) (2026-09-06)
+- [nabsidd](https://x.com/nabsidd/status/2130229395864293530) (2026-12-09)
 - [nanbeige](https://x.com/nanbeige/status/2114328933181333798) (2026-10-26)
 - [ndmccormack](https://x.com/ndmccormack/status/2112701653098930296) (2026-10-21)
 - [neil_xbt](https://x.com/neil_xbt/status/2067822430014632239) (2026-06-19)
@@ -1678,6 +1682,7 @@ total_mentions: 1989
 - [ordo_chain](https://x.com/ordo_chain/status/2073312746381181174) (2026-07-04)
 - [ox_aryan1](https://x.com/ox_aryan1/status/2096104089600000320) (2026-09-05)
 - [papertrade_xyz](https://x.com/papertrade_xyz/status/2112310325521399982) (2026-10-24)
+- [pathakanshika06](https://x.com/pathakanshika06/status/2129387852802982116) (2026-12-09)
 - [paywithmana](https://x.com/paywithmana/status/2074758476220473387) (2026-07-08)
 - [perksverse](https://x.com/perksverse/status/2100863579650236804) (2026-09-22)
 - [perplexity_ai](https://x.com/perplexity_ai/status/2122352071295009156) (2026-11-20)
@@ -1773,6 +1778,7 @@ total_mentions: 1989
 - [sairahul1](https://x.com/sairahul1/status/2084557703226036536) (2026-08-05)
 - [sairahul1](https://x.com/sairahul1/status/2096964706099700065) (2026-09-10)
 - [sakhil_ai](https://x.com/sakhil_ai/status/2062362843526389942) (2026-12-03)
+- [sakhil_ai](https://x.com/sakhil_ai/status/2128139641991897246) (2026-12-09)
 - [salampro_qf](https://x.com/salampro_qf/status/2097561422360105247) (2026-10-20)
 - [salesforce](https://x.com/salesforce/status/2066491445586858173) (2026-06-28)
 - [salesforce](https://x.com/salesforce/status/2098034380912365589) (2026-09-11)

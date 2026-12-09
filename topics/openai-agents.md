@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-08
-total_mentions: 142
+last_seen: 2026-12-09
+total_mentions: 143
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -123,6 +123,7 @@ total_mentions: 142
 - [mirku21](https://x.com/mirku21/status/2106127135278612573) (2026-10-08)
 - [moneyacademyKE](https://x.com/moneyacademyKE/status/2081618955064455539) (2026-08-01)
 - [monmiglobal](https://x.com/monmiglobal/status/2071399421997359236) (2026-06-29)
+- [nabsidd](https://x.com/nabsidd/status/2130229395864293530) (2026-12-09)
 - [officialbunnyos](https://x.com/officialbunnyos/status/2089938164916060444) (2026-08-19)
 - [oleg_murk](https://x.com/oleg_murk/status/2099652501645775041) (2026-09-16)
 - [pankajkumar_dev](https://x.com/pankajkumar_dev/status/2083391622939815963) (2026-08-01)

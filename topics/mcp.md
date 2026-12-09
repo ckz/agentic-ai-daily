@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-08
-total_mentions: 1559
+last_seen: 2026-12-09
+total_mentions: 1563
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -132,6 +132,7 @@ total_mentions: 1559
 - [Blockworks](https://x.com/Blockworks/status/2105663711373631730) (2026-10-02)
 - [Bober_smart](https://x.com/Bober_smart/status/2109715874089431223) (2026-10-18)
 - [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
+- [Bober_smart](https://x.com/Bober_smart/status/2128854076523716767) (2026-12-09)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
 - [CAStockLens](https://x.com/CAStockLens/status/2114214491357688317) (2026-10-25)
 - [ChemistDeFi](https://x.com/ChemistDeFi/status/2079486844257833203) (2026-07-28)
@@ -590,6 +591,7 @@ total_mentions: 1559
 - [YorichiiCrypto](https://x.com/YorichiiCrypto/status/2107563475555823957) (2026-10-07)
 - [ZHENXINYU](https://x.com/ZHENXINYU/status/2064950271906889746) (2026-06-11)
 - [ZYN007_X](https://x.com/ZYN007_X/status/2121076035454194138) (2026-11-15)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2129969887938220530) (2026-12-09)
 - [ZenAI_Lab7](https://x.com/ZenAI_Lab7/status/2126104879076888957) (2026-12-05)
 - [ZephrFish](https://x.com/ZephrFish/status/2109200227823468588) (2026-10-14)
 - [Ziven_Coder](https://x.com/Ziven_Coder/status/2112911629184864394) (2026-10-27)
@@ -1116,6 +1118,7 @@ total_mentions: 1559
 - [luccacerf](https://x.com/luccacerf/status/2097047098281672782) (2026-09-08)
 - [luccacerf](https://x.com/luccacerf/status/2098571148787109902) (2026-09-15)
 - [ludoonchart](https://x.com/ludoonchart/status/2127173334777622752) (2026-12-03)
+- [m4lkxx](https://x.com/m4lkxx/status/2129576666959675669) (2026-12-09)
 - [maarcoofdezz](https://x.com/maarcoofdezz/status/2079543760585691543) (2026-07-22)
 - [maarcoofdezz](https://x.com/maarcoofdezz/status/2085055293608587681) (2026-08-06)
 - [maarcoofdezz](https://x.com/maarcoofdezz/status/2092314221992161620) (2026-08-31)
@@ -1417,6 +1420,7 @@ total_mentions: 1559
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2130331582166933652) (2026-12-09)
 - [svpino](https://x.com/svpino/status/2065079108959363290) (2026-06-12)
 - [swapnakpanda](https://x.com/swapnakpanda/status/2126398856330117177) (2026-12-07)
 - [swarms_corp](https://x.com/swarms_corp/status/2106141570047054003) (2026-10-03)

@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-08
-total_mentions: 280
+last_seen: 2026-12-09
+total_mentions: 282
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -133,6 +133,7 @@ total_mentions: 280
 - [bindureddy](https://x.com/bindureddy/status/2076165296977858836) (2026-07-12)
 - [birmeya](https://x.com/birmeya/status/2121346750602698801) (2026-11-15)
 - [bitdriftio](https://x.com/bitdriftio/status/2125380890402652393) (2026-11-25)
+- [boss_leo_liu](https://x.com/boss_leo_liu/status/2130271276753457356) (2026-12-09)
 - [braintrust](https://x.com/braintrust/status/2095537795838144919) (2026-09-09)
 - [business](https://x.com/business/status/2116754642222616835) (2026-11-02)
 - [calbuldelis69](https://x.com/calbuldelis69/status/2109705355798384767) (2026-10-13)
@@ -210,6 +211,7 @@ total_mentions: 280
 - [liamottley_](https://x.com/liamottley_/status/2106542593597198765) (2026-10-04)
 - [linear](https://x.com/linear/status/2118448741703397573) (2026-11-10)
 - [lmoroney](https://x.com/lmoroney/status/2108071329790370027) (2026-11-04)
+- [m4lkxx](https://x.com/m4lkxx/status/2129576666959675669) (2026-12-09)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [martinfowler](https://x.com/martinfowler/status/2087173563144912985) (2026-08-12)
 - [matanSF](https://x.com/matanSF/status/2105335179502064038) (2026-10-05)
