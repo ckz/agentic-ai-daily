@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 185
+last_seen: 2026-12-10
+total_mentions: 187
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -36,6 +36,7 @@ total_mentions: 185
 - [Divyyanshishrma](https://x.com/Divyyanshishrma/status/2116143104390787517) (2026-10-31)
 - [Dr_Singularity](https://x.com/Dr_Singularity/status/2094797783601414196) (2026-09-03)
 - [EXM7777](https://x.com/EXM7777/status/2079949851648053760) (2026-07-23)
+- [EvanOtero](https://x.com/EvanOtero/status/2130793119742349464) (2026-12-10)
 - [Ewhachain](https://x.com/Ewhachain/status/2065335748807823612) (2026-06-12)
 - [GMapsPlatform](https://x.com/GMapsPlatform/status/2084699430171680894) (2026-08-07)
 - [GeminiApp](https://x.com/GeminiApp/status/2069143097586700794) (2026-06-27)
@@ -59,6 +60,7 @@ total_mentions: 185
 - [GoogleCloud_IL](https://x.com/GoogleCloud_IL/status/2079831311980564832) (2026-07-22)
 - [GoogleResearch](https://x.com/GoogleResearch/status/2062982001850974257) (2026-06-05)
 - [GoogleResearch](https://x.com/GoogleResearch/status/2074384746076135575) (2026-07-07)
+- [Google](https://x.com/Google/status/2130825738446078054) (2026-12-10)
 - [Hesamation](https://x.com/Hesamation/status/1970585800325640372) (2026-06-07)
 - [HowToPrompt__](https://x.com/HowToPrompt__/status/2076689880026096089) (2026-07-14)
 - [Igor_Buinevici](https://x.com/Igor_Buinevici/status/2077030411738272241) (2026-07-16)

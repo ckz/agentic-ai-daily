@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 1995
+last_seen: 2026-12-10
+total_mentions: 2000
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -907,6 +907,7 @@ total_mentions: 1995
 - [Tipwotip](https://x.com/Tipwotip/status/2074019912897753093) (2026-07-06)
 - [TokenGremlin](https://x.com/TokenGremlin/status/2092701202303856785) (2026-08-27)
 - [TokenGremlin](https://x.com/TokenGremlin/status/2104985693319500226) (2026-10-06)
+- [TokenGremlin](https://x.com/TokenGremlin/status/2130647746994417858) (2026-12-10)
 - [TokenizedPod](https://x.com/TokenizedPod/status/2079219793299746929) (2026-07-22)
 - [TollyLabs](https://x.com/TollyLabs/status/2114681464176447898) (2026-10-29)
 - [TollyLabs](https://x.com/TollyLabs/status/2115077702604513696) (2026-12-07)
@@ -1033,6 +1034,7 @@ total_mentions: 1995
 - [ajitcodes](https://x.com/ajitcodes/status/2098969925767270750) (2026-09-19)
 - [ajitcodes](https://x.com/ajitcodes/status/2100419472477519907) (2026-09-18)
 - [akarixbt](https://x.com/akarixbt/status/2113261618528161857) (2026-10-23)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/1866822826696773747) (2026-12-10)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2070587039679185397) (2026-06-27)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2071509401224261823) (2026-06-30)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2078819660980764975) (2026-07-22)
@@ -1797,6 +1799,7 @@ total_mentions: 1995
 - [serc1n](https://x.com/serc1n/status/2119787233632719147) (2026-11-12)
 - [sermakarevich](https://x.com/sermakarevich/status/2108942010123968804) (2026-10-13)
 - [sermakarevich](https://x.com/sermakarevich/status/2109334211727659117) (2026-10-13)
+- [sermakarevich](https://x.com/sermakarevich/status/2128803108155191406) (2026-12-10)
 - [setyamickala](https://x.com/setyamickala/status/2066848520326480020) (2026-06-28)
 - [shamshudein](https://x.com/shamshudein/status/2087424449985523898) (2026-08-12)
 - [shannholmberg](https://x.com/shannholmberg/status/2108459414961389680) (2026-10-10)
@@ -1861,6 +1864,7 @@ total_mentions: 1995
 - [summeroff](https://x.com/summeroff/status/2109904231369195903) (2026-10-17)
 - [sundaebar_ai](https://x.com/sundaebar_ai/status/2077392523128132068) (2026-07-16)
 - [sundarpichai](https://x.com/sundarpichai/status/2095181765082292334) (2026-09-03)
+- [superalesha](https://x.com/superalesha/status/2130581195977089518) (2026-12-10)
 - [superpobe](https://x.com/superpobe/status/2102293399688679575) (2026-09-23)
 - [superpobe](https://x.com/superpobe/status/2107624194091434192) (2026-10-08)
 - [superpobe](https://x.com/superpobe/status/2125511793036713995) (2026-12-01)
@@ -1880,6 +1884,7 @@ total_mentions: 1995
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2117587605982527581) (2026-11-06)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [svonava](https://x.com/svonava/status/2117664970762846449) (2026-11-04)
 - [svpino](https://x.com/svpino/status/2050593671326883974) (2026-12-06)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)

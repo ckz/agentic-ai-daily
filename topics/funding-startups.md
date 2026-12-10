@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 1039
+last_seen: 2026-12-10
+total_mentions: 1041
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -860,6 +860,7 @@ total_mentions: 1039
 - [quantbagel](https://x.com/quantbagel/status/2125650766438523377) (2026-11-28)
 - [quietoraclex](https://x.com/quietoraclex/status/2130062940418039997) (2026-12-08)
 - [rahulbais136](https://x.com/rahulbais136/status/2077192536335192463) (2026-07-15)
+- [rationalaussie](https://x.com/rationalaussie/status/2130800136943243621) (2026-12-10)
 - [rauchg](https://x.com/rauchg/status/2088735125744070932) (2026-08-18)
 - [ravikiran_dev7](https://x.com/ravikiran_dev7/status/2088373187981828420) (2026-08-16)
 - [rayansadri](https://x.com/rayansadri/status/2103479955392741620) (2026-09-30)
@@ -985,6 +986,7 @@ total_mentions: 1039
 - [thsottiaux](https://x.com/thsottiaux/status/2095369901137654271) (2026-09-03)
 - [ti_morse](https://x.com/ti_morse/status/2081068670478880854) (2026-08-01)
 - [tiovikram](https://x.com/tiovikram/status/2081559019978907975) (2026-07-27)
+- [tkkong](https://x.com/tkkong/status/2130346676603019713) (2026-12-10)
 - [tomadesanmi](https://x.com/tomadesanmi/status/2115443106787336423) (2026-10-29)
 - [tomazstolfa](https://x.com/tomazstolfa/status/2127668000786403724) (2026-12-02)
 - [tradeifyforex](https://x.com/tradeifyforex/status/2103469713619648770) (2026-09-30)

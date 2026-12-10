@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-09
-total_mentions: 231
+last_seen: 2026-12-10
+total_mentions: 233
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -75,6 +75,7 @@ total_mentions: 231
 - [TechByKillian](https://x.com/TechByKillian/status/2122902955087011928) (2026-11-18)
 - [TeksCreate](https://x.com/TeksCreate/status/2081499683571040408) (2026-07-27)
 - [TokenGremlin](https://x.com/TokenGremlin/status/2104985693319500226) (2026-10-06)
+- [TokenGremlin](https://x.com/TokenGremlin/status/2130647746994417858) (2026-12-10)
 - [VaibhavSisinty](https://x.com/VaibhavSisinty/status/2094315036995166499) (2026-09-01)
 - [WesRoth](https://x.com/WesRoth/status/2063833395298533464) (2026-06-10)
 - [XLangNLP](https://x.com/XLangNLP/status/2123881231465222655) (2026-11-21)
@@ -215,6 +216,7 @@ total_mentions: 231
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2117587605982527581) (2026-11-06)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
 - [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)

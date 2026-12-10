@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 801
+last_seen: 2026-12-10
+total_mentions: 803
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -419,6 +419,7 @@ total_mentions: 801
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2086981606355419606) (2026-08-11)
 - [akarixbt](https://x.com/akarixbt/status/2125602400916455833) (2026-11-26)
 - [akarixbt](https://x.com/akarixbt/status/2125956793843003672) (2026-11-29)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/1866822826696773747) (2026-12-10)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2070587039679185397) (2026-06-27)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2071509401224261823) (2026-06-30)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2078460229365408100) (2026-07-23)
@@ -459,6 +460,7 @@ total_mentions: 801
 - [bindureddy](https://x.com/bindureddy/status/2076165296977858836) (2026-07-12)
 - [birmeya](https://x.com/birmeya/status/2121346750602698801) (2026-11-15)
 - [birmeya](https://x.com/birmeya/status/2121966114091544944) (2026-11-16)
+- [birmeya](https://x.com/birmeya/status/2130779349414826410) (2026-12-10)
 - [bizbreakdowns](https://x.com/bizbreakdowns/status/2081711200643985720) (2026-07-29)
 - [bode_sule](https://x.com/bode_sule/status/2114225364717482179) (2026-10-25)
 - [bonsaixbt](https://x.com/bonsaixbt/status/2077722769194615193) (2026-07-17)

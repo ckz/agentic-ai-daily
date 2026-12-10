@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 143
+last_seen: 2026-12-10
+total_mentions: 144
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -139,6 +139,7 @@ total_mentions: 143
 - [testingcatalog](https://x.com/testingcatalog/status/2096949150755471510) (2026-09-08)
 - [testingcatalog](https://x.com/testingcatalog/status/2104715471841034537) (2026-09-29)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
+- [tkkong](https://x.com/tkkong/status/2130346676603019713) (2026-12-10)
 - [triptitips](https://x.com/triptitips/status/2101682470655758391) (2026-09-21)
 - [triptitips](https://x.com/triptitips/status/2103681542602265021) (2026-09-29)
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)

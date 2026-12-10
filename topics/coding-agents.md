@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 282
+last_seen: 2026-12-10
+total_mentions: 283
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -191,6 +191,7 @@ total_mentions: 282
 - [himanshubuildss](https://x.com/himanshubuildss/status/2101255618313302146) (2026-09-20)
 - [himanshubuildss](https://x.com/himanshubuildss/status/2106411655055974640) (2026-10-04)
 - [himanshubuildss](https://x.com/himanshubuildss/status/2109130327277142377) (2026-10-12)
+- [hqmank](https://x.com/hqmank/status/2130644581461135540) (2026-12-10)
 - [hxiao](https://x.com/hxiao/status/2094519020531994639) (2026-09-02)
 - [iam_elias1](https://x.com/iam_elias1/status/2064340870640316583) (2026-06-10)
 - [illyism](https://x.com/illyism/status/2123675279210242167) (2026-11-22)

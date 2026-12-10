@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-09
-total_mentions: 1563
+last_seen: 2026-12-10
+total_mentions: 1567
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -744,6 +744,7 @@ total_mentions: 1563
 - [birmeya](https://x.com/birmeya/status/2121673796088471868) (2026-11-16)
 - [birmeya](https://x.com/birmeya/status/2121966114091544944) (2026-11-16)
 - [birmeya](https://x.com/birmeya/status/2129292306331193441) (2026-12-07)
+- [birmeya](https://x.com/birmeya/status/2130779349414826410) (2026-12-10)
 - [biswaasen](https://x.com/biswaasen/status/2072065994152145370) (2026-07-01)
 - [blueemi99](https://x.com/blueemi99/status/2095984946846355510) (2026-09-11)
 - [blurmask](https://x.com/blurmask/status/2125952804053291517) (2026-11-28)
@@ -1280,6 +1281,7 @@ total_mentions: 1563
 - [quantumaix8](https://x.com/quantumaix8/status/2128254657630031956) (2026-12-03)
 - [quipnetwork](https://x.com/quipnetwork/status/2120989605663031685) (2026-11-13)
 - [r_alx_z](https://x.com/r_alx_z/status/2120034468207706181) (2026-11-10)
+- [rationalaussie](https://x.com/rationalaussie/status/2130800136943243621) (2026-12-10)
 - [rauchg](https://x.com/rauchg/status/2096065378598441431) (2026-09-07)
 - [ravikiran_dev7](https://x.com/ravikiran_dev7/status/2089558898886021423) (2026-08-18)
 - [rebel0x0](https://x.com/rebel0x0/status/2067186712758071385) (2026-06-19)
@@ -1335,6 +1337,7 @@ total_mentions: 1563
 - [s4yonnara](https://x.com/s4yonnara/status/2122071945969832018) (2026-11-17)
 - [s4yonnara](https://x.com/s4yonnara/status/2126423937085239706) (2026-11-30)
 - [s4yonnara](https://x.com/s4yonnara/status/2126780551722074207) (2026-11-30)
+- [s4yonnara](https://x.com/s4yonnara/status/2128595950113271816) (2026-12-10)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2099927513346547961) (2026-09-16)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2100107329614016540) (2026-09-16)
 - [sairahul1](https://x.com/sairahul1/status/2062177077575717306) (2026-06-10)
@@ -1420,6 +1423,7 @@ total_mentions: 1563
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2130331582166933652) (2026-12-09)
 - [svpino](https://x.com/svpino/status/2065079108959363290) (2026-06-12)
 - [swapnakpanda](https://x.com/swapnakpanda/status/2126398856330117177) (2026-12-07)
