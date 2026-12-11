@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-10
-total_mentions: 233
+last_seen: 2026-12-11
+total_mentions: 235
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -156,6 +156,7 @@ total_mentions: 233
 - [jakevin7](https://x.com/jakevin7/status/2096850696964325472) (2026-09-07)
 - [jasonzhou1993](https://x.com/jasonzhou1993/status/2098251709214761387) (2026-09-11)
 - [jayair](https://x.com/jayair/status/2109299280779350430) (2026-10-12)
+- [jessicawu](https://x.com/jessicawu/status/2131080065190637783) (2026-12-11)
 - [jkelleyrtp](https://x.com/jkelleyrtp/status/2101364551296143772) (2026-09-20)
 - [jxnlco](https://x.com/jxnlco/status/2070577704752267321) (2026-06-27)
 - [kirtandopamine](https://x.com/kirtandopamine/status/2117678349828976746) (2026-11-04)
@@ -221,6 +222,7 @@ total_mentions: 233
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
 - [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)
 - [theapplehub](https://x.com/theapplehub/status/2114792894863442255) (2026-10-27)
+- [themandeepc](https://x.com/themandeepc/status/2130767057105129611) (2026-12-11)
 - [trevin](https://x.com/trevin/status/2116372306331373986) (2026-10-31)
 - [trycua](https://x.com/trycua/status/2100649543079502213) (2026-09-20)
 - [trycua](https://x.com/trycua/status/2101014004927729737) (2026-09-19)

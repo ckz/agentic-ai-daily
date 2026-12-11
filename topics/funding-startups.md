@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 1041
+last_seen: 2026-12-11
+total_mentions: 1043
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -884,6 +884,7 @@ total_mentions: 1041
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2096117661172384137) (2026-09-07)
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2098655241453687123) (2026-09-12)
 - [romanbuildsaas](https://x.com/romanbuildsaas/status/2120881860498624856) (2026-11-13)
+- [romanbuildsaas](https://x.com/romanbuildsaas/status/2131011363166155012) (2026-12-11)
 - [roshanpateI](https://x.com/roshanpateI/status/1616122874288549888) (2026-10-14)
 - [royaltymsc](https://x.com/royaltymsc/status/2103765261954502989) (2026-09-27)
 - [rsngprad](https://x.com/rsngprad/status/2072630117218791745) (2026-07-05)
@@ -941,6 +942,7 @@ total_mentions: 1041
 - [sridharfyi](https://x.com/sridharfyi/status/2100562893758718127) (2026-09-20)
 - [sridharfyi](https://x.com/sridharfyi/status/2112778407079469263) (2026-10-21)
 - [sridharfyi](https://x.com/sridharfyi/status/2119608084985475298) (2026-11-12)
+- [stan_frontBrick](https://x.com/stan_frontBrick/status/2130644808632828085) (2026-12-11)
 - [starmexxx](https://x.com/starmexxx/status/2082423966380032432) (2026-07-30)
 - [starter_story](https://x.com/starter_story/status/2106053639123140814) (2026-10-03)
 - [starter_story](https://x.com/starter_story/status/2121668427555479564) (2026-11-15)

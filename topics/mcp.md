@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 1567
+last_seen: 2026-12-11
+total_mentions: 1574
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -108,6 +108,7 @@ total_mentions: 1567
 - [Anujatk14](https://x.com/Anujatk14/status/2096628315700564293) (2026-09-11)
 - [Appetiteldn](https://x.com/Appetiteldn/status/2063800638505361587) (2026-06-08)
 - [AravSrinivas](https://x.com/AravSrinivas/status/2115435917708296406) (2026-10-30)
+- [Arcane_Aii](https://x.com/Arcane_Aii/status/2129078489751892249) (2026-12-11)
 - [Artificialunbox](https://x.com/Artificialunbox/status/2068215362114715908) (2026-06-20)
 - [ArtuGrande](https://x.com/ArtuGrande/status/2113246284752588822) (2026-10-23)
 - [AssetLove](https://x.com/AssetLove/status/2095059157581733946) (2026-09-07)
@@ -695,6 +696,7 @@ total_mentions: 1567
 - [ansh_chokshi](https://x.com/ansh_chokshi/status/2076168556161757294) (2026-07-15)
 - [antigravity](https://x.com/antigravity/status/2088030364539162744) (2026-08-14)
 - [antigravity](https://x.com/antigravity/status/2125315892695216483) (2026-11-26)
+- [anujcodes_21](https://x.com/anujcodes_21/status/2130638207675167202) (2026-12-11)
 - [anvisha](https://x.com/anvisha/status/2087964850819584319) (2026-08-15)
 - [appwrite](https://x.com/appwrite/status/2119679207836131488) (2026-11-09)
 - [arcads_ai](https://x.com/arcads_ai/status/2065046759743635529) (2026-06-12)
@@ -811,6 +813,7 @@ total_mentions: 1567
 - [cooltechtipz](https://x.com/cooltechtipz/status/2066394613410406460) (2026-06-15)
 - [coreyganim](https://x.com/coreyganim/status/2110762436387070195) (2026-10-17)
 - [coreyganim](https://x.com/coreyganim/status/2111125165731930542) (2026-10-17)
+- [cosmoscharf](https://x.com/cosmoscharf/status/2131059229306060876) (2026-12-11)
 - [creativedash](https://x.com/creativedash/status/2117800127675109468) (2026-11-04)
 - [cryptobuilder_](https://x.com/cryptobuilder_/status/2118380004769980611) (2026-11-06)
 - [cryptobuzzer03](https://x.com/cryptobuzzer03/status/2067855094327001574) (2026-06-19)
@@ -819,6 +822,7 @@ total_mentions: 1567
 - [cursor_ai](https://x.com/cursor_ai/status/2085464617694777762) (2026-08-07)
 - [customuse](https://x.com/customuse/status/2087961834791858592) (2026-08-14)
 - [cutetoxicguy](https://x.com/cutetoxicguy/status/2120002225829282249) (2026-11-10)
+- [cy_burns](https://x.com/cy_burns/status/2129945820199796932) (2026-12-11)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2060914969605189808) (2026-06-05)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2061379784664584278) (2026-06-07)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2063946654206877823) (2026-06-09)
@@ -1156,6 +1160,7 @@ total_mentions: 1567
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
 - [mentalium_](https://x.com/mentalium_/status/2126386656928571720) (2026-11-28)
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
+- [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
 - [michaelgold](https://x.com/michaelgold/status/2097072609351405641) (2026-09-11)
 - [michaelgold](https://x.com/michaelgold/status/2098516800107348175) (2026-09-12)
 - [midjourney](https://x.com/midjourney/status/2108717365068509447) (2026-10-10)
@@ -1319,6 +1324,7 @@ total_mentions: 1567
 - [ronixtec](https://x.com/ronixtec/status/2121398115064246414) (2026-11-14)
 - [rosemoni18](https://x.com/rosemoni18/status/2094923340062622201) (2026-09-02)
 - [rosemoni18](https://x.com/rosemoni18/status/2126452169406845249) (2026-12-03)
+- [rosemoni18](https://x.com/rosemoni18/status/2130081883581256061) (2026-12-11)
 - [rossaxbt](https://x.com/rossaxbt/status/2106758817161597021) (2026-10-05)
 - [run2obtain](https://x.com/run2obtain/status/2124834928214856170) (2026-11-24)
 - [runes_leo](https://x.com/runes_leo/status/2090442625820356780) (2026-08-21)
@@ -1338,6 +1344,7 @@ total_mentions: 1567
 - [s4yonnara](https://x.com/s4yonnara/status/2126423937085239706) (2026-11-30)
 - [s4yonnara](https://x.com/s4yonnara/status/2126780551722074207) (2026-11-30)
 - [s4yonnara](https://x.com/s4yonnara/status/2128595950113271816) (2026-12-10)
+- [s4yonnara](https://x.com/s4yonnara/status/2130408460462547356) (2026-12-11)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2099927513346547961) (2026-09-16)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2100107329614016540) (2026-09-16)
 - [sairahul1](https://x.com/sairahul1/status/2062177077575717306) (2026-06-10)

@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 283
+last_seen: 2026-12-11
+total_mentions: 286
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -92,6 +92,7 @@ total_mentions: 283
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [SIGKITTEN](https://x.com/SIGKITTEN/status/1980809995823591805) (2026-06-12)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2130422140193419433) (2026-12-11)
 - [SarvamAI](https://x.com/SarvamAI/status/2074116231461011764) (2026-07-07)
 - [ShenSeanChen](https://x.com/ShenSeanChen/status/2086931006376784130) (2026-08-13)
 - [Sirhassan21](https://x.com/Sirhassan21/status/2100448401154339293) (2026-09-21)
@@ -116,6 +117,7 @@ total_mentions: 283
 - [_philschmid](https://x.com/_philschmid/status/2114773524787187804) (2026-10-27)
 - [a16z](https://x.com/a16z/status/2069869327411749012) (2026-06-29)
 - [a16z](https://x.com/a16z/status/2092774816596259111) (2026-08-27)
+- [akarixbt](https://x.com/akarixbt/status/2126309916491088224) (2026-12-11)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2071509401224261823) (2026-06-30)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2085791632457433119) (2026-08-09)
 - [alexandr_wang](https://x.com/alexandr_wang/status/2085081833121935745) (2026-08-15)
@@ -220,6 +222,7 @@ total_mentions: 283
 - [mattpocockuk](https://x.com/mattpocockuk/status/2089701313676284316) (2026-09-23)
 - [mattyp](https://x.com/mattyp/status/2120953404310913453) (2026-11-16)
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
+- [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
 - [mfishbein](https://x.com/mfishbein/status/2081031938228232360) (2026-07-27)
 - [mihail_eric](https://x.com/mihail_eric/status/2095166860740174273) (2026-09-03)
 - [mikeldking](https://x.com/mikeldking/status/2076724129185866076) (2026-07-14)

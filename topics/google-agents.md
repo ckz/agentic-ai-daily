@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 187
+last_seen: 2026-12-11
+total_mentions: 189
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -84,6 +84,7 @@ total_mentions: 187
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2130422140193419433) (2026-12-11)
 - [SaurabhDub28465](https://x.com/SaurabhDub28465/status/2063452536972124604) (2026-06-07)
 - [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
 - [SpaceXAI](https://x.com/SpaceXAI/status/2105744399179383124) (2026-10-02)
@@ -137,6 +138,7 @@ total_mentions: 187
 - [googledevs](https://x.com/googledevs/status/2077815534180040993) (2026-07-17)
 - [googledevs](https://x.com/googledevs/status/2079250028573462827) (2026-07-23)
 - [googledevs](https://x.com/googledevs/status/2083240029468455300) (2026-08-01)
+- [googledevs](https://x.com/googledevs/status/2130793179704434937) (2026-12-11)
 - [googlegemma](https://x.com/googlegemma/status/2064742570417180894) (2026-06-14)
 - [gregisenberg](https://x.com/gregisenberg/status/2052110589682749869) (2026-07-03)
 - [gregisenberg](https://x.com/gregisenberg/status/2088988857417044432) (2026-08-17)

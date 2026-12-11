@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 2000
+last_seen: 2026-12-11
+total_mentions: 2002
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -1075,6 +1075,7 @@ total_mentions: 2000
 - [antigravity](https://x.com/antigravity/status/2088030364539162744) (2026-08-14)
 - [antpalkin](https://x.com/antpalkin/status/2083984184637374655) (2026-08-03)
 - [antpalkin](https://x.com/antpalkin/status/2085456534159634640) (2026-08-09)
+- [anujcodes_21](https://x.com/anujcodes_21/status/2130638207675167202) (2026-12-11)
 - [apimasteratai](https://x.com/apimasteratai/status/2104842470953799838) (2026-09-29)
 - [arbitrum](https://x.com/arbitrum/status/1907530213119885730) (2026-07-10)
 - [arc](https://x.com/arc/status/2084997753550368837) (2026-08-07)
@@ -1363,6 +1364,7 @@ total_mentions: 2000
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2124428225380040723) (2026-11-23)
 - [funghibull](https://x.com/funghibull/status/2074598601184227650) (2026-07-08)
 - [furqaan_design](https://x.com/furqaan_design/status/2093181537877651596) (2026-08-28)
+- [futurehunter01](https://x.com/futurehunter01/status/2130332925908427006) (2026-12-11)
 - [getmpplayer](https://x.com/getmpplayer/status/2063511395875062224) (2026-06-07)
 - [ghumare64](https://x.com/ghumare64/status/2107329844912754918) (2026-10-10)
 - [ghumare64](https://x.com/ghumare64/status/2113599963670397206) (2026-10-24)

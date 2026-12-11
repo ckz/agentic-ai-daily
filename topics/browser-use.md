@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-10
-total_mentions: 74
+last_seen: 2026-12-11
+total_mentions: 75
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -71,6 +71,7 @@ total_mentions: 74
 - [sauda_coder](https://x.com/sauda_coder/status/2078463245657211007) (2026-07-20)
 - [thdxr](https://x.com/thdxr/status/2100288951978164647) (2026-09-19)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2107169457365725616) (2026-10-06)
+- [themandeepc](https://x.com/themandeepc/status/2130767057105129611) (2026-12-11)
 - [trevin](https://x.com/trevin/status/2091696470424686749) (2026-08-24)
 - [trevin](https://x.com/trevin/status/2116372306331373986) (2026-10-31)
 - [trycua](https://x.com/trycua/status/2118754889329230241) (2026-11-07)

@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 468
+last_seen: 2026-12-11
+total_mentions: 469
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -359,6 +359,7 @@ total_mentions: 468
 - [marvinmary99](https://x.com/marvinmary99/status/2126003863245435241) (2026-12-02)
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [matei_zaharia](https://x.com/matei_zaharia/status/2065827057624605146) (2026-06-14)
+- [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
 - [mika_systems](https://x.com/mika_systems/status/2119080680021692927) (2026-11-08)
 - [mikefutia](https://x.com/mikefutia/status/2069488510424531371) (2026-06-27)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072358721821221212) (2026-07-02)

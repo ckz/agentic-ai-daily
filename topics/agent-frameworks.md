@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 803
+last_seen: 2026-12-11
+total_mentions: 805
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -435,6 +435,7 @@ total_mentions: 803
 - [allred_chase](https://x.com/allred_chase/status/1856720253847298051) (2026-10-20)
 - [alt_layer](https://x.com/alt_layer/status/1891399112526061648) (2026-11-01)
 - [amitiitbhu](https://x.com/amitiitbhu/status/2086314842940649549) (2026-08-09)
+- [anujcodes_21](https://x.com/anujcodes_21/status/2130638207675167202) (2026-12-11)
 - [arbitrum](https://x.com/arbitrum/status/1907530213119885730) (2026-07-10)
 - [ardizor](https://x.com/ardizor/status/2062571108021215563) (2026-06-05)
 - [arnaudmercier](https://x.com/arnaudmercier/status/2072179223339348311) (2026-07-01)
@@ -808,3 +809,4 @@ total_mentions: 803
 - [yesh](https://x.com/yesh/status/2111987801101332698) (2026-10-19)
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)
 - [ysiu](https://x.com/ysiu/status/2078728473909322189) (2026-07-19)
+- [yurshevv](https://x.com/yurshevv/status/2131003221535605191) (2026-12-11)

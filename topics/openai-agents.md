@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-10
-total_mentions: 144
+last_seen: 2026-12-11
+total_mentions: 146
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -57,6 +57,7 @@ total_mentions: 144
 - [RishiUvaach](https://x.com/RishiUvaach/status/2082699300648431635) (2026-07-30)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2094119206132535493) (2026-08-31)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2130422140193419433) (2026-12-11)
 - [SakanaAILabs](https://x.com/SakanaAILabs/status/2098233826816205275) (2026-09-11)
 - [Scobleizer](https://x.com/Scobleizer/status/2070664770416754775) (2026-06-27)
 - [SenseTime_AI](https://x.com/SenseTime_AI/status/2125586674830959069) (2026-11-27)
@@ -82,6 +83,7 @@ total_mentions: 144
 - [alexandr_wang](https://x.com/alexandr_wang/status/2086523558940028995) (2026-08-11)
 - [alexxubyte](https://x.com/alexxubyte/status/2062186586431987780) (2026-06-05)
 - [alexxubyte](https://x.com/alexxubyte/status/2079947947173933452) (2026-07-23)
+- [anujcodes_21](https://x.com/anujcodes_21/status/2130638207675167202) (2026-12-11)
 - [bindureddy](https://x.com/bindureddy/status/2070718551422591255) (2026-06-27)
 - [biohub](https://x.com/biohub/status/2123099670503407840) (2026-11-19)
 - [bode_sule](https://x.com/bode_sule/status/2114225364717482179) (2026-10-25)
