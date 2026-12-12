@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 2002
+last_seen: 2026-12-12
+total_mentions: 2004
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -874,6 +874,7 @@ total_mentions: 2002
 - [SynScience](https://x.com/SynScience/status/2123191679964545342) (2026-11-19)
 - [SyntheticBeef](https://x.com/SyntheticBeef/status/2115071973336465644) (2026-10-29)
 - [TCibelle](https://x.com/TCibelle/status/2123277236044546402) (2026-11-19)
+- [Tahirtblo](https://x.com/Tahirtblo/status/2131489573729361930) (2026-12-12)
 - [Tanaypawar27](https://x.com/Tanaypawar27/status/2065300113254388162) (2026-06-12)
 - [TeachTheMachine](https://x.com/TeachTheMachine/status/2107883727473062003) (2026-10-08)
 - [TechByArti](https://x.com/TechByArti/status/2102669545131712912) (2026-09-24)
@@ -1415,6 +1416,7 @@ total_mentions: 2002
 - [heisChapman](https://x.com/heisChapman/status/2102984170611892294) (2026-09-28)
 - [helicerat0x](https://x.com/helicerat0x/status/2078252543634002084) (2026-07-18)
 - [herdrdev](https://x.com/herdrdev/status/2085432378822963431) (2026-08-07)
+- [hey_siam_mahmud](https://x.com/hey_siam_mahmud/status/2130948066559828378) (2026-12-12)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [heynavtoor](https://x.com/heynavtoor/status/2080671620272885819) (2026-08-01)
 - [heyrimsha](https://x.com/heyrimsha/status/2079230095345209479) (2026-07-22)

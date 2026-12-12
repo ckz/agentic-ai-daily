@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 469
+last_seen: 2026-12-12
+total_mentions: 472
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -200,6 +200,7 @@ total_mentions: 469
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2083815836003996033) (2026-08-07)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2085791632457433119) (2026-08-09)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2122319449969803508) (2026-11-18)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/2130310275698245713) (2026-12-12)
 - [akshayadinesh19](https://x.com/akshayadinesh19/status/2123540975062860286) (2026-11-20)
 - [alex_verem](https://x.com/alex_verem/status/2095920078231625991) (2026-09-10)
 - [alex_verem](https://x.com/alex_verem/status/2096977799873712631) (2026-09-08)
@@ -307,6 +308,7 @@ total_mentions: 469
 - [gregisenberg](https://x.com/gregisenberg/status/2086534549341610457) (2026-08-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2088988857417044432) (2026-08-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2099202686377742576) (2026-09-15)
+- [guanmo_ai](https://x.com/guanmo_ai/status/2131238797199200578) (2026-12-12)
 - [guikyoki](https://x.com/guikyoki/status/2128252325185937858) (2026-12-03)
 - [guikyoki](https://x.com/guikyoki/status/2128628075349037371) (2026-12-04)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
@@ -317,6 +319,7 @@ total_mentions: 469
 - [hayatomaruu](https://x.com/hayatomaruu/status/2107560089833849101) (2026-10-07)
 - [hayatomaruu](https://x.com/hayatomaruu/status/2127160045473296600) (2026-11-30)
 - [hbonnymz](https://x.com/hbonnymz/status/2126544030284599545) (2026-11-28)
+- [hey_siam_mahmud](https://x.com/hey_siam_mahmud/status/2130948066559828378) (2026-12-12)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [heynavtoor](https://x.com/heynavtoor/status/2083221614595051602) (2026-08-05)
 - [huacnlee](https://x.com/huacnlee/status/2105550545939484751) (2026-10-01)

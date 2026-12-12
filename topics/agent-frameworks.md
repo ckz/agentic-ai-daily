@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 805
+last_seen: 2026-12-12
+total_mentions: 806
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -599,6 +599,7 @@ total_mentions: 805
 - [john_ssuh](https://x.com/john_ssuh/status/2124336124172935336) (2026-11-22)
 - [johnvirality](https://x.com/johnvirality/status/2070571963555152330) (2026-06-29)
 - [josesilesdata](https://x.com/josesilesdata/status/2127466523849576715) (2026-12-01)
+- [joshcons0](https://x.com/joshcons0/status/2129608623445664240) (2026-12-12)
 - [jrogue](https://x.com/jrogue/status/2125123746772230519) (2026-11-24)
 - [jwang633](https://x.com/jwang633/status/2105012942601367940) (2026-09-30)
 - [kashu_yamazaki](https://x.com/kashu_yamazaki/status/2121634263963718118) (2026-11-15)

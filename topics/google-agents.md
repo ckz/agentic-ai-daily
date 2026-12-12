@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 189
+last_seen: 2026-12-12
+total_mentions: 191
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -43,6 +43,7 @@ total_mentions: 189
 - [GoogleAI](https://x.com/GoogleAI/status/2062942864288387430) (2026-06-06)
 - [GoogleAI](https://x.com/GoogleAI/status/2088332438753681700) (2026-08-17)
 - [GoogleAI](https://x.com/GoogleAI/status/2095922185139364267) (2026-09-06)
+- [GoogleAI](https://x.com/GoogleAI/status/2131399907919426034) (2026-12-12)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2061578655050899715) (2026-06-07)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2062253446888063025) (2026-06-06)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2071989196122657141) (2026-07-07)
@@ -143,6 +144,7 @@ total_mentions: 189
 - [gregisenberg](https://x.com/gregisenberg/status/2052110589682749869) (2026-07-03)
 - [gregisenberg](https://x.com/gregisenberg/status/2088988857417044432) (2026-08-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2113721373482987970) (2026-10-25)
+- [guanmo_ai](https://x.com/guanmo_ai/status/2131238797199200578) (2026-12-12)
 - [hasantoxr](https://x.com/hasantoxr/status/2065664402301575438) (2026-06-14)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [hot_town](https://x.com/hot_town/status/2084999228439376119) (2026-08-06)

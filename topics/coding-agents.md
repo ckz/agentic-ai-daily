@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 286
+last_seen: 2026-12-12
+total_mentions: 288
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -188,6 +188,7 @@ total_mentions: 286
 - [gokulr](https://x.com/gokulr/status/2071692278582890889) (2026-08-02)
 - [gokulr](https://x.com/gokulr/status/2077203873069236394) (2026-07-15)
 - [gokulr](https://x.com/gokulr/status/2082145789372137749) (2026-08-02)
+- [guanmo_ai](https://x.com/guanmo_ai/status/2131238797199200578) (2026-12-12)
 - [hanouticelina](https://x.com/hanouticelina/status/2033942626441810305) (2026-12-07)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [himanshubuildss](https://x.com/himanshubuildss/status/2101255618313302146) (2026-09-20)
@@ -262,6 +263,7 @@ total_mentions: 286
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
 - [silasalberti](https://x.com/silasalberti/status/2101042815426060339) (2026-09-19)
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2077223722654834863) (2026-07-16)
+- [spreadjam](https://x.com/spreadjam/status/2131520587038367938) (2026-12-12)
 - [stephenhaney](https://x.com/stephenhaney/status/2122407657344762214) (2026-11-17)
 - [stretchcloud](https://x.com/stretchcloud/status/2079772421947560434) (2026-07-22)
 - [superalesha](https://x.com/superalesha/status/2101940249735634998) (2026-10-01)

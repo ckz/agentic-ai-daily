@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-11
-total_mentions: 1574
+last_seen: 2026-12-12
+total_mentions: 1578
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -947,6 +947,7 @@ total_mentions: 1574
 - [flxrnc](https://x.com/flxrnc/status/2125681086722097551) (2026-12-01)
 - [flxrnc](https://x.com/flxrnc/status/2127508040735957029) (2026-12-01)
 - [foodloss_otoko](https://x.com/foodloss_otoko/status/2123090243780018449) (2026-11-19)
+- [foodloss_otoko](https://x.com/foodloss_otoko/status/2129779110050500805) (2026-12-12)
 - [franpradasAI](https://x.com/franpradasAI/status/2092936681012047914) (2026-08-28)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2064800056406909425) (2026-06-15)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2070900490674536556) (2026-06-28)
@@ -982,6 +983,7 @@ total_mentions: 1574
 - [grapeot](https://x.com/grapeot/status/2088019011561005382) (2026-08-18)
 - [gregisenberg](https://x.com/gregisenberg/status/1893687593755164940) (2026-07-03)
 - [gregisenberg](https://x.com/gregisenberg/status/2018704846824645083) (2026-12-08)
+- [gregisenberg](https://x.com/gregisenberg/status/2034052610664116550) (2026-12-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2059274608759480367) (2026-07-16)
 - [gregisenberg](https://x.com/gregisenberg/status/2083954605533065561) (2026-08-08)
 - [gregisenberg](https://x.com/gregisenberg/status/2086534549341610457) (2026-08-12)
@@ -991,6 +993,7 @@ total_mentions: 1574
 - [gregisenberg](https://x.com/gregisenberg/status/2119229734563271124) (2026-11-08)
 - [greptile](https://x.com/greptile/status/2100268607477273048) (2026-09-19)
 - [grinich](https://x.com/grinich/status/2125681805189869791) (2026-11-26)
+- [guanmo_ai](https://x.com/guanmo_ai/status/2131238797199200578) (2026-12-12)
 - [gumloop](https://x.com/gumloop/status/2107510127771447692) (2026-10-07)
 - [gurasees0](https://x.com/gurasees0/status/2108563367422218472) (2026-10-10)
 - [gusik4ever](https://x.com/gusik4ever/status/2116504471907791240) (2026-11-02)
@@ -1008,6 +1011,7 @@ total_mentions: 1574
 - [hedra_labs](https://x.com/hedra_labs/status/2105342577725546681) (2026-10-01)
 - [hellorob](https://x.com/hellorob/status/2074237901060399360) (2026-07-08)
 - [heyDhavall](https://x.com/heyDhavall/status/2106620712966656448) (2026-10-04)
+- [hey_siam_mahmud](https://x.com/hey_siam_mahmud/status/2130948066559828378) (2026-12-12)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [hieuSSR](https://x.com/hieuSSR/status/2104169084241981504) (2026-09-28)
 - [higgsfield](https://x.com/higgsfield/status/2064780036234969131) (2026-06-11)
