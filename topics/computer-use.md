@@ -1,7 +1,7 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-12
+last_seen: 2026-12-13
 total_mentions: 236
 
 ## Related Tweets

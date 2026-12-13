@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-12
-total_mentions: 1578
+last_seen: 2026-12-13
+total_mentions: 1586
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -92,6 +92,7 @@ total_mentions: 1578
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2117150813403730105) (2026-11-03)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2119777775095869557) (2026-11-11)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2125571869483110638) (2026-11-26)
+- [AlexRiad84837](https://x.com/AlexRiad84837/status/2126700713426509840) (2026-12-13)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2128387254670557437) (2026-12-03)
 - [AlfieJCarter](https://x.com/AlfieJCarter/status/2075624719043166464) (2026-07-11)
 - [AliRashediG](https://x.com/AliRashediG/status/2104654598505943365) (2026-09-29)
@@ -100,6 +101,7 @@ total_mentions: 1578
 - [AlinaDavy20](https://x.com/AlinaDavy20/status/2084482839723094121) (2026-08-04)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2076366894655848871) (2026-07-13)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2084265153898373580) (2026-08-06)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1937907934094360582) (2026-12-13)
 - [AnhNguyen136515](https://x.com/AnhNguyen136515/status/2073299705971536262) (2026-07-04)
 - [AnnatarXBT](https://x.com/AnnatarXBT/status/2096989076138168433) (2026-09-10)
 - [AnnuKumari35786](https://x.com/AnnuKumari35786/status/2106358936635085267) (2026-10-05)
@@ -134,6 +136,7 @@ total_mentions: 1578
 - [Bober_smart](https://x.com/Bober_smart/status/2109715874089431223) (2026-10-18)
 - [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [Bober_smart](https://x.com/Bober_smart/status/2128854076523716767) (2026-12-09)
+- [BosonProtocol](https://x.com/BosonProtocol/status/1935039235050061837) (2026-12-13)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
 - [CAStockLens](https://x.com/CAStockLens/status/2114214491357688317) (2026-10-25)
 - [ChemistDeFi](https://x.com/ChemistDeFi/status/2079486844257833203) (2026-07-28)
@@ -287,6 +290,7 @@ total_mentions: 1578
 - [InfosecVandana](https://x.com/InfosecVandana/status/2096568141451297103) (2026-09-09)
 - [Infoxicador](https://x.com/Infoxicador/status/2123821517876212221) (2026-11-21)
 - [InterviewCat582](https://x.com/InterviewCat582/status/2126518375908282510) (2026-11-28)
+- [Israfilv2](https://x.com/Israfilv2/status/2116100074795343996) (2026-12-13)
 - [JayminSOfficial](https://x.com/JayminSOfficial/status/2112258390915445173) (2026-10-21)
 - [JesseisCooking](https://x.com/JesseisCooking/status/2103383326543495485) (2026-10-01)
 - [Jiacheng_Miao](https://x.com/Jiacheng_Miao/status/2100296661427999222) (2026-09-17)
@@ -658,6 +662,7 @@ total_mentions: 1578
 - [akarixbt](https://x.com/akarixbt/status/2125956793843003672) (2026-11-29)
 - [akothari](https://x.com/akothari/status/2112265602203336892) (2026-10-22)
 - [akothari](https://x.com/akothari/status/2127455129972748428) (2026-12-01)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/1910671710300627006) (2026-12-13)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/1943648661826937032) (2026-06-06)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2029534926828388537) (2026-06-06)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2082454281630961687) (2026-08-02)
@@ -765,6 +770,7 @@ total_mentions: 1578
 - [calbuldelis69](https://x.com/calbuldelis69/status/2126736456232387030) (2026-11-29)
 - [calcsam](https://x.com/calcsam/status/2115133696105955391) (2026-10-28)
 - [calebcanales_](https://x.com/calebcanales_/status/2117677337584304462) (2026-11-04)
+- [calebwu_](https://x.com/calebwu_/status/2131796226261557427) (2026-12-13)
 - [camilocbarrera](https://x.com/camilocbarrera/status/2119838329285795926) (2026-11-10)
 - [caspar_br](https://x.com/caspar_br/status/2113382598785532211) (2026-10-23)
 - [cb_doge](https://x.com/cb_doge/status/2093024115620004154) (2026-08-28)
@@ -1436,6 +1442,7 @@ total_mentions: 1578
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2130331582166933652) (2026-12-09)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
 - [svpino](https://x.com/svpino/status/2065079108959363290) (2026-06-12)
 - [swapnakpanda](https://x.com/swapnakpanda/status/2126398856330117177) (2026-12-07)
 - [swarms_corp](https://x.com/swarms_corp/status/2106141570047054003) (2026-10-03)
@@ -1580,6 +1587,7 @@ total_mentions: 1578
 - [zodchiii](https://x.com/zodchiii/status/2078222648539271430) (2026-07-18)
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
 - [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
+- [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
 - [zoink](https://x.com/zoink/status/2110614567781052579) (2026-10-15)
 - [zostaff](https://x.com/zostaff/status/2110027184727343589) (2026-10-18)
 - [zuvexxx](https://x.com/zuvexxx/status/2126021921439617286) (2026-11-27)

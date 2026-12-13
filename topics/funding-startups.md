@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-12
-total_mentions: 1043
+last_seen: 2026-12-13
+total_mentions: 1044
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -634,6 +634,7 @@ total_mentions: 1043
 - [gfodor](https://x.com/gfodor/status/2087658547140276534) (2026-08-13)
 - [gintentco](https://x.com/gintentco/status/2108032709612187780) (2026-10-08)
 - [gkisokay](https://x.com/gkisokay/status/2020853629306212478) (2026-07-25)
+- [glitch_catAI](https://x.com/glitch_catAI/status/2131606161258680703) (2026-12-13)
 - [gnoble79](https://x.com/gnoble79/status/2062616388963844440) (2026-06-08)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2120157040081338509) (2026-11-17)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2124496621677277492) (2026-11-24)

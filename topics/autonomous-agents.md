@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-12
-total_mentions: 2004
+last_seen: 2026-12-13
+total_mentions: 2016
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -176,6 +176,7 @@ total_mentions: 2004
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2117150813403730105) (2026-11-03)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2119777775095869557) (2026-11-11)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2125571869483110638) (2026-11-26)
+- [AlexRiad84837](https://x.com/AlexRiad84837/status/2126700713426509840) (2026-12-13)
 - [AlexRiad84837](https://x.com/AlexRiad84837/status/2128387254670557437) (2026-12-03)
 - [AlfieJCarter](https://x.com/AlfieJCarter/status/2072719153107001836) (2026-07-03)
 - [AlfieJCarter](https://x.com/AlfieJCarter/status/2076720209293893677) (2026-07-14)
@@ -202,6 +203,8 @@ total_mentions: 2004
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2062245225159111117) (2026-06-06)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2109738666277150767) (2026-10-13)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2121715103427096652) (2026-11-15)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1801295202788983136) (2026-12-13)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1937907934094360582) (2026-12-13)
 - [AndrewYNg](https://x.com/AndrewYNg/status/1975614372799283423) (2026-06-12)
 - [AndrewYNg](https://x.com/AndrewYNg/status/2061477558693384395) (2026-06-07)
 - [AndrewYNg](https://x.com/AndrewYNg/status/2071988145667928442) (2026-07-01)
@@ -293,6 +296,7 @@ total_mentions: 2004
 - [Bober_smart](https://x.com/Bober_smart/status/2112525694815088811) (2026-10-22)
 - [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
 - [BoboLinNotes](https://x.com/BoboLinNotes/status/2121175235399696408) (2026-11-18)
+- [BosonProtocol](https://x.com/BosonProtocol/status/1935039235050061837) (2026-12-13)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
 - [BradfordHuber4](https://x.com/BradfordHuber4/status/2095221538979188899) (2026-09-05)
 - [Brainm8ion](https://x.com/Brainm8ion/status/2087751034944803135) (2026-08-13)
@@ -542,6 +546,7 @@ total_mentions: 2004
 - [KaveraMolt](https://x.com/KaveraMolt/status/2066029700875739345) (2026-06-14)
 - [Kavya_learns](https://x.com/Kavya_learns/status/2090383561635639754) (2026-08-21)
 - [Kenz_1604](https://x.com/Kenz_1604/status/2127968186360561891) (2026-12-02)
+- [Khulood_Almani](https://x.com/Khulood_Almani/status/1969763468006846669) (2026-12-13)
 - [KhushiPatil25](https://x.com/KhushiPatil25/status/2068311907925430767) (2026-06-21)
 - [Kiiiiira777](https://x.com/Kiiiiira777/status/2118759929947328571) (2026-11-07)
 - [Kimi_Moonshot](https://x.com/Kimi_Moonshot/status/2081762978391843020) (2026-07-29)
@@ -731,6 +736,7 @@ total_mentions: 2004
 - [PrakashS720](https://x.com/PrakashS720/status/2065850652832694731) (2026-06-15)
 - [PrakashS720](https://x.com/PrakashS720/status/2124854429421895902) (2026-11-26)
 - [PrimeIntellect](https://x.com/PrimeIntellect/status/2085086999267144083) (2026-08-06)
+- [Prince1253432](https://x.com/Prince1253432/status/2129837149382144236) (2026-12-13)
 - [PrismML](https://x.com/PrismML/status/2077084891284721827) (2026-07-15)
 - [PrismML](https://x.com/PrismML/status/2100692248480596348) (2026-09-19)
 - [Priyannkaaaa](https://x.com/Priyannkaaaa/status/2083851157324046649) (2026-08-03)
@@ -1056,6 +1062,7 @@ total_mentions: 2004
 - [allen_lattimer](https://x.com/allen_lattimer/status/2098802988722815384) (2026-09-13)
 - [allen_lattimer](https://x.com/allen_lattimer/status/2102788618637226032) (2026-09-25)
 - [allen_lattimer](https://x.com/allen_lattimer/status/2111124859598323951) (2026-10-17)
+- [allen_lattimer](https://x.com/allen_lattimer/status/2131770212538368110) (2026-12-13)
 - [allmeasures](https://x.com/allmeasures/status/2112233044472156329) (2026-10-26)
 - [allred_chase](https://x.com/allred_chase/status/1856720253847298051) (2026-10-20)
 - [alt_layer](https://x.com/alt_layer/status/1891399112526061648) (2026-11-01)
@@ -1093,6 +1100,7 @@ total_mentions: 2004
 - [arnaudmercier](https://x.com/arnaudmercier/status/2072179223339348311) (2026-07-01)
 - [arrowpunt](https://x.com/arrowpunt/status/1950268955136061682) (2026-07-13)
 - [aryanXmahajan](https://x.com/aryanXmahajan/status/2067677589247082656) (2026-06-19)
+- [ashpreetbedi](https://x.com/ashpreetbedi/status/1910741767177068565) (2026-12-13)
 - [ashpreetbedi](https://x.com/ashpreetbedi/status/2077169299777531942) (2026-07-16)
 - [asklivermore](https://x.com/asklivermore/status/2079592646188958064) (2026-07-22)
 - [asmah2107](https://x.com/asmah2107/status/2062870047903605109) (2026-06-06)
@@ -1377,6 +1385,7 @@ total_mentions: 2004
 - [github](https://x.com/github/status/2129988989159633268) (2026-12-08)
 - [gkisokay](https://x.com/gkisokay/status/1931559290382459105) (2026-10-20)
 - [gkisokay](https://x.com/gkisokay/status/2020853629306212478) (2026-07-25)
+- [glitch_catAI](https://x.com/glitch_catAI/status/2131606161258680703) (2026-12-13)
 - [gneubig](https://x.com/gneubig/status/2072730570304430183) (2026-07-03)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2117620332060172594) (2026-11-04)
 - [gokulr](https://x.com/gokulr/status/2062638283100930085) (2026-06-08)
@@ -1889,6 +1898,8 @@ total_mentions: 2004
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2131350785497890847) (2026-12-13)
 - [svonava](https://x.com/svonava/status/2117664970762846449) (2026-11-04)
 - [svpino](https://x.com/svpino/status/2050593671326883974) (2026-12-06)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
@@ -2009,3 +2020,4 @@ total_mentions: 2004
 - [zodchiii](https://x.com/zodchiii/status/2063952937945108599) (2026-06-10)
 - [zodchiii](https://x.com/zodchiii/status/2083134599832408208) (2026-08-01)
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
+- [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)

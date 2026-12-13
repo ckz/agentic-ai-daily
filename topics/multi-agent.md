@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-12
-total_mentions: 512
+last_seen: 2026-12-13
+total_mentions: 518
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -65,6 +65,8 @@ total_mentions: 512
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2087730345173229657) (2026-08-13)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2098578161877549550) (2026-09-12)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2108609708441657531) (2026-10-10)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1801295202788983136) (2026-12-13)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1937907934094360582) (2026-12-13)
 - [AndrewYNg](https://x.com/AndrewYNg/status/1975614372799283423) (2026-06-12)
 - [AndrewYNg](https://x.com/AndrewYNg/status/2102140576498065758) (2026-09-22)
 - [Apodex_AI](https://x.com/Apodex_AI/status/2091916791308313018) (2026-08-25)
@@ -154,6 +156,7 @@ total_mentions: 512
 - [IntCyberDigest](https://x.com/IntCyberDigest/status/2073709900820099232) (2026-07-06)
 - [Jeyxbt](https://x.com/Jeyxbt/status/2067866973497868794) (2026-06-19)
 - [Jiacheng_Miao](https://x.com/Jiacheng_Miao/status/2100296661427999222) (2026-09-17)
+- [Khulood_Almani](https://x.com/Khulood_Almani/status/1969763468006846669) (2026-12-13)
 - [Kimi_Moonshot](https://x.com/Kimi_Moonshot/status/2063990409903112344) (2026-06-09)
 - [KirkDBorne](https://x.com/KirkDBorne/status/2072425629627330995) (2026-07-02)
 - [KirkDBorne](https://x.com/KirkDBorne/status/2076503185225617544) (2026-07-13)
@@ -266,6 +269,7 @@ total_mentions: 512
 - [antpalkin](https://x.com/antpalkin/status/2102103070112936071) (2026-09-25)
 - [appliedcompute](https://x.com/appliedcompute/status/2082197728243880226) (2026-08-03)
 - [arle0x](https://x.com/arle0x/status/2108925579185586336) (2026-10-11)
+- [ashpreetbedi](https://x.com/ashpreetbedi/status/1910741767177068565) (2026-12-13)
 - [asmah2107](https://x.com/asmah2107/status/2062870047903605109) (2026-06-06)
 - [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
 - [basdotio](https://x.com/basdotio/status/2036001176509141385) (2026-11-23)
@@ -479,6 +483,7 @@ total_mentions: 512
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
 - [svpino](https://x.com/svpino/status/2071975885570441658) (2026-07-01)
 - [swarms_corp](https://x.com/swarms_corp/status/2062886985883082914) (2026-06-05)
 - [swarms_corp](https://x.com/swarms_corp/status/2065570314268885211) (2026-06-13)
@@ -517,3 +522,4 @@ total_mentions: 512
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)
 - [yurshevv](https://x.com/yurshevv/status/2131003221535605191) (2026-12-11)
 - [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
+- [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)

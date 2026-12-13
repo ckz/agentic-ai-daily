@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-12
-total_mentions: 806
+last_seen: 2026-12-13
+total_mentions: 810
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -58,6 +58,7 @@ total_mentions: 806
 - [AlinaWan98](https://x.com/AlinaWan98/status/2117844196119961682) (2026-11-04)
 - [AndrewBolis](https://x.com/AndrewBolis/status/2089672416847126974) (2026-08-23)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2062245225159111117) (2026-06-06)
+- [AndrewYNg](https://x.com/AndrewYNg/status/1937907934094360582) (2026-12-13)
 - [AndrewYNg](https://x.com/AndrewYNg/status/1975614372799283423) (2026-06-12)
 - [AnnuKumari35786](https://x.com/AnnuKumari35786/status/2106358936635085267) (2026-10-05)
 - [AnnuKumari35786](https://x.com/AnnuKumari35786/status/2115772897092612442) (2026-11-02)
@@ -754,6 +755,8 @@ total_mentions: 806
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2115065255835627540) (2026-10-29)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2115413286829298029) (2026-10-29)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2117225221971415403) (2026-11-05)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2131350785497890847) (2026-12-13)
 - [swarat](https://x.com/swarat/status/2120147774205301073) (2026-11-11)
 - [techNmak](https://x.com/techNmak/status/2090689729461411951) (2026-08-25)
 - [techNmak](https://x.com/techNmak/status/2091434187446439969) (2026-08-24)
@@ -811,3 +814,4 @@ total_mentions: 806
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)
 - [ysiu](https://x.com/ysiu/status/2078728473909322189) (2026-07-19)
 - [yurshevv](https://x.com/yurshevv/status/2131003221535605191) (2026-12-11)
+- [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
