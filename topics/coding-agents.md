@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-13
-total_mentions: 289
+last_seen: 2026-12-14
+total_mentions: 292
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -79,6 +79,7 @@ total_mentions: 289
 - [NickADobos](https://x.com/NickADobos/status/2090867101028540684) (2026-08-22)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2075275868268789885) (2026-07-11)
 - [Osint613](https://x.com/Osint613/status/2048888305874264484) (2026-06-12)
+- [PBarbaste](https://x.com/PBarbaste/status/2132162204849827857) (2026-12-14)
 - [Pavan_Belagatti](https://x.com/Pavan_Belagatti/status/2127986042179571930) (2026-12-06)
 - [Peak__Twilight](https://x.com/Peak__Twilight/status/2119475616030630059) (2026-11-13)
 - [PetrBrzek](https://x.com/PetrBrzek/status/2100231804032610657) (2026-09-20)
@@ -105,6 +106,7 @@ total_mentions: 289
 - [TheAhmadOsman](https://x.com/TheAhmadOsman/status/1993756423684264148) (2026-08-21)
 - [TheValueist](https://x.com/TheValueist/status/2072334968940900744) (2026-07-03)
 - [TimesOfAI_](https://x.com/TimesOfAI_/status/2085233016067211331) (2026-08-12)
+- [Viveksahu1215](https://x.com/Viveksahu1215/status/2131993514305274102) (2026-12-14)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2089324197981950408) (2026-08-19)
 - [XFreeze](https://x.com/XFreeze/status/2065333739312590983) (2026-06-12)
 - [XYLi_Bruce](https://x.com/XYLi_Bruce/status/2123613817129116038) (2026-11-20)
@@ -260,6 +262,7 @@ total_mentions: 289
 - [seelffff](https://x.com/seelffff/status/2071118707405816250) (2026-06-29)
 - [shao__meng](https://x.com/shao__meng/status/2096528991285092700) (2026-09-12)
 - [sharbel](https://x.com/sharbel/status/2055680438417412359) (2026-06-29)
+- [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
 - [silasalberti](https://x.com/silasalberti/status/2101042815426060339) (2026-09-19)
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2077223722654834863) (2026-07-16)

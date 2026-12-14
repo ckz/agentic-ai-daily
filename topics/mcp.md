@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-13
-total_mentions: 1586
+last_seen: 2026-12-14
+total_mentions: 1592
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -214,6 +214,7 @@ total_mentions: 1586
 - [EHuanglu](https://x.com/EHuanglu/status/2097399073951322516) (2026-09-13)
 - [EXM7777](https://x.com/EXM7777/status/2087176716901023834) (2026-08-13)
 - [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2131841774012477949) (2026-12-14)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2110747896819929300) (2026-10-16)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2117980490661785753) (2026-11-07)
 - [ElevenCreative](https://x.com/ElevenCreative/status/2120025947709837525) (2026-11-14)
@@ -563,6 +564,7 @@ total_mentions: 1586
 - [Vikram_AI_](https://x.com/Vikram_AI_/status/2109478698453749974) (2026-10-12)
 - [Vinay_bharambe](https://x.com/Vinay_bharambe/status/2124124417764855900) (2026-11-22)
 - [VivekIntel](https://x.com/VivekIntel/status/2073996440326873221) (2026-07-13)
+- [Viveksahu1215](https://x.com/Viveksahu1215/status/2131993514305274102) (2026-12-14)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2082582856182989263) (2026-07-30)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2089324197981950408) (2026-08-19)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2092952771150680387) (2026-08-29)
@@ -596,6 +598,7 @@ total_mentions: 1586
 - [YorichiiCrypto](https://x.com/YorichiiCrypto/status/2107563475555823957) (2026-10-07)
 - [ZHENXINYU](https://x.com/ZHENXINYU/status/2064950271906889746) (2026-06-11)
 - [ZYN007_X](https://x.com/ZYN007_X/status/2121076035454194138) (2026-11-15)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2128454376448544799) (2026-12-14)
 - [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2129969887938220530) (2026-12-09)
 - [ZenAI_Lab7](https://x.com/ZenAI_Lab7/status/2126104879076888957) (2026-12-05)
 - [ZephrFish](https://x.com/ZephrFish/status/2109200227823468588) (2026-10-14)
@@ -1099,6 +1102,7 @@ total_mentions: 1586
 - [karlarboledas](https://x.com/karlarboledas/status/2100215460306256148) (2026-09-20)
 - [karpathy](https://x.com/karpathy/status/2015883857489522876) (2026-09-19)
 - [kedaya](https://x.com/kedaya/status/2121358945721717132) (2026-11-14)
+- [kenonews](https://x.com/kenonews/status/2131908347100037630) (2026-12-14)
 - [kevindatas](https://x.com/kevindatas/status/2124505027880382512) (2026-11-28)
 - [kevinzhow](https://x.com/kevinzhow/status/2105187162069291334) (2026-10-01)
 - [kgoedecke](https://x.com/kgoedecke/status/2116671954166129052) (2026-11-01)
@@ -1170,6 +1174,7 @@ total_mentions: 1586
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
 - [mentalium_](https://x.com/mentalium_/status/2126386656928571720) (2026-11-28)
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
+- [mentalium_](https://x.com/mentalium_/status/2131404543304847491) (2026-12-14)
 - [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
 - [michaelgold](https://x.com/michaelgold/status/2097072609351405641) (2026-09-11)
 - [michaelgold](https://x.com/michaelgold/status/2098516800107348175) (2026-09-12)
@@ -1296,6 +1301,7 @@ total_mentions: 1586
 - [quantumaix8](https://x.com/quantumaix8/status/2128254657630031956) (2026-12-03)
 - [quipnetwork](https://x.com/quipnetwork/status/2120989605663031685) (2026-11-13)
 - [r_alx_z](https://x.com/r_alx_z/status/2120034468207706181) (2026-11-10)
+- [rammcodes](https://x.com/rammcodes/status/2132186255551250549) (2026-12-14)
 - [rationalaussie](https://x.com/rationalaussie/status/2130800136943243621) (2026-12-10)
 - [rauchg](https://x.com/rauchg/status/2096065378598441431) (2026-09-07)
 - [ravikiran_dev7](https://x.com/ravikiran_dev7/status/2089558898886021423) (2026-08-18)

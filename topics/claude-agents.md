@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-13
-total_mentions: 472
+last_seen: 2026-12-14
+total_mentions: 474
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -180,6 +180,7 @@ total_mentions: 472
 - [Wunderion](https://x.com/Wunderion/status/2123441614265741548) (2026-11-22)
 - [XiaominLi98](https://x.com/XiaominLi98/status/2128574099517784571) (2026-12-04)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2109441921471205608) (2026-10-14)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2128454376448544799) (2026-12-14)
 - [_0xpainn](https://x.com/_0xpainn/status/2062890740724703585) (2026-06-05)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)
 - [_avichawla](https://x.com/_avichawla/status/2062449620190630125) (2026-06-05)
@@ -419,6 +420,7 @@ total_mentions: 472
 - [shannholmberg](https://x.com/shannholmberg/status/2099166725396922524) (2026-09-16)
 - [shao__meng](https://x.com/shao__meng/status/2114164780986679331) (2026-10-27)
 - [sharbel](https://x.com/sharbel/status/2063369348828610886) (2026-06-11)
+- [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2110817965658571181) (2026-10-17)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2120275993088925734) (2026-11-12)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2121682208532688904) (2026-11-15)

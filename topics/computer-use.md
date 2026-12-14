@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-13
-total_mentions: 236
+last_seen: 2026-12-14
+total_mentions: 237
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -207,6 +207,7 @@ total_mentions: 236
 - [sama](https://x.com/sama/status/2095600005772104059) (2026-09-06)
 - [savboj](https://x.com/savboj/status/2100545295201288678) (2026-09-19)
 - [scaling01](https://x.com/scaling01/status/2095411747309953427) (2026-09-05)
+- [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
 - [sitinme](https://x.com/sitinme/status/2088172522063691892) (2026-08-15)
 - [stevendcoffey](https://x.com/stevendcoffey/status/2106159012538442068) (2026-10-03)
 - [stevenheidel](https://x.com/stevenheidel/status/2107577453971693887) (2026-10-08)

@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-13
-total_mentions: 2016
+last_seen: 2026-12-14
+total_mentions: 2024
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -425,6 +425,7 @@ total_mentions: 2016
 - [ET_Edge](https://x.com/ET_Edge/status/2083446599729254520) (2026-08-01)
 - [EaStEnRaY1](https://x.com/EaStEnRaY1/status/2116365106934333555) (2026-11-04)
 - [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2131841774012477949) (2026-12-14)
 - [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [EmmanuelInvest](https://x.com/EmmanuelInvest/status/2072720009520873611) (2026-07-04)
 - [EmmanuelInvest](https://x.com/EmmanuelInvest/status/2076724041302319246) (2026-07-14)
@@ -719,6 +720,7 @@ total_mentions: 2016
 - [Orus_agent](https://x.com/Orus_agent/status/2098042936919310644) (2026-09-11)
 - [OsMo999](https://x.com/OsMo999/status/2101658633444454559) (2026-09-22)
 - [Overdriveagents](https://x.com/Overdriveagents/status/2127742507870011609) (2026-12-03)
+- [PBarbaste](https://x.com/PBarbaste/status/2132162204849827857) (2026-12-14)
 - [PTrubey](https://x.com/PTrubey/status/2086293046489182599) (2026-08-14)
 - [PalantirTech](https://x.com/PalantirTech/status/2077032712578199604) (2026-07-15)
 - [Pavan_Belagatti](https://x.com/Pavan_Belagatti/status/2127986042179571930) (2026-12-06)
@@ -791,6 +793,7 @@ total_mentions: 2016
 - [RohOnChain](https://x.com/RohOnChain/status/2088307915967070413) (2026-08-16)
 - [RohOnChain](https://x.com/RohOnChain/status/2109708114698408422) (2026-10-13)
 - [RohOnChain](https://x.com/RohOnChain/status/2128860237600116961) (2026-12-08)
+- [RohOnChain](https://x.com/RohOnChain/status/2131731044215013816) (2026-12-14)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2019422133395611915) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2055668343743590615) (2026-06-05)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080046477322105256) (2026-07-23)
@@ -911,6 +914,7 @@ total_mentions: 2016
 - [Tim_Dettmers](https://x.com/Tim_Dettmers/status/2102044298350899591) (2026-09-22)
 - [TimesOfAI_](https://x.com/TimesOfAI_/status/2085233016067211331) (2026-08-12)
 - [TimothyAyodeji8](https://x.com/TimothyAyodeji8/status/2043757324414726383) (2026-11-11)
+- [TinychubsX](https://x.com/TinychubsX/status/2132338865084006595) (2026-12-14)
 - [Tipwotip](https://x.com/Tipwotip/status/2074019912897753093) (2026-07-06)
 - [TokenGremlin](https://x.com/TokenGremlin/status/2092701202303856785) (2026-08-27)
 - [TokenGremlin](https://x.com/TokenGremlin/status/2104985693319500226) (2026-10-06)
@@ -942,6 +946,7 @@ total_mentions: 2016
 - [Vikram_AI_](https://x.com/Vikram_AI_/status/2109478698453749974) (2026-10-12)
 - [VivekIntel](https://x.com/VivekIntel/status/2073810331827343525) (2026-07-09)
 - [VivekIntel](https://x.com/VivekIntel/status/2073996440326873221) (2026-07-13)
+- [Viveksahu1215](https://x.com/Viveksahu1215/status/2131993514305274102) (2026-12-14)
 - [Voltaine1](https://x.com/Voltaine1/status/2125840219639513270) (2026-11-29)
 - [Vtrivedy10](https://x.com/Vtrivedy10/status/2098150319305715997) (2026-09-17)
 - [WOLF_Financial](https://x.com/WOLF_Financial/status/2104501885202026764) (2026-10-04)
@@ -1510,6 +1515,7 @@ total_mentions: 2016
 - [kappybruh](https://x.com/kappybruh/status/2104858048116171177) (2026-10-20)
 - [karlmehta](https://x.com/karlmehta/status/2071232274738344073) (2026-06-29)
 - [kenAI_domains](https://x.com/kenAI_domains/status/2080371618954490323) (2026-07-24)
+- [kenonews](https://x.com/kenonews/status/2131908347100037630) (2026-12-14)
 - [kevin_parker_ai](https://x.com/kevin_parker_ai/status/2100419530648703015) (2026-09-18)
 - [kevinroose](https://x.com/kevinroose/status/2098454644234330364) (2026-09-12)
 - [keyserfaty](https://x.com/keyserfaty/status/2092679276168638954) (2026-08-27)
@@ -1592,6 +1598,7 @@ total_mentions: 2016
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
 - [mentalium_](https://x.com/mentalium_/status/2127030382339952727) (2026-12-01)
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
+- [mentalium_](https://x.com/mentalium_/status/2131404543304847491) (2026-12-14)
 - [merill](https://x.com/merill/status/2081882573551399136) (2026-08-01)
 - [meta_alchemist](https://x.com/meta_alchemist/status/2086949064177037782) (2026-08-11)
 - [michaeljburry](https://x.com/michaeljburry/status/2075836197230813517) (2026-07-11)
@@ -1821,6 +1828,7 @@ total_mentions: 2016
 - [shao__meng](https://x.com/shao__meng/status/2115975663148765204) (2026-10-30)
 - [sharbel](https://x.com/sharbel/status/2065700640387436935) (2026-06-20)
 - [sharbel](https://x.com/sharbel/status/2070812435653464323) (2026-06-28)
+- [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
 - [shawnchauhan1](https://x.com/shawnchauhan1/status/2082685120679657715) (2026-07-30)
 - [shedoesai](https://x.com/shedoesai/status/2054227691671556145) (2026-06-12)
 - [sheemamoto](https://x.com/sheemamoto/status/2099571838514864241) (2026-09-15)
