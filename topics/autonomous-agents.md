@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 2024
+last_seen: 2026-12-15
+total_mentions: 2027
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -1317,6 +1317,7 @@ total_mentions: 2024
 - [e_opore](https://x.com/e_opore/status/2077591797727887532) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2109509666392707497) (2026-10-17)
+- [e_opore](https://x.com/e_opore/status/2121189887671972301) (2026-12-15)
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
@@ -1498,6 +1499,7 @@ total_mentions: 2024
 - [jianw851](https://x.com/jianw851/status/2120212001695965288) (2026-11-11)
 - [jiayq](https://x.com/jiayq/status/2082135245776920681) (2026-07-29)
 - [jnagal](https://x.com/jnagal/status/2113347021616943202) (2026-10-23)
+- [john77500s](https://x.com/john77500s/status/2105841030373523655) (2026-12-15)
 - [john_ssuh](https://x.com/john_ssuh/status/2124336124172935336) (2026-11-22)
 - [johniosifov](https://x.com/johniosifov/status/2081806958667960770) (2026-07-28)
 - [jpschroeder](https://x.com/jpschroeder/status/2085099179110703584) (2026-08-06)
@@ -1631,6 +1633,7 @@ total_mentions: 2024
 - [moninvestor](https://x.com/moninvestor/status/2104516036619853917) (2026-09-30)
 - [monmiglobal](https://x.com/monmiglobal/status/2071399421997359236) (2026-06-29)
 - [monokern](https://x.com/monokern/status/2088233393817288974) (2026-08-21)
+- [monterxbt](https://x.com/monterxbt/status/2132505943283810779) (2026-12-15)
 - [motubrain](https://x.com/motubrain/status/2127807601115091123) (2026-12-03)
 - [mrchrismast_](https://x.com/mrchrismast_/status/2116422606450774255) (2026-10-31)
 - [mtave0128](https://x.com/mtave0128/status/2119972265962205389) (2026-11-12)

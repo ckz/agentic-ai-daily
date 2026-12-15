@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 148
+last_seen: 2026-12-15
+total_mentions: 150
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -10,6 +10,7 @@ total_mentions: 148
 - [0xSammy](https://x.com/0xSammy/status/1882500633573609980) (2026-06-08)
 - [0xchadx](https://x.com/0xchadx/status/2067862587174244810) (2026-06-19)
 - [0xvati](https://x.com/0xvati/status/2102325309978927184) (2026-09-23)
+- [51bodila](https://x.com/51bodila/status/2132175013155590344) (2026-12-15)
 - [AISafetyMemes](https://x.com/AISafetyMemes/status/2080815177252114667) (2026-08-06)
 - [AISafetyMemes](https://x.com/AISafetyMemes/status/2087549262427263014) (2026-08-15)
 - [AISecurityInst](https://x.com/AISecurityInst/status/2084746202579386632) (2026-08-06)
@@ -119,6 +120,7 @@ total_mentions: 148
 - [jietang](https://x.com/jietang/status/2067022641949814893) (2026-06-19)
 - [latentspacepod](https://x.com/latentspacepod/status/2105442037042663491) (2026-10-01)
 - [levie](https://x.com/levie/status/2082514776392175844) (2026-07-31)
+- [lilyraynyc](https://x.com/lilyraynyc/status/2132503473404928095) (2026-12-15)
 - [marcopapa99](https://x.com/marcopapa99/status/2107379003581665628) (2026-10-06)
 - [marfinxx](https://x.com/marfinxx/status/2102729802708918385) (2026-09-24)
 - [michealsathiya](https://x.com/michealsathiya/status/2120344258486178043) (2026-11-11)

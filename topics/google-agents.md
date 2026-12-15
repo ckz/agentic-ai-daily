@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 192
+last_seen: 2026-12-15
+total_mentions: 193
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -155,6 +155,7 @@ total_mentions: 192
 - [jnagal](https://x.com/jnagal/status/2113347021616943202) (2026-10-23)
 - [karpathy](https://x.com/karpathy/status/2109361546505966046) (2026-10-13)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
+- [lilyraynyc](https://x.com/lilyraynyc/status/2132503473404928095) (2026-12-15)
 - [mardehaym](https://x.com/mardehaym/status/2125655962480713798) (2026-11-26)
 - [marfinxx](https://x.com/marfinxx/status/2090409251940319349) (2026-08-21)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)

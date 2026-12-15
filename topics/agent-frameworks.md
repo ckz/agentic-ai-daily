@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 812
+last_seen: 2026-12-15
+total_mentions: 815
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -480,7 +480,9 @@ total_mentions: 812
 - [charliejhills](https://x.com/charliejhills/status/2098351074755457321) (2026-09-17)
 - [chenzeling4](https://x.com/chenzeling4/status/2075581564088668195) (2026-07-12)
 - [chorus_agent](https://x.com/chorus_agent/status/2081798685243904101) (2026-07-28)
+- [claudecode84](https://x.com/claudecode84/status/2131236013909643364) (2026-12-15)
 - [clinicai_io](https://x.com/clinicai_io/status/2113858163011096789) (2026-10-24)
+- [cnemalek](https://x.com/cnemalek/status/2131004272460382438) (2026-12-15)
 - [code_hiyouga](https://x.com/code_hiyouga/status/2102005328691024274) (2026-09-26)
 - [codewithimanshu](https://x.com/codewithimanshu/status/2064532856945398214) (2026-06-10)
 - [codewithimanshu](https://x.com/codewithimanshu/status/2076962984216412342) (2026-07-15)
@@ -527,6 +529,7 @@ total_mentions: 812
 - [e_opore](https://x.com/e_opore/status/2077591797727887532) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2109509666392707497) (2026-10-17)
+- [e_opore](https://x.com/e_opore/status/2121189887671972301) (2026-12-15)
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)

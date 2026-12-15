@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 1044
+last_seen: 2026-12-15
+total_mentions: 1045
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -63,6 +63,7 @@ total_mentions: 1044
 - [AliHassanxhy7](https://x.com/AliHassanxhy7/status/2114955487884296477) (2026-10-27)
 - [AlinaWan98](https://x.com/AlinaWan98/status/2117844196119961682) (2026-11-04)
 - [AlphaCapitalUK](https://x.com/AlphaCapitalUK/status/2079957138730848366) (2026-07-25)
+- [AmOptimistShow](https://x.com/AmOptimistShow/status/2132565410411163920) (2026-12-15)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2079915295230038426) (2026-07-23)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2088330041289494736) (2026-08-17)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2111819557497135464) (2026-10-19)

@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 1592
+last_seen: 2026-12-15
+total_mentions: 1597
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -45,6 +45,7 @@ total_mentions: 1592
 - [51bodila](https://x.com/51bodila/status/2122076270942892034) (2026-11-17)
 - [51bodila](https://x.com/51bodila/status/2126442784148337083) (2026-11-28)
 - [51bodila](https://x.com/51bodila/status/2128631968644420022) (2026-12-04)
+- [51bodila](https://x.com/51bodila/status/2132175013155590344) (2026-12-15)
 - [ABAOProductions](https://x.com/ABAOProductions/status/2113284807056556198) (2026-10-23)
 - [AICodingSummit](https://x.com/AICodingSummit/status/2108615765033382184) (2026-11-27)
 - [AICodingSummit](https://x.com/AICodingSummit/status/2123755466518040812) (2026-11-25)
@@ -808,6 +809,7 @@ total_mentions: 1592
 - [clinicai_io](https://x.com/clinicai_io/status/2113858163011096789) (2026-10-24)
 - [cnemalek](https://x.com/cnemalek/status/2075124631090954361) (2026-07-10)
 - [cnemalek](https://x.com/cnemalek/status/2126755130842255522) (2026-11-29)
+- [cnemalek](https://x.com/cnemalek/status/2131004272460382438) (2026-12-15)
 - [coder_surya](https://x.com/coder_surya/status/2068597286230163759) (2026-06-21)
 - [coder_surya](https://x.com/coder_surya/status/2074093504188600351) (2026-07-07)
 - [codewithimanshu](https://x.com/codewithimanshu/status/2117795556500394210) (2026-11-09)
@@ -911,6 +913,7 @@ total_mentions: 1592
 - [e_opore](https://x.com/e_opore/status/2073977846448451776) (2026-07-06)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
 - [e_opore](https://x.com/e_opore/status/2109509666392707497) (2026-10-17)
+- [e_opore](https://x.com/e_opore/status/2121189887671972301) (2026-12-15)
 - [e_opore](https://x.com/e_opore/status/2122002975912526242) (2026-11-16)
 - [e_opore](https://x.com/e_opore/status/2123105505602134090) (2026-11-20)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
@@ -1085,6 +1088,7 @@ total_mentions: 1592
 - [jescalan](https://x.com/jescalan/status/2098166165000306728) (2026-09-11)
 - [jessesibley_](https://x.com/jessesibley_/status/2107847162604450288) (2026-10-10)
 - [jkudish](https://x.com/jkudish/status/2100413576284712999) (2026-09-23)
+- [john77500s](https://x.com/john77500s/status/2105841030373523655) (2026-12-15)
 - [johnrush](https://x.com/johnrush/status/1897655569101779201) (2026-12-06)
 - [johnrush](https://x.com/johnrush/status/2100557934493131200) (2026-09-18)
 - [joncphillips](https://x.com/joncphillips/status/2099523736567255171) (2026-09-17)
@@ -1218,6 +1222,7 @@ total_mentions: 1592
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
+- [monterxbt](https://x.com/monterxbt/status/2132505943283810779) (2026-12-15)
 - [morpheusdv](https://x.com/morpheusdv/status/2108921930791419918) (2026-10-12)
 - [motion_so](https://x.com/motion_so/status/2099542179697902025) (2026-09-16)
 - [motion_so](https://x.com/motion_so/status/2100280160234721660) (2026-09-19)

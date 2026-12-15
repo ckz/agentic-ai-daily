@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-14
-total_mentions: 474
+last_seen: 2026-12-15
+total_mentions: 476
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -349,6 +349,7 @@ total_mentions: 474
 - [learnbyIsmail](https://x.com/learnbyIsmail/status/2047930624867242233) (2026-12-07)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
 - [leviackermanft](https://x.com/leviackermanft/status/2126545157957063096) (2026-11-28)
+- [lilyraynyc](https://x.com/lilyraynyc/status/2132503473404928095) (2026-12-15)
 - [lionel_mora](https://x.com/lionel_mora/status/2123464205525221709) (2026-11-20)
 - [lksmlabc](https://x.com/lksmlabc/status/2096524556123115628) (2026-09-09)
 - [longhaiqwe123](https://x.com/longhaiqwe123/status/2114031712430948410) (2026-10-25)
@@ -380,6 +381,7 @@ total_mentions: 474
 - [mojeskoqq](https://x.com/mojeskoqq/status/2113623185316884826) (2026-10-24)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
+- [monterxbt](https://x.com/monterxbt/status/2132505943283810779) (2026-12-15)
 - [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
