@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 292
+last_seen: 2026-12-16
+total_mentions: 294
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -23,6 +23,7 @@ total_mentions: 292
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2095595489031000350) (2026-09-04)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2105025585332605357) (2026-09-30)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2109697083519447118) (2026-10-13)
+- [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2132946751778955542) (2026-12-16)
 - [Av1dlive](https://x.com/Av1dlive/status/2097639365644279857) (2026-09-10)
 - [Benioff](https://x.com/Benioff/status/2123249365875904551) (2026-11-19)
 - [BioAI_NeuralNet](https://x.com/BioAI_NeuralNet/status/2114161649183601012) (2026-11-01)
@@ -218,6 +219,7 @@ total_mentions: 292
 - [linear](https://x.com/linear/status/2118448741703397573) (2026-11-10)
 - [lmoroney](https://x.com/lmoroney/status/2108071329790370027) (2026-11-04)
 - [m4lkxx](https://x.com/m4lkxx/status/2129576666959675669) (2026-12-09)
+- [mahanot_dikshit](https://x.com/mahanot_dikshit/status/2132731973378723957) (2026-12-16)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [martinfowler](https://x.com/martinfowler/status/2087173563144912985) (2026-08-12)
 - [matanSF](https://x.com/matanSF/status/2105335179502064038) (2026-10-05)

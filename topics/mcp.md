@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 1597
+last_seen: 2026-12-16
+total_mentions: 1602
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -259,6 +259,7 @@ total_mentions: 1597
 - [He1s_Sammy](https://x.com/He1s_Sammy/status/2091799479720497402) (2026-08-28)
 - [HeLi8866](https://x.com/HeLi8866/status/2119091822530302352) (2026-11-11)
 - [HeLi8866](https://x.com/HeLi8866/status/2123069043238412702) (2026-11-22)
+- [HeLi8866](https://x.com/HeLi8866/status/2132825960663925102) (2026-12-16)
 - [Healer0x](https://x.com/Healer0x/status/2120420204555481130) (2026-11-11)
 - [HenryCrochemore](https://x.com/HenryCrochemore/status/2111857414643318838) (2026-10-21)
 - [HermesWatcher](https://x.com/HermesWatcher/status/2109132354858176598) (2026-10-13)
@@ -1010,6 +1011,7 @@ total_mentions: 1597
 - [gurasees0](https://x.com/gurasees0/status/2108563367422218472) (2026-10-10)
 - [gusik4ever](https://x.com/gusik4ever/status/2116504471907791240) (2026-11-02)
 - [habibislop](https://x.com/habibislop/status/2105453582908887408) (2026-10-07)
+- [halvenruns](https://x.com/halvenruns/status/2132577001668301244) (2026-12-16)
 - [hamster_wat](https://x.com/hamster_wat/status/2078996887361794149) (2026-07-27)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2083932817738666010) (2026-08-04)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
@@ -1082,6 +1084,7 @@ total_mentions: 1597
 - [jaimintf](https://x.com/jaimintf/status/2103529624257073238) (2026-09-26)
 - [jaimintf](https://x.com/jaimintf/status/2106554887513498066) (2026-10-05)
 - [jaimintf](https://x.com/jaimintf/status/2117662278686499104) (2026-11-05)
+- [james_dooley](https://x.com/james_dooley/status/2132779278680871244) (2026-12-16)
 - [jasontheadams](https://x.com/jasontheadams/status/2107119026191348128) (2026-10-06)
 - [jenukal](https://x.com/jenukal/status/2111865563492601949) (2026-10-19)
 - [jerryjliu0](https://x.com/jerryjliu0/status/2091564183922077885) (2026-08-24)
@@ -1115,6 +1118,7 @@ total_mentions: 1597
 - [kirtandopamine](https://x.com/kirtandopamine/status/2117678349828976746) (2026-11-04)
 - [kirtandopamine](https://x.com/kirtandopamine/status/2118007243429859489) (2026-11-05)
 - [kobaHUB](https://x.com/kobaHUB/status/2071874384466198957) (2026-07-04)
+- [kobaHUB](https://x.com/kobaHUB/status/2132836534801895599) (2026-12-16)
 - [kunalstwt](https://x.com/kunalstwt/status/2073978095644643520) (2026-07-06)
 - [kxSchoolCN](https://x.com/kxSchoolCN/status/2122586376604639362) (2026-11-17)
 - [kyr0stack](https://x.com/kyr0stack/status/2117991052145562080) (2026-11-05)
@@ -1552,6 +1556,7 @@ total_mentions: 1597
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
 - [unity](https://x.com/unity/status/2079389530260414898) (2026-07-24)
 - [usewonder](https://x.com/usewonder/status/2124933923692270052) (2026-11-27)
+- [vaziriman](https://x.com/vaziriman/status/2132906053230874820) (2026-12-16)
 - [vercel_dev](https://x.com/vercel_dev/status/2089828083415355806) (2026-08-25)
 - [vercel_dev](https://x.com/vercel_dev/status/2117385775109325045) (2026-11-06)
 - [vicky_grok](https://x.com/vicky_grok/status/2092990755396870471) (2026-09-03)

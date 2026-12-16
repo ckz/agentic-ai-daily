@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 815
+last_seen: 2026-12-16
+total_mentions: 817
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -573,6 +573,7 @@ total_mentions: 815
 - [grinich](https://x.com/grinich/status/2118743983912624590) (2026-11-07)
 - [gumterver100](https://x.com/gumterver100/status/2087078337235628286) (2026-08-11)
 - [gusik4ever](https://x.com/gusik4ever/status/2116504471907791240) (2026-11-02)
+- [halvenruns](https://x.com/halvenruns/status/2132577001668301244) (2026-12-16)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hasantoxr](https://x.com/hasantoxr/status/2065664402301575438) (2026-06-14)
 - [hasantoxr](https://x.com/hasantoxr/status/2075864853542269183) (2026-07-15)
@@ -624,6 +625,7 @@ total_mentions: 815
 - [ludoonchart](https://x.com/ludoonchart/status/2127173334777622752) (2026-12-03)
 - [maestrooth](https://x.com/maestrooth/status/2117321301761110314) (2026-11-04)
 - [maestrooth](https://x.com/maestrooth/status/2126325340608102797) (2026-11-28)
+- [mahanot_dikshit](https://x.com/mahanot_dikshit/status/2132731973378723957) (2026-12-16)
 - [manthanguptaa](https://x.com/manthanguptaa/status/2084895891559981558) (2026-08-12)
 - [mardehaym](https://x.com/mardehaym/status/2081770600087847192) (2026-07-31)
 - [mardehaym](https://x.com/mardehaym/status/2082765372864770087) (2026-07-31)

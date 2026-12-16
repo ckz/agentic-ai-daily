@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 1045
+last_seen: 2026-12-16
+total_mentions: 1048
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -71,6 +71,7 @@ total_mentions: 1045
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2121978076833943986) (2026-11-17)
 - [AnatoliKopadze](https://x.com/AnatoliKopadze/status/2124231397267144766) (2026-11-23)
 - [Anaya_sharma876](https://x.com/Anaya_sharma876/status/2086431301498966480) (2026-08-14)
+- [AndrewSchoen](https://x.com/AndrewSchoen/status/2132857661850817010) (2026-12-16)
 - [AniC_dev](https://x.com/AniC_dev/status/2128759304803229985) (2026-12-04)
 - [AnimaAnandkumar](https://x.com/AnimaAnandkumar/status/2092236528898675014) (2026-09-01)
 - [AnishJaitwar](https://x.com/AnishJaitwar/status/2086661433593360839) (2026-08-10)
@@ -625,6 +626,7 @@ total_mentions: 1045
 - [fivosaresti](https://x.com/fivosaresti/status/2120245192787718441) (2026-11-12)
 - [freedomcaucus](https://x.com/freedomcaucus/status/2104651223009759602) (2026-09-29)
 - [fundingtraders](https://x.com/fundingtraders/status/2072289577017000341) (2026-07-06)
+- [furongh](https://x.com/furongh/status/2132839156015358052) (2026-12-16)
 - [gaganbiyani](https://x.com/gaganbiyani/status/2102404344351973825) (2026-09-24)
 - [gauravkheterpal](https://x.com/gauravkheterpal/status/2091523308173107449) (2026-08-26)
 - [gauravsbuilding](https://x.com/gauravsbuilding/status/2105899124167946380) (2026-10-02)
@@ -888,6 +890,7 @@ total_mentions: 1045
 - [romanbuildsaas](https://x.com/romanbuildsaas/status/2120881860498624856) (2026-11-13)
 - [romanbuildsaas](https://x.com/romanbuildsaas/status/2131011363166155012) (2026-12-11)
 - [roshanpateI](https://x.com/roshanpateI/status/1616122874288549888) (2026-10-14)
+- [rowancheung](https://x.com/rowancheung/status/2132977919509324082) (2026-12-16)
 - [royaltymsc](https://x.com/royaltymsc/status/2103765261954502989) (2026-09-27)
 - [rsngprad](https://x.com/rsngprad/status/2072630117218791745) (2026-07-05)
 - [rtwlz](https://x.com/rtwlz/status/2099608957698617356) (2026-09-15)

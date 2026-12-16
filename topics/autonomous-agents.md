@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 2027
+last_seen: 2026-12-16
+total_mentions: 2034
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -249,6 +249,7 @@ total_mentions: 2027
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2113688083145314416) (2026-10-24)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2120220567038984212) (2026-11-11)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2128177998482588033) (2026-12-08)
+- [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2132946751778955542) (2026-12-16)
 - [Artificialunbox](https://x.com/Artificialunbox/status/2068215362114715908) (2026-06-20)
 - [Atinux](https://x.com/Atinux/status/2115749030957547715) (2026-10-30)
 - [Aura_Assistant](https://x.com/Aura_Assistant/status/2116191580063404100) (2026-10-31)
@@ -1378,6 +1379,7 @@ total_mentions: 2027
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2087510073853481001) (2026-08-16)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2124428225380040723) (2026-11-23)
 - [funghibull](https://x.com/funghibull/status/2074598601184227650) (2026-07-08)
+- [furongh](https://x.com/furongh/status/2132839156015358052) (2026-12-16)
 - [furqaan_design](https://x.com/furqaan_design/status/2093181537877651596) (2026-08-28)
 - [futurehunter01](https://x.com/futurehunter01/status/2130332925908427006) (2026-12-11)
 - [getmpplayer](https://x.com/getmpplayer/status/2063511395875062224) (2026-06-07)
@@ -1417,6 +1419,7 @@ total_mentions: 2027
 - [gudanglifehack](https://x.com/gudanglifehack/status/2068581325767102474) (2026-06-21)
 - [gumterver100](https://x.com/gumterver100/status/2087078337235628286) (2026-08-11)
 - [guohao_li](https://x.com/guohao_li/status/2120593905502785600) (2026-12-07)
+- [halvenruns](https://x.com/halvenruns/status/2132577001668301244) (2026-12-16)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2078979637804187793) (2026-07-21)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2083932817738666010) (2026-08-04)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2084341524125397142) (2026-08-04)
@@ -1483,6 +1486,7 @@ total_mentions: 2027
 - [jackyk02](https://x.com/jackyk02/status/2102905335925424285) (2026-09-24)
 - [jacob_posel](https://x.com/jacob_posel/status/2079249123794972827) (2026-07-22)
 - [jalajboy](https://x.com/jalajboy/status/2072538286875185334) (2026-07-02)
+- [james_dooley](https://x.com/james_dooley/status/2132779278680871244) (2026-12-16)
 - [jamonholmgren](https://x.com/jamonholmgren/status/2076001786700394610) (2026-07-12)
 - [jargon_sol](https://x.com/jargon_sol/status/2076678485486211091) (2026-07-17)
 - [jasonfreedman](https://x.com/jasonfreedman/status/2094460349298962594) (2026-09-01)
@@ -1526,6 +1530,7 @@ total_mentions: 2027
 - [kimmonismus](https://x.com/kimmonismus/status/2085812651163296161) (2026-08-08)
 - [kirillk_web3](https://x.com/kirillk_web3/status/2090621157087064304) (2026-08-24)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2094551333525447072) (2026-09-01)
+- [kobaHUB](https://x.com/kobaHUB/status/2132836534801895599) (2026-12-16)
 - [kuddus0356575](https://x.com/kuddus0356575/status/2073988400865227141) (2026-07-06)
 - [kuddus0356575](https://x.com/kuddus0356575/status/2076907414599962690) (2026-07-15)
 - [kunchenguid](https://x.com/kunchenguid/status/2068367773533667565) (2026-06-21)
@@ -1637,6 +1642,7 @@ total_mentions: 2027
 - [motubrain](https://x.com/motubrain/status/2127807601115091123) (2026-12-03)
 - [mrchrismast_](https://x.com/mrchrismast_/status/2116422606450774255) (2026-10-31)
 - [mtave0128](https://x.com/mtave0128/status/2119972265962205389) (2026-11-12)
+- [musalbas](https://x.com/musalbas/status/2131137563779837962) (2026-12-16)
 - [mvanhorn](https://x.com/mvanhorn/status/2061978364391592110) (2026-06-07)
 - [mvanhorn](https://x.com/mvanhorn/status/2074955232728281432) (2026-07-09)
 - [mvanhorn](https://x.com/mvanhorn/status/2122500988968022290) (2026-11-17)
@@ -1802,6 +1808,7 @@ total_mentions: 2027
 - [sairahul1](https://x.com/sairahul1/status/2083882252619092334) (2026-08-04)
 - [sairahul1](https://x.com/sairahul1/status/2084557703226036536) (2026-08-05)
 - [sairahul1](https://x.com/sairahul1/status/2096964706099700065) (2026-09-10)
+- [sairahul1](https://x.com/sairahul1/status/2132926642519753185) (2026-12-16)
 - [sakhil_ai](https://x.com/sakhil_ai/status/2062362843526389942) (2026-12-03)
 - [sakhil_ai](https://x.com/sakhil_ai/status/2128139641991897246) (2026-12-09)
 - [salampro_qf](https://x.com/salampro_qf/status/2097561422360105247) (2026-10-20)

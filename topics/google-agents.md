@@ -1,7 +1,7 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
+last_seen: 2026-12-16
 total_mentions: 193
 
 ## Related Tweets

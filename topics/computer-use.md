@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-15
-total_mentions: 237
+last_seen: 2026-12-16
+total_mentions: 239
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -57,6 +57,7 @@ total_mentions: 237
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2095596020638036311) (2026-09-05)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2095978095379673102) (2026-09-05)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2104993035507712318) (2026-10-02)
+- [OpenAI](https://x.com/OpenAI/status/2132901997800239446) (2026-12-16)
 - [RhysSullivan](https://x.com/RhysSullivan/status/2099970035137794430) (2026-09-16)
 - [Ric_RTP](https://x.com/Ric_RTP/status/2089132632332251293) (2026-08-17)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2090382081209909576) (2026-08-26)
@@ -200,6 +201,7 @@ total_mentions: 237
 - [rileybrown](https://x.com/rileybrown/status/2104329604471398616) (2026-09-28)
 - [rohanpaul_ai](https://x.com/rohanpaul_ai/status/2094414982251413529) (2026-09-01)
 - [romainhuet](https://x.com/romainhuet/status/2128283985193402508) (2026-12-04)
+- [rowancheung](https://x.com/rowancheung/status/2132977919509324082) (2026-12-16)
 - [rubenhassid](https://x.com/rubenhassid/status/2063138819856101667) (2026-06-07)
 - [ryanvogel](https://x.com/ryanvogel/status/2098875111558328570) (2026-09-13)
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)

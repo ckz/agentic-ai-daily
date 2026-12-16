@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-15
-total_mentions: 75
+last_seen: 2026-12-16
+total_mentions: 76
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -61,6 +61,7 @@ total_mentions: 75
 - [james406](https://x.com/james406/status/2087917558670172285) (2026-08-20)
 - [jiang_kev](https://x.com/jiang_kev/status/2082496145994248488) (2026-07-30)
 - [kylejeong](https://x.com/kylejeong/status/2100622054945095934) (2026-09-24)
+- [mahanot_dikshit](https://x.com/mahanot_dikshit/status/2132731973378723957) (2026-12-16)
 - [mfishbein](https://x.com/mfishbein/status/2081031938228232360) (2026-07-27)
 - [mvanhorn](https://x.com/mvanhorn/status/2100788572316139655) (2026-09-18)
 - [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)

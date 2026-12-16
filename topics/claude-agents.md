@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-15
-total_mentions: 476
+last_seen: 2026-12-16
+total_mentions: 479
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -50,6 +50,7 @@ total_mentions: 476
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2095595489031000350) (2026-09-04)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2102438210798514391) (2026-09-23)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2109697083519447118) (2026-10-13)
+- [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2132946751778955542) (2026-12-16)
 - [BTCqzy1](https://x.com/BTCqzy1/status/2087496242071056769) (2026-08-13)
 - [Base_EUR](https://x.com/Base_EUR/status/2104873827645997562) (2026-09-30)
 - [BasedTorba](https://x.com/BasedTorba/status/2125278763520848237) (2026-11-25)
@@ -95,6 +96,7 @@ total_mentions: 476
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2080708199594823736) (2026-07-25)
 - [Guelug](https://x.com/Guelug/status/2072092575947989385) (2026-07-01)
 - [HVnS42442600](https://x.com/HVnS42442600/status/2115005757523661111) (2026-10-28)
+- [HeLi8866](https://x.com/HeLi8866/status/2132825960663925102) (2026-12-16)
 - [HedgieMarkets](https://x.com/HedgieMarkets/status/2022417260418122119) (2026-09-12)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2094462252107886731) (2026-09-04)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2095164094630518922) (2026-09-04)
@@ -312,6 +314,7 @@ total_mentions: 476
 - [guanmo_ai](https://x.com/guanmo_ai/status/2131238797199200578) (2026-12-12)
 - [guikyoki](https://x.com/guikyoki/status/2128252325185937858) (2026-12-03)
 - [guikyoki](https://x.com/guikyoki/status/2128628075349037371) (2026-12-04)
+- [halvenruns](https://x.com/halvenruns/status/2132577001668301244) (2026-12-16)
 - [hanakoxbt](https://x.com/hanakoxbt/status/2122092400952947003) (2026-11-16)
 - [hany99dev](https://x.com/hany99dev/status/2117679730594119745) (2026-11-04)
 - [harris_p10](https://x.com/harris_p10/status/2127081884102574530) (2026-11-30)
