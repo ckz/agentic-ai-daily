@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 1048
+last_seen: 2026-12-17
+total_mentions: 1052
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -134,6 +134,7 @@ total_mentions: 1048
 - [CyberRobooo](https://x.com/CyberRobooo/status/2092844038831690046) (2026-08-27)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2120794076559888615) (2026-11-17)
 - [DNIGabbard](https://x.com/DNIGabbard/status/2065440568423944607) (2026-08-27)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
 - [DailyMail](https://x.com/DailyMail/status/2108068156694573555) (2026-10-24)
 - [Dan1ro0](https://x.com/Dan1ro0/status/2109773710009790681) (2026-10-13)
 - [Dan1ro0](https://x.com/Dan1ro0/status/2116977264298508660) (2026-11-02)
@@ -383,6 +384,7 @@ total_mentions: 1048
 - [Tolu_Atanda](https://x.com/Tolu_Atanda/status/2077969124701990988) (2026-07-17)
 - [TommiPedruzzi](https://x.com/TommiPedruzzi/status/2079133234005155943) (2026-07-23)
 - [TracyWesterman](https://x.com/TracyWesterman/status/2068481367248384086) (2026-06-27)
+- [TrieuMessi](https://x.com/TrieuMessi/status/2130856539405881420) (2026-12-17)
 - [TrungTPhan](https://x.com/TrungTPhan/status/2107631399952126139) (2026-10-07)
 - [TruthFairy131](https://x.com/TruthFairy131/status/2103348493108822047) (2026-10-01)
 - [Ulys_AI](https://x.com/Ulys_AI/status/2125707775493718238) (2026-11-26)
@@ -589,6 +591,7 @@ total_mentions: 1048
 - [divaagurlxw](https://x.com/divaagurlxw/status/2088625532070203557) (2026-08-18)
 - [djcows](https://x.com/djcows/status/2074245525021335998) (2026-07-12)
 - [dqnamo](https://x.com/dqnamo/status/2123076261522333845) (2026-11-19)
+- [dyfwsammy](https://x.com/dyfwsammy/status/2132468043221500068) (2026-12-17)
 - [e4ma_officiall](https://x.com/e4ma_officiall/status/2101889325449261187) (2026-09-21)
 - [eatrott3nfruits](https://x.com/eatrott3nfruits/status/2123650240213569743) (2026-11-20)
 - [ecomchigga](https://x.com/ecomchigga/status/2065176267637297566) (2026-06-13)
@@ -651,6 +654,7 @@ total_mentions: 1048
 - [gregisenberg](https://x.com/gregisenberg/status/2052110589682749869) (2026-07-03)
 - [gregisenberg](https://x.com/gregisenberg/status/2053909333847491012) (2026-12-06)
 - [gregisenberg](https://x.com/gregisenberg/status/2059274608759480367) (2026-07-16)
+- [gregisenberg](https://x.com/gregisenberg/status/2061889033865978326) (2026-12-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2065184897296146724) (2026-06-15)
 - [gregisenberg](https://x.com/gregisenberg/status/2065773938915889253) (2026-06-15)
 - [gregisenberg](https://x.com/gregisenberg/status/2077471201002185195) (2026-07-16)

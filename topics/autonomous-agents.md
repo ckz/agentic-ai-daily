@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 2034
+last_seen: 2026-12-17
+total_mentions: 2047
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -89,6 +89,7 @@ total_mentions: 2034
 - [0xnicc0](https://x.com/0xnicc0/status/2093312280406397284) (2026-09-04)
 - [0xnicc0](https://x.com/0xnicc0/status/2098465525781217632) (2026-09-13)
 - [0xnicc0](https://x.com/0xnicc0/status/2101358312797171817) (2026-09-21)
+- [0xsunnhi](https://x.com/0xsunnhi/status/2131810910138458445) (2026-12-17)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2076773673898271123) (2026-07-14)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2083305262035632347) (2026-08-02)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2083666109874753797) (2026-08-03)
@@ -164,6 +165,7 @@ total_mentions: 2034
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2110558782862340205) (2026-10-21)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2123710445630726223) (2026-11-27)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2125416684924358968) (2026-11-27)
+- [AiwithDharmik](https://x.com/AiwithDharmik/status/2132867119201087536) (2026-12-17)
 - [Akanimo_dx](https://x.com/Akanimo_dx/status/2129273595733884985) (2026-12-07)
 - [Akasheth_](https://x.com/Akasheth_/status/2063933265954918837) (2026-06-10)
 - [Alacritic_Super](https://x.com/Alacritic_Super/status/2088341517744361787) (2026-08-19)
@@ -334,6 +336,7 @@ total_mentions: 2034
 - [Cortex_Network_](https://x.com/Cortex_Network_/status/2071913826216554612) (2026-07-01)
 - [Cortex_Network_](https://x.com/Cortex_Network_/status/2075590628134760625) (2026-07-11)
 - [Cpulok](https://x.com/Cpulok/status/2115298135128043994) (2026-10-28)
+- [CredibleCrypto](https://x.com/CredibleCrypto/status/2132323029455896810) (2026-12-17)
 - [Crowdreply_io](https://x.com/Crowdreply_io/status/2082844304981282878) (2026-07-31)
 - [Cryptfancier](https://x.com/Cryptfancier/status/2122902486172282906) (2026-11-18)
 - [CryptoKing_2020](https://x.com/CryptoKing_2020/status/2103189315866206663) (2026-09-25)
@@ -350,6 +353,7 @@ total_mentions: 2034
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2119761602555883579) (2026-11-11)
 - [DJ_CURFEW](https://x.com/DJ_CURFEW/status/2069499429292568919) (2026-06-29)
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
 - [DamiDefi](https://x.com/DamiDefi/status/2034210979475788197) (2026-06-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2037456942684332232) (2026-07-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2064977686263714069) (2026-06-15)
@@ -443,6 +447,7 @@ total_mentions: 2034
 - [Fetch_ai](https://x.com/Fetch_ai/status/2071271772326916508) (2026-06-29)
 - [FredaDuan](https://x.com/FredaDuan/status/2104080496963588563) (2026-09-28)
 - [FundamentEdge](https://x.com/FundamentEdge/status/2086632605466915006) (2026-08-10)
+- [FutureGirlAi](https://x.com/FutureGirlAi/status/2132443673325379873) (2026-12-17)
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
 - [GAZZFUN](https://x.com/GAZZFUN/status/2111362817097966050) (2026-10-20)
 - [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
@@ -927,6 +932,7 @@ total_mentions: 2034
 - [TonyTheAristotl](https://x.com/TonyTheAristotl/status/2075243763891364291) (2026-07-10)
 - [TracNetwork](https://x.com/TracNetwork/status/2072687224844382340) (2026-07-03)
 - [TradingTerminal](https://x.com/TradingTerminal/status/2032473191214358925) (2026-06-07)
+- [TrieuMessi](https://x.com/TrieuMessi/status/2130856539405881420) (2026-12-17)
 - [Tuteth_](https://x.com/Tuteth_/status/2082578543947472946) (2026-07-30)
 - [Tuteth_](https://x.com/Tuteth_/status/2085375892201652579) (2026-08-09)
 - [TuyetPh42934096](https://x.com/TuyetPh42934096/status/2121812469559783903) (2026-11-15)
@@ -975,13 +981,16 @@ total_mentions: 2034
 - [Yaki_fomoArt](https://x.com/Yaki_fomoArt/status/2079623049037701529) (2026-07-26)
 - [YorichiiCrypto](https://x.com/YorichiiCrypto/status/2107563475555823957) (2026-10-07)
 - [Yosefphr](https://x.com/Yosefphr/status/2094074224839102549) (2026-09-01)
+- [YoussefHosni95](https://x.com/YoussefHosni95/status/2133327876045050315) (2026-12-17)
 - [Yudhaweelah](https://x.com/Yudhaweelah/status/2110986745760428167) (2026-10-16)
 - [Yudhaweelah](https://x.com/Yudhaweelah/status/2112783405402530269) (2026-10-21)
 - [Z1hanW](https://x.com/Z1hanW/status/2127845773748674854) (2026-12-05)
 - [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2129969887938220530) (2026-12-09)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2132873069521744096) (2026-12-17)
 - [Zai_org](https://x.com/Zai_org/status/2066938937344495629) (2026-06-20)
 - [Zainabiliyasu10](https://x.com/Zainabiliyasu10/status/2099324482468958581) (2026-09-19)
 - [ZaraAi56190](https://x.com/ZaraAi56190/status/2108372681808924831) (2026-10-11)
+- [ZaraAi56190](https://x.com/ZaraAi56190/status/2131971741228400997) (2026-12-17)
 - [ZenAI_Lab7](https://x.com/ZenAI_Lab7/status/2126104879076888957) (2026-12-05)
 - [Zev_ee](https://x.com/Zev_ee/status/2063508054641967536) (2026-06-07)
 - [Zina__vo](https://x.com/Zina__vo/status/2119646905743384649) (2026-11-10)
@@ -1600,6 +1609,7 @@ total_mentions: 2034
 - [mayaislam_ai](https://x.com/mayaislam_ai/status/2120355046122824152) (2026-11-11)
 - [mcganty](https://x.com/mcganty/status/2073086969408794735) (2026-07-04)
 - [mdshefat217](https://x.com/mdshefat217/status/2114557706434752543) (2026-10-26)
+- [meh_agarwal](https://x.com/meh_agarwal/status/2133237940889481645) (2026-12-17)
 - [melisx402](https://x.com/melisx402/status/2070835381684048269) (2026-06-29)
 - [mentalium_](https://x.com/mentalium_/status/2118723483286778349) (2026-11-09)
 - [mentalium_](https://x.com/mentalium_/status/2123446595286860200) (2026-11-20)
@@ -1878,6 +1888,7 @@ total_mentions: 2034
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2077223722654834863) (2026-07-16)
 - [soniacuts](https://x.com/soniacuts/status/2109597969456525547) (2026-10-14)
 - [soumithchintala](https://x.com/soumithchintala/status/2095544501657895312) (2026-09-07)
+- [spcxGOD](https://x.com/spcxGOD/status/2131533771849777263) (2026-12-17)
 - [spectnfa](https://x.com/spectnfa/status/2102093640650588632) (2026-09-25)
 - [splinetool](https://x.com/splinetool/status/2090500256190603636) (2026-08-23)
 - [spreadxai](https://x.com/spreadxai/status/2108213217835004013) (2026-10-09)
@@ -1949,6 +1960,7 @@ total_mentions: 2034
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2107169457365725616) (2026-10-06)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2117687388214272339) (2026-11-05)
 - [thejessezhang](https://x.com/thejessezhang/status/2105718516058063080) (2026-12-05)
+- [thekitze](https://x.com/thekitze/status/2132154016968974606) (2026-12-17)
 - [themahmud5](https://x.com/themahmud5/status/2102980278893551670) (2026-09-27)
 - [therajansharma](https://x.com/therajansharma/status/2068578446100308157) (2026-06-21)
 - [thesupermanmx](https://x.com/thesupermanmx/status/2088659059008491594) (2026-08-16)
@@ -2039,3 +2051,4 @@ total_mentions: 2034
 - [zodchiii](https://x.com/zodchiii/status/2083134599832408208) (2026-08-01)
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
+- [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)

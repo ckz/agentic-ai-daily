@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 479
+last_seen: 2026-12-17
+total_mentions: 480
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -182,6 +182,7 @@ total_mentions: 479
 - [Wunderion](https://x.com/Wunderion/status/2123441614265741548) (2026-11-22)
 - [XiaominLi98](https://x.com/XiaominLi98/status/2128574099517784571) (2026-12-04)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2109441921471205608) (2026-10-14)
+- [YoussefHosni95](https://x.com/YoussefHosni95/status/2133327876045050315) (2026-12-17)
 - [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2128454376448544799) (2026-12-14)
 - [_0xpainn](https://x.com/_0xpainn/status/2062890740724703585) (2026-06-05)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)

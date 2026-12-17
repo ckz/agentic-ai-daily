@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 1602
+last_seen: 2026-12-17
+total_mentions: 1608
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -120,6 +120,7 @@ total_mentions: 1602
 - [Aurimas_Gr](https://x.com/Aurimas_Gr/status/2084608000610754903) (2026-08-06)
 - [Av1dlive](https://x.com/Av1dlive/status/2077048656545628206) (2026-07-15)
 - [Av1dlive](https://x.com/Av1dlive/status/2097639365644279857) (2026-09-10)
+- [Av1dlive](https://x.com/Av1dlive/status/2133145299199971537) (2026-12-17)
 - [Axel_bitblaze69](https://x.com/Axel_bitblaze69/status/2067914133576749325) (2026-06-21)
 - [Aykutuces](https://x.com/Aykutuces/status/2082167918138106256) (2026-07-29)
 - [BIGMayrr](https://x.com/BIGMayrr/status/2088258814554390943) (2026-08-17)
@@ -910,6 +911,7 @@ total_mentions: 1602
 - [dummerspast39](https://x.com/dummerspast39/status/2093017322311053433) (2026-08-28)
 - [dummerspast39](https://x.com/dummerspast39/status/2093068591658926380) (2026-08-31)
 - [duty_1g](https://x.com/duty_1g/status/2091195144863158517) (2026-08-24)
+- [dyfwsammy](https://x.com/dyfwsammy/status/2132468043221500068) (2026-12-17)
 - [e1genqq](https://x.com/e1genqq/status/2116270712390316375) (2026-11-01)
 - [e_opore](https://x.com/e_opore/status/2073977846448451776) (2026-07-06)
 - [e_opore](https://x.com/e_opore/status/2077958272783442257) (2026-07-22)
@@ -998,6 +1000,7 @@ total_mentions: 1602
 - [gregisenberg](https://x.com/gregisenberg/status/2018704846824645083) (2026-12-08)
 - [gregisenberg](https://x.com/gregisenberg/status/2034052610664116550) (2026-12-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2059274608759480367) (2026-07-16)
+- [gregisenberg](https://x.com/gregisenberg/status/2061889033865978326) (2026-12-17)
 - [gregisenberg](https://x.com/gregisenberg/status/2083954605533065561) (2026-08-08)
 - [gregisenberg](https://x.com/gregisenberg/status/2086534549341610457) (2026-08-12)
 - [gregisenberg](https://x.com/gregisenberg/status/2104613420460822745) (2026-10-05)
@@ -1131,6 +1134,7 @@ total_mentions: 1602
 - [levtechs](https://x.com/levtechs/status/2122691033595097538) (2026-11-18)
 - [lifemaximised](https://x.com/lifemaximised/status/2094966852887687492) (2026-09-05)
 - [lifemaximised](https://x.com/lifemaximised/status/2102802935558103146) (2026-09-24)
+- [lisa_aiish](https://x.com/lisa_aiish/status/2132996629506761017) (2026-12-17)
 - [listelia](https://x.com/listelia/status/2107440483295195602) (2026-10-07)
 - [lksmlabc](https://x.com/lksmlabc/status/2096524556123115628) (2026-09-09)
 - [llsbetdigital](https://x.com/llsbetdigital/status/2107565697522180294) (2026-10-10)
@@ -1215,6 +1219,7 @@ total_mentions: 1602
 - [milesdeutscher](https://x.com/milesdeutscher/status/2100619626149511293) (2026-09-18)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2107365244238545088) (2026-10-09)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2109222484553945557) (2026-10-12)
+- [minchoi](https://x.com/minchoi/status/1909983203533652144) (2026-12-17)
 - [minchoi](https://x.com/minchoi/status/2098793589811691560) (2026-09-13)
 - [minheo93698092](https://x.com/minheo93698092/status/2116833407175135349) (2026-11-03)
 - [mirrorxbt](https://x.com/mirrorxbt/status/2124522054321840378) (2026-11-28)
@@ -1604,6 +1609,7 @@ total_mentions: 1602
 - [zodchiii](https://x.com/zodchiii/status/2124123109955621272) (2026-11-22)
 - [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
+- [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)
 - [zoink](https://x.com/zoink/status/2110614567781052579) (2026-10-15)
 - [zostaff](https://x.com/zostaff/status/2110027184727343589) (2026-10-18)
 - [zuvexxx](https://x.com/zuvexxx/status/2126021921439617286) (2026-11-27)

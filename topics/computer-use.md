@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-16
-total_mentions: 239
+last_seen: 2026-12-17
+total_mentions: 240
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -207,6 +207,7 @@ total_mentions: 239
 - [s1rozha_](https://x.com/s1rozha_/status/2071932939617656862) (2026-07-02)
 - [sai_borg](https://x.com/sai_borg/status/2102069767079354526) (2026-09-22)
 - [sama](https://x.com/sama/status/2095600005772104059) (2026-09-06)
+- [sarthakguptadev](https://x.com/sarthakguptadev/status/2112560978118488208) (2026-12-17)
 - [savboj](https://x.com/savboj/status/2100545295201288678) (2026-09-19)
 - [scaling01](https://x.com/scaling01/status/2095411747309953427) (2026-09-05)
 - [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)

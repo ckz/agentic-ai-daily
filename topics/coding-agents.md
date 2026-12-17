@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 294
+last_seen: 2026-12-17
+total_mentions: 298
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -17,6 +17,7 @@ total_mentions: 294
 - [Alibaba_Qwen](https://x.com/Alibaba_Qwen/status/2057450220708147250) (2026-09-23)
 - [Alibaba_Qwen](https://x.com/Alibaba_Qwen/status/2061506641120641494) (2026-06-05)
 - [Amospikins](https://x.com/Amospikins/status/2085433223589359921) (2026-08-07)
+- [AndrewYNg](https://x.com/AndrewYNg/status/2031051809499054099) (2026-12-17)
 - [AndrewYNg](https://x.com/AndrewYNg/status/2071988145667928442) (2026-07-01)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2065328920514515037) (2026-06-13)
 - [ArtificialAnlys](https://x.com/ArtificialAnlys/status/2065559824230957190) (2026-06-14)
@@ -114,6 +115,7 @@ total_mentions: 294
 - [Xudong07452910](https://x.com/Xudong07452910/status/2095668162624618959) (2026-09-05)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2097846768323133559) (2026-09-10)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2111979391546773875) (2026-10-19)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2132873069521744096) (2026-12-17)
 - [Ziven_Coder](https://x.com/Ziven_Coder/status/2078482313986642122) (2026-07-30)
 - [_0xpainn](https://x.com/_0xpainn/status/2062890740724703585) (2026-06-05)
 - [_0xpainn](https://x.com/_0xpainn/status/2075209862263222342) (2026-07-14)
@@ -185,6 +187,7 @@ total_mentions: 294
 - [flxrnc](https://x.com/flxrnc/status/2125681086722097551) (2026-12-01)
 - [ginacostag_](https://x.com/ginacostag_/status/2107123580672541113) (2026-10-12)
 - [gippp69](https://x.com/gippp69/status/2088943002467115352) (2026-08-17)
+- [gippp69](https://x.com/gippp69/status/2133145013458546839) (2026-12-17)
 - [github](https://x.com/github/status/2129988989159633268) (2026-12-08)
 - [godsystemsmd](https://x.com/godsystemsmd/status/2124496621677277492) (2026-11-24)
 - [gokulr](https://x.com/gokulr/status/2062638283100930085) (2026-06-08)
@@ -299,3 +302,4 @@ total_mentions: 294
 - [yuzzy_ai](https://x.com/yuzzy_ai/status/2126013189502513459) (2026-11-28)
 - [zachbruggeman](https://x.com/zachbruggeman/status/2010728444771074493) (2026-10-01)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
+- [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)

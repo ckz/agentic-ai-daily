@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 817
+last_seen: 2026-12-17
+total_mentions: 821
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -106,6 +106,7 @@ total_mentions: 817
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2078888332424348158) (2026-07-22)
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
 - [Da7_Tech](https://x.com/Da7_Tech/status/2101526202783576510) (2026-09-20)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
 - [DailyDoseOfDS_](https://x.com/DailyDoseOfDS_/status/2065728394084626773) (2026-06-19)
 - [DamiDefi](https://x.com/DamiDefi/status/2034210979475788197) (2026-06-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2037456942684332232) (2026-07-10)
@@ -382,6 +383,7 @@ total_mentions: 817
 - [XiaomiMiMo](https://x.com/XiaomiMiMo/status/2064799879352959085) (2026-06-11)
 - [Xudong07452910](https://x.com/Xudong07452910/status/2095668162624618959) (2026-09-05)
 - [YanErrol168](https://x.com/YanErrol168/status/2118227231562498500) (2026-11-05)
+- [YoussefHosni95](https://x.com/YoussefHosni95/status/2133327876045050315) (2026-12-17)
 - [Yuchenj_UW](https://x.com/Yuchenj_UW/status/2070928299744972814) (2026-06-30)
 - [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2129969887938220530) (2026-12-09)
 - [Zev_ee](https://x.com/Zev_ee/status/2068562546601476174) (2026-06-21)
@@ -621,6 +623,7 @@ total_mentions: 817
 - [leftcurvooor](https://x.com/leftcurvooor/status/2127297635476472165) (2026-11-30)
 - [lennysan](https://x.com/lennysan/status/2114747753968644359) (2026-10-27)
 - [leopardracer](https://x.com/leopardracer/status/2074442479739318455) (2026-07-09)
+- [lisa_aiish](https://x.com/lisa_aiish/status/2132996629506761017) (2026-12-17)
 - [lqg_togo](https://x.com/lqg_togo/status/2113510660407804034) (2026-10-23)
 - [ludoonchart](https://x.com/ludoonchart/status/2127173334777622752) (2026-12-03)
 - [maestrooth](https://x.com/maestrooth/status/2117321301761110314) (2026-11-04)
@@ -822,3 +825,4 @@ total_mentions: 817
 - [ysiu](https://x.com/ysiu/status/2078728473909322189) (2026-07-19)
 - [yurshevv](https://x.com/yurshevv/status/2131003221535605191) (2026-12-11)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
+- [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)

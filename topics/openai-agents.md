@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-16
-total_mentions: 151
+last_seen: 2026-12-17
+total_mentions: 152
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -76,6 +76,7 @@ total_mentions: 151
 - [XQOPTRX](https://x.com/XQOPTRX/status/2098308310143238516) (2026-09-11)
 - [XiaominLi98](https://x.com/XiaominLi98/status/2128574099517784571) (2026-12-04)
 - [ZaStocks](https://x.com/ZaStocks/status/2101864007338459217) (2026-09-21)
+- [ZabihullahAtal](https://x.com/ZabihullahAtal/status/2132873069521744096) (2026-12-17)
 - [_0xpainn](https://x.com/_0xpainn/status/2070432605552451963) (2026-08-02)
 - [adiix_official](https://x.com/adiix_official/status/2098425574377107724) (2026-09-14)
 - [ahatamiz1](https://x.com/ahatamiz1/status/2113344049784799378) (2026-10-23)

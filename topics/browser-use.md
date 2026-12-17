@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-16
-total_mentions: 76
+last_seen: 2026-12-17
+total_mentions: 77
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -81,3 +81,4 @@ total_mentions: 76
 - [viticci](https://x.com/viticci/status/2103942910165287369) (2026-09-27)
 - [wangzan101](https://x.com/wangzan101/status/2115957353648664966) (2026-11-03)
 - [zcode_ai](https://x.com/zcode_ai/status/2092635718766215590) (2026-08-27)
+- [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)
