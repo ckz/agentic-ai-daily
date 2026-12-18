@@ -1,8 +1,8 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 526
+last_seen: 2026-12-18
+total_mentions: 527
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -405,6 +405,7 @@ total_mentions: 526
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
 - [monokern](https://x.com/monokern/status/2088233393817288974) (2026-08-21)
+- [mr_mofun](https://x.com/mr_mofun/status/2133530353814192356) (2026-12-18)
 - [nabeelqu](https://x.com/nabeelqu/status/2094208251688595676) (2026-09-06)
 - [neviannn](https://x.com/neviannn/status/2087254502210490739) (2026-08-13)
 - [nicbstme](https://x.com/nicbstme/status/2084918378368471150) (2026-08-06)

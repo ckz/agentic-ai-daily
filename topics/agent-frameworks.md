@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 821
+last_seen: 2026-12-18
+total_mentions: 823
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -325,6 +325,7 @@ total_mentions: 821
 - [Saanvi_dhillon](https://x.com/Saanvi_dhillon/status/2120332556453446129) (2026-11-11)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2133765971722862673) (2026-12-18)
 - [SaiMano61799714](https://x.com/SaiMano61799714/status/2127661595136553435) (2026-12-05)
 - [SciFi](https://x.com/SciFi/status/2110997214726123929) (2026-10-16)
 - [SciFi](https://x.com/SciFi/status/2118525619923263709) (2026-11-06)
@@ -537,6 +538,7 @@ total_mentions: 821
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
 - [e_opore](https://x.com/e_opore/status/2129884554194289034) (2026-12-08)
+- [e_opore](https://x.com/e_opore/status/2131293896025989242) (2026-12-18)
 - [ecomchigga](https://x.com/ecomchigga/status/2065176267637297566) (2026-06-13)
 - [ekkostudio](https://x.com/ekkostudio/status/2107329859580047871) (2026-10-06)
 - [elizaOS](https://x.com/elizaOS/status/1874223078403682672) (2026-07-10)

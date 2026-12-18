@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 298
+last_seen: 2026-12-18
+total_mentions: 300
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -89,6 +89,7 @@ total_mentions: 298
 - [Polymarket](https://x.com/Polymarket/status/2048890643934482809) (2026-11-14)
 - [Priyannkaaaa](https://x.com/Priyannkaaaa/status/2083851157324046649) (2026-08-03)
 - [Promixyz](https://x.com/Promixyz/status/2107053360700375520) (2026-10-12)
+- [QodoAI](https://x.com/QodoAI/status/2130794481368609016) (2026-12-18)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2129165422322675820) (2026-12-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2102318232296415677) (2026-09-29)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112449992346517755) (2026-10-23)
@@ -166,6 +167,7 @@ total_mentions: 298
 - [deepcabinwala](https://x.com/deepcabinwala/status/2107095904474075536) (2026-10-06)
 - [dexhorthy](https://x.com/dexhorthy/status/2080314136119091431) (2026-07-25)
 - [di_zhang_fdu](https://x.com/di_zhang_fdu/status/2096481849937945012) (2026-09-07)
+- [didi_xbt](https://x.com/didi_xbt/status/2133261845624492488) (2026-12-18)
 - [dr_cintas](https://x.com/dr_cintas/status/1912954389221851524) (2026-08-26)
 - [dr_cintas](https://x.com/dr_cintas/status/2040142054211117218) (2026-06-15)
 - [du_yilun](https://x.com/du_yilun/status/2111143189222404427) (2026-10-17)

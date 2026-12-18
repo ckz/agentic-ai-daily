@@ -1,7 +1,7 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-17
+last_seen: 2026-12-18
 total_mentions: 77
 
 ## Related Tweets

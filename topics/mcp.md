@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 1608
+last_seen: 2026-12-18
+total_mentions: 1611
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -393,6 +393,7 @@ total_mentions: 1608
 - [NikkiSiapno](https://x.com/NikkiSiapno/status/2104557312019152930) (2026-09-30)
 - [NikkiSiapno](https://x.com/NikkiSiapno/status/2110981559205745099) (2026-10-17)
 - [NikkiSiapno](https://x.com/NikkiSiapno/status/2123430731963879522) (2026-11-23)
+- [NikkiSiapno](https://x.com/NikkiSiapno/status/2133546368434356493) (2026-12-18)
 - [NotionHQ](https://x.com/NotionHQ/status/2072759315589652663) (2026-07-03)
 - [NotionHQ](https://x.com/NotionHQ/status/2095923091134206448) (2026-09-05)
 - [NousResearch](https://x.com/NousResearch/status/2064760263224504719) (2026-06-11)
@@ -1235,6 +1236,7 @@ total_mentions: 1608
 - [morpheusdv](https://x.com/morpheusdv/status/2108921930791419918) (2026-10-12)
 - [motion_so](https://x.com/motion_so/status/2099542179697902025) (2026-09-16)
 - [motion_so](https://x.com/motion_so/status/2100280160234721660) (2026-09-19)
+- [mr_mofun](https://x.com/mr_mofun/status/2133530353814192356) (2026-12-18)
 - [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [mxstbr](https://x.com/mxstbr/status/2100966048132718786) (2026-09-19)
 - [mxstbr](https://x.com/mxstbr/status/2104992334438154414) (2026-09-30)
@@ -1463,6 +1465,7 @@ total_mentions: 1608
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2130331582166933652) (2026-12-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2133540219450233103) (2026-12-18)
 - [svpino](https://x.com/svpino/status/2065079108959363290) (2026-06-12)
 - [swapnakpanda](https://x.com/swapnakpanda/status/2126398856330117177) (2026-12-07)
 - [swarms_corp](https://x.com/swarms_corp/status/2106141570047054003) (2026-10-03)

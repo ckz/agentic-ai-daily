@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 480
+last_seen: 2026-12-18
+total_mentions: 481
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -88,6 +88,7 @@ total_mentions: 480
 - [FReza1984](https://x.com/FReza1984/status/2096123028774252831) (2026-09-05)
 - [Faazsh](https://x.com/Faazsh/status/2068572996076540315) (2026-06-21)
 - [FareaNFts](https://x.com/FareaNFts/status/2092673671676727314) (2026-08-27)
+- [FeiziSoheil](https://x.com/FeiziSoheil/status/2133615160140992996) (2026-12-18)
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
 - [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2125652569779249416) (2026-11-26)

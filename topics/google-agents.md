@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 194
+last_seen: 2026-12-18
+total_mentions: 196
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -87,6 +87,7 @@ total_mentions: 194
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/1932987988809822623) (2026-12-05)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2063086140799012963) (2026-06-06)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2130422140193419433) (2026-12-11)
+- [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2133765971722862673) (2026-12-18)
 - [SaurabhDub28465](https://x.com/SaurabhDub28465/status/2063452536972124604) (2026-06-07)
 - [SnoopyLinkin](https://x.com/SnoopyLinkin/status/2127607612061749746) (2026-12-01)
 - [SpaceXAI](https://x.com/SpaceXAI/status/2105744399179383124) (2026-10-02)
@@ -154,6 +155,7 @@ total_mentions: 194
 - [iiiichigo_chan](https://x.com/iiiichigo_chan/status/2097752959526330501) (2026-09-10)
 - [imsanzida](https://x.com/imsanzida/status/2128088181379838121) (2026-12-03)
 - [jnagal](https://x.com/jnagal/status/2113347021616943202) (2026-10-23)
+- [joshwoodward](https://x.com/joshwoodward/status/2132521071551402326) (2026-12-18)
 - [karpathy](https://x.com/karpathy/status/2109361546505966046) (2026-10-13)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
 - [lilyraynyc](https://x.com/lilyraynyc/status/2132503473404928095) (2026-12-15)

@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-17
-total_mentions: 2047
+last_seen: 2026-12-18
+total_mentions: 2051
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -780,6 +780,7 @@ total_mentions: 2047
 - [Revolt_Fi](https://x.com/Revolt_Fi/status/2079266777163522467) (2026-07-21)
 - [Ric_RTP](https://x.com/Ric_RTP/status/2079941508807921958) (2026-07-23)
 - [RicursiveAI](https://x.com/RicursiveAI/status/2118046765857546733) (2026-11-05)
+- [RihardJarc](https://x.com/RihardJarc/status/2132879877346918414) (2026-12-18)
 - [RishiUvaach](https://x.com/RishiUvaach/status/2087886901932159214) (2026-08-14)
 - [RishiUvaach](https://x.com/RishiUvaach/status/2090068768395248014) (2026-08-22)
 - [RitOnchain](https://x.com/RitOnchain/status/2088176264335208530) (2026-08-15)
@@ -1291,6 +1292,7 @@ total_mentions: 2047
 - [dhh](https://x.com/dhh/status/2097317603186229297) (2026-09-09)
 - [dhh](https://x.com/dhh/status/2102366320369016915) (2026-09-23)
 - [dhh](https://x.com/dhh/status/2103880596841783698) (2026-09-27)
+- [didi_xbt](https://x.com/didi_xbt/status/2133261845624492488) (2026-12-18)
 - [digitalocean](https://x.com/digitalocean/status/2127494935746314559) (2026-12-03)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2112462473412616559) (2026-10-21)
@@ -1333,6 +1335,7 @@ total_mentions: 2047
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2129460148229792143) (2026-12-08)
 - [e_opore](https://x.com/e_opore/status/2129884554194289034) (2026-12-08)
+- [e_opore](https://x.com/e_opore/status/2131293896025989242) (2026-12-18)
 - [edinsoncode](https://x.com/edinsoncode/status/2089677825125368297) (2026-08-19)
 - [efecim1sn](https://x.com/efecim1sn/status/2070586181566538161) (2026-06-27)
 - [efipm](https://x.com/efipm/status/2031736307781611664) (2026-10-12)
@@ -1515,6 +1518,7 @@ total_mentions: 2047
 - [john77500s](https://x.com/john77500s/status/2105841030373523655) (2026-12-15)
 - [john_ssuh](https://x.com/john_ssuh/status/2124336124172935336) (2026-11-22)
 - [johniosifov](https://x.com/johniosifov/status/2081806958667960770) (2026-07-28)
+- [joshwoodward](https://x.com/joshwoodward/status/2132521071551402326) (2026-12-18)
 - [jpschroeder](https://x.com/jpschroeder/status/2085099179110703584) (2026-08-06)
 - [jrogue](https://x.com/jrogue/status/2125123746772230519) (2026-11-24)
 - [jshchnz](https://x.com/jshchnz/status/2095873634069831680) (2026-09-08)
