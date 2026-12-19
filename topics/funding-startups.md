@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 1052
+last_seen: 2026-12-19
+total_mentions: 1054
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -104,6 +104,7 @@ total_mentions: 1052
 - [BillAckman](https://x.com/BillAckman/status/2090190151083532583) (2026-08-20)
 - [Bill_Gross](https://x.com/Bill_Gross/status/2112332587230482553) (2026-10-20)
 - [Bitget_TradFi](https://x.com/Bitget_TradFi/status/2084806593971962091) (2026-08-07)
+- [Bober_smart](https://x.com/Bober_smart/status/2134008408760095146) (2026-12-19)
 - [BradfordHuber4](https://x.com/BradfordHuber4/status/2095221538979188899) (2026-09-05)
 - [BrandonLuuMD](https://x.com/BrandonLuuMD/status/2109061162386006079) (2026-10-12)
 - [Brennan_Lup](https://x.com/Brennan_Lup/status/2064930712739090835) (2026-06-11)
@@ -920,6 +921,7 @@ total_mentions: 1052
 - [sflorimm](https://x.com/sflorimm/status/2087060630696042736) (2026-08-14)
 - [sflorimm](https://x.com/sflorimm/status/2127086374952050858) (2026-11-30)
 - [sfstandard](https://x.com/sfstandard/status/2104769166087426388) (2026-10-01)
+- [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [shmidtqq](https://x.com/shmidtqq/status/2074446282303639911) (2026-07-09)
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
 - [shubgaur](https://x.com/shubgaur/status/2110959845302235208) (2026-10-16)

@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 481
+last_seen: 2026-12-19
+total_mentions: 483
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -206,12 +206,14 @@ total_mentions: 481
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2085791632457433119) (2026-08-09)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2122319449969803508) (2026-11-18)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2130310275698245713) (2026-12-12)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/2132130067203727785) (2026-12-19)
 - [akshayadinesh19](https://x.com/akshayadinesh19/status/2123540975062860286) (2026-11-20)
 - [alex_verem](https://x.com/alex_verem/status/2095920078231625991) (2026-09-10)
 - [alex_verem](https://x.com/alex_verem/status/2096977799873712631) (2026-09-08)
 - [allenanalysis](https://x.com/allenanalysis/status/2048915153895481554) (2026-10-17)
 - [alliekmiller](https://x.com/alliekmiller/status/2064451731325415446) (2026-06-10)
 - [anandPa94](https://x.com/anandPa94/status/2118801255833407769) (2026-11-07)
+- [andrewamann](https://x.com/andrewamann/status/2132961496946618371) (2026-12-19)
 - [angeldot_](https://x.com/angeldot_/status/2114374287549157402) (2026-10-26)
 - [anitakirkovska](https://x.com/anitakirkovska/status/2117336406246727956) (2026-11-03)
 - [arena](https://x.com/arena/status/2120568144687460434) (2026-11-12)

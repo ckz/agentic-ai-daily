@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 2051
+last_seen: 2026-12-19
+total_mentions: 2061
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -34,6 +34,7 @@ total_mentions: 2051
 - [0xCodez](https://x.com/0xCodez/status/2095185610390573536) (2026-09-03)
 - [0xCodez](https://x.com/0xCodez/status/2095987472328958435) (2026-09-05)
 - [0xCodez](https://x.com/0xCodez/status/2098782845183410287) (2026-09-13)
+- [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xCodila](https://x.com/0xCodila/status/2074639576107274693) (2026-07-08)
 - [0xCodila](https://x.com/0xCodila/status/2080689998848778523) (2026-07-25)
 - [0xCodila](https://x.com/0xCodila/status/2081068276977672340) (2026-07-26)
@@ -263,6 +264,7 @@ total_mentions: 2051
 - [Av1dlive](https://x.com/Av1dlive/status/2097639365644279857) (2026-09-10)
 - [Av1dlive](https://x.com/Av1dlive/status/2128178915848106203) (2026-12-05)
 - [AvinashSingh_20](https://x.com/AvinashSingh_20/status/2027817688249339982) (2026-12-05)
+- [AvivAzriel1](https://x.com/AvivAzriel1/status/2132283608547131863) (2026-12-19)
 - [Axel_bitblaze69](https://x.com/Axel_bitblaze69/status/2067914133576749325) (2026-06-21)
 - [Azaliamirh](https://x.com/Azaliamirh/status/2064810291574305013) (2026-06-11)
 - [Azaliamirh](https://x.com/Azaliamirh/status/2102958024323428362) (2026-09-26)
@@ -298,6 +300,7 @@ total_mentions: 2051
 - [Bober_smart](https://x.com/Bober_smart/status/2110711776799011262) (2026-10-17)
 - [Bober_smart](https://x.com/Bober_smart/status/2112525694815088811) (2026-10-22)
 - [Bober_smart](https://x.com/Bober_smart/status/2126036308707455030) (2026-12-01)
+- [Bober_smart](https://x.com/Bober_smart/status/2134008408760095146) (2026-12-19)
 - [BoboLinNotes](https://x.com/BoboLinNotes/status/2121175235399696408) (2026-11-18)
 - [BosonProtocol](https://x.com/BosonProtocol/status/1935039235050061837) (2026-12-13)
 - [BradGroux](https://x.com/BradGroux/status/2065096482831659348) (2026-06-13)
@@ -352,6 +355,7 @@ total_mentions: 2051
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2118727922311934200) (2026-11-07)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2119761602555883579) (2026-11-11)
 - [DJ_CURFEW](https://x.com/DJ_CURFEW/status/2069499429292568919) (2026-06-29)
+- [DJiafei](https://x.com/DJiafei/status/2133937246763929628) (2026-12-19)
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
 - [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
 - [DamiDefi](https://x.com/DamiDefi/status/2034210979475788197) (2026-06-10)
@@ -451,6 +455,7 @@ total_mentions: 2051
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
 - [GAZZFUN](https://x.com/GAZZFUN/status/2111362817097966050) (2026-10-20)
 - [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
+- [GauriTripa94282](https://x.com/GauriTripa94282/status/2133122784121471106) (2026-12-19)
 - [GavinSBaker](https://x.com/GavinSBaker/status/2096257640884027500) (2026-09-06)
 - [Gegam245074](https://x.com/Gegam245074/status/2119465960134295609) (2026-11-09)
 - [George_Kurtz](https://x.com/George_Kurtz/status/2099263605900255575) (2026-09-14)
@@ -1028,6 +1033,7 @@ total_mentions: 2051
 - [abhshkdz](https://x.com/abhshkdz/status/1998799861983170986) (2026-12-07)
 - [adamgoldstein13](https://x.com/adamgoldstein13/status/2086784922950484125) (2026-08-11)
 - [adxtyahq](https://x.com/adxtyahq/status/2062090077296283932) (2026-06-08)
+- [aeincient](https://x.com/aeincient/status/2133627136489763011) (2026-12-19)
 - [agensix](https://x.com/agensix/status/2128277533929943498) (2026-12-03)
 - [agentfxai](https://x.com/agentfxai/status/2068085567057772841) (2026-06-20)
 - [agenticbrew](https://x.com/agenticbrew/status/2072848219084910646) (2026-07-03)
@@ -1093,6 +1099,7 @@ total_mentions: 2051
 - [amitisinvesting](https://x.com/amitisinvesting/status/2079389181780832579) (2026-07-23)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2086983986031542710) (2026-08-14)
 - [amitisinvesting](https://x.com/amitisinvesting/status/2102064543086133684) (2026-09-22)
+- [angeldot_](https://x.com/angeldot_/status/2118397614471213333) (2026-12-19)
 - [anitakirkovska](https://x.com/anitakirkovska/status/2117336406246727956) (2026-11-03)
 - [annajmalayan](https://x.com/annajmalayan/status/2094550929504891060) (2026-09-01)
 - [antigravity](https://x.com/antigravity/status/2075265852992057448) (2026-07-11)
@@ -1390,6 +1397,7 @@ total_mentions: 2051
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2083584032122577255) (2026-08-02)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2087510073853481001) (2026-08-16)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2124428225380040723) (2026-11-23)
+- [freeCodeCamp](https://x.com/freeCodeCamp/status/2133912450508427485) (2026-12-19)
 - [funghibull](https://x.com/funghibull/status/2074598601184227650) (2026-07-08)
 - [furongh](https://x.com/furongh/status/2132839156015358052) (2026-12-16)
 - [furqaan_design](https://x.com/furqaan_design/status/2093181537877651596) (2026-08-28)
@@ -1853,6 +1861,7 @@ total_mentions: 2051
 - [sharbel](https://x.com/sharbel/status/2065700640387436935) (2026-06-20)
 - [sharbel](https://x.com/sharbel/status/2070812435653464323) (2026-06-28)
 - [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
+- [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [shawnchauhan1](https://x.com/shawnchauhan1/status/2082685120679657715) (2026-07-30)
 - [shedoesai](https://x.com/shedoesai/status/2054227691671556145) (2026-06-12)
 - [sheemamoto](https://x.com/sheemamoto/status/2099571838514864241) (2026-09-15)
@@ -2014,6 +2023,7 @@ total_mentions: 2051
 - [usedotai](https://x.com/usedotai/status/2110400512025637104) (2026-10-21)
 - [usekernel](https://x.com/usekernel/status/2127753489153507704) (2026-12-08)
 - [usmanconsulting](https://x.com/usmanconsulting/status/2067820450856792274) (2026-06-19)
+- [vexkern](https://x.com/vexkern/status/2133298147036192779) (2026-12-19)
 - [vicky_grok](https://x.com/vicky_grok/status/2070074685669470672) (2026-06-29)
 - [victor_explore](https://x.com/victor_explore/status/2068553997624201627) (2026-06-21)
 - [victorialslocum](https://x.com/victorialslocum/status/1993636038313443826) (2026-09-08)

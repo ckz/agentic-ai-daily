@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 196
+last_seen: 2026-12-19
+total_mentions: 197
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -110,6 +110,7 @@ total_mentions: 196
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2111753928031531232) (2026-10-19)
 - [alliekmiller](https://x.com/alliekmiller/status/2064451731325415446) (2026-06-10)
 - [amisha_explains](https://x.com/amisha_explains/status/2103526005193199869) (2026-09-26)
+- [andrewamann](https://x.com/andrewamann/status/2132961496946618371) (2026-12-19)
 - [angeldot_](https://x.com/angeldot_/status/2071697398527881418) (2026-06-30)
 - [arena](https://x.com/arena/status/2120940869889175840) (2026-11-13)
 - [arena](https://x.com/arena/status/2123169189397709174) (2026-11-19)

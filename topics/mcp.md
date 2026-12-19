@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 1611
+last_seen: 2026-12-19
+total_mentions: 1615
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -12,6 +12,7 @@ total_mentions: 1611
 - [0xCodez](https://x.com/0xCodez/status/2076677712761000122) (2026-07-14)
 - [0xCodez](https://x.com/0xCodez/status/2077758938938818714) (2026-07-17)
 - [0xCodez](https://x.com/0xCodez/status/2088263101158146337) (2026-08-18)
+- [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xCodila](https://x.com/0xCodila/status/2082515252445655186) (2026-07-30)
 - [0xCodila](https://x.com/0xCodila/status/2128583831670383051) (2026-12-04)
 - [0xDesigner](https://x.com/0xDesigner/status/2105028261558493219) (2026-09-30)
@@ -697,6 +698,7 @@ total_mentions: 1611
 - [amix3k](https://x.com/amix3k/status/2117629253176922611) (2026-11-04)
 - [amplifiedamp](https://x.com/amplifiedamp/status/2091639162122211601) (2026-08-24)
 - [andrelandgraf](https://x.com/andrelandgraf/status/2097425311545897174) (2026-09-14)
+- [andrewamann](https://x.com/andrewamann/status/2132961496946618371) (2026-12-19)
 - [angeldot_](https://x.com/angeldot_/status/2068306517258907873) (2026-06-21)
 - [angeldot_](https://x.com/angeldot_/status/2086508729797619997) (2026-08-10)
 - [angeldot_](https://x.com/angeldot_/status/2087278481516245168) (2026-08-18)
@@ -973,6 +975,7 @@ total_mentions: 1611
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2087510073853481001) (2026-08-16)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2119415612258554238) (2026-11-11)
 - [freeCodeCamp](https://x.com/freeCodeCamp/status/2124428225380040723) (2026-11-23)
+- [freeCodeCamp](https://x.com/freeCodeCamp/status/2133912450508427485) (2026-12-19)
 - [future_shichang](https://x.com/future_shichang/status/2128644222702305669) (2026-12-05)
 - [fzc8848848](https://x.com/fzc8848848/status/2126534250245620009) (2026-11-28)
 - [gabrielchua](https://x.com/gabrielchua/status/2110744134890017103) (2026-10-16)
@@ -1567,6 +1570,7 @@ total_mentions: 1611
 - [vaziriman](https://x.com/vaziriman/status/2132906053230874820) (2026-12-16)
 - [vercel_dev](https://x.com/vercel_dev/status/2089828083415355806) (2026-08-25)
 - [vercel_dev](https://x.com/vercel_dev/status/2117385775109325045) (2026-11-06)
+- [vexkern](https://x.com/vexkern/status/2133298147036192779) (2026-12-19)
 - [vicky_grok](https://x.com/vicky_grok/status/2092990755396870471) (2026-09-03)
 - [victormustar](https://x.com/victormustar/status/2098439548275409385) (2026-09-14)
 - [viktoroddy](https://x.com/viktoroddy/status/2085737284692041743) (2026-08-08)

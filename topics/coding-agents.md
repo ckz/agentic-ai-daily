@@ -1,11 +1,12 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 300
+last_seen: 2026-12-19
+total_mentions: 302
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
+- [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0xsoul](https://x.com/0xsoul/status/2124485659041604080) (2026-11-27)
@@ -126,6 +127,7 @@ total_mentions: 300
 - [akarixbt](https://x.com/akarixbt/status/2126309916491088224) (2026-12-11)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2071509401224261823) (2026-06-30)
 - [akshay_pachaar](https://x.com/akshay_pachaar/status/2085791632457433119) (2026-08-09)
+- [akshay_pachaar](https://x.com/akshay_pachaar/status/2132130067203727785) (2026-12-19)
 - [alexandr_wang](https://x.com/alexandr_wang/status/2085081833121935745) (2026-08-15)
 - [allenanalysis](https://x.com/allenanalysis/status/2048915153895481554) (2026-10-17)
 - [angeldot_](https://x.com/angeldot_/status/2071697398527881418) (2026-06-30)

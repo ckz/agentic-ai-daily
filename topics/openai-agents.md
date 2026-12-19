@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 153
+last_seen: 2026-12-19
+total_mentions: 154
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -139,6 +139,7 @@ total_mentions: 153
 - [rynorhn](https://x.com/rynorhn/status/2103645298237014334) (2026-09-27)
 - [sairahul1](https://x.com/sairahul1/status/2090807997253726488) (2026-08-22)
 - [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
+- [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [sharongoldman](https://x.com/sharongoldman/status/2085121826418831484) (2026-08-07)
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2089191836296654904) (2026-08-20)
 - [stretchcloud](https://x.com/stretchcloud/status/2111630593679368210) (2026-10-19)

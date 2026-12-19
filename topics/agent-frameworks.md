@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-18
-total_mentions: 823
+last_seen: 2026-12-19
+total_mentions: 825
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -10,6 +10,7 @@ total_mentions: 823
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2111462832130654322) (2026-10-19)
 - [0xCodez](https://x.com/0xCodez/status/2071616173620240885) (2026-06-30)
+- [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0xMontBlanc](https://x.com/0xMontBlanc/status/2112208608104792401) (2026-10-20)
 - [0xMorlex](https://x.com/0xMorlex/status/2083551815895798048) (2026-08-02)
@@ -735,6 +736,7 @@ total_mentions: 823
 - [sentient_agency](https://x.com/sentient_agency/status/2071538650425528367) (2026-07-01)
 - [shahidux](https://x.com/shahidux/status/2091027585467605085) (2026-08-22)
 - [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
+- [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2088636457938280724) (2026-08-19)
 - [shushant_l](https://x.com/shushant_l/status/2065026285882257918) (2026-06-13)
 - [shushant_l](https://x.com/shushant_l/status/2078707411670704572) (2026-07-19)
