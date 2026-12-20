@@ -87,6 +87,10 @@ def search_tweets(api_key: str, query: str, query_type: str = "Top") -> list:
                 log.warning("Rate-limited (429). Retry %d/%d — sleeping %ds", attempt, MAX_RETRIES, wait)
                 time.sleep(wait)
                 continue
+            # Fail fast on permanent client errors (e.g. 410 discontinued API) — retrying won't help
+            if 400 <= resp.status_code < 500:
+                log.error("Permanent API error %d: %s — not retrying", resp.status_code, resp.text[:200])
+                return []
             resp.raise_for_status()
             data = resp.json()
             tweets = data.get("tweets", [])
