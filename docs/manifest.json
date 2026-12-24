@@ -1,6 +1,16 @@
 {
   "reports": [
     {
+      "date": "2026-12-24",
+      "filename": "2026-12-24.md",
+      "url": "../daily/2026-12-24.md",
+      "summary": "The daily research script encountered an error:",
+      "tweet_count": 0,
+      "topics": [
+        "⚠️ Error"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "filename": "2026-12-23.md",
       "url": "../daily/2026-12-23.md",
@@ -2932,17 +2942,17 @@
     },
     {
       "name": "⚠️ Error",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Action Required",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-23T08:02:36Z",
+  "last_updated": "2026-12-24T08:02:26Z",
   "stats": {
-    "total_reports": 195,
+    "total_reports": 196,
     "topics_tracked": 8,
-    "days_active": 205
+    "days_active": 206
   }
 }
