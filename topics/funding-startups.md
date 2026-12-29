@@ -1,11 +1,12 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 1054
+last_seen: 2026-12-29
+total_mentions: 1061
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
+- [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xDith](https://x.com/0xDith/status/2109736269110726786) (2026-10-13)
 - [0xMovez](https://x.com/0xMovez/status/2115870373300326503) (2026-10-31)
 - [0xMrPinky](https://x.com/0xMrPinky/status/2096965953611321538) (2026-09-11)
@@ -15,6 +16,7 @@ total_mentions: 1054
 - [0x_rody](https://x.com/0x_rody/status/2102403963865759871) (2026-09-24)
 - [0x_rody](https://x.com/0x_rody/status/2106413848982880695) (2026-10-04)
 - [0x_zoda](https://x.com/0x_zoda/status/2111666133845594507) (2026-10-18)
+- [0xg4tsby](https://x.com/0xg4tsby/status/2135501129513648406) (2026-12-29)
 - [0xgabyy](https://x.com/0xgabyy/status/2128007809241321734) (2026-12-02)
 - [0xkryzer](https://x.com/0xkryzer/status/2126075539861434858) (2026-12-01)
 - [0xmarginman](https://x.com/0xmarginman/status/2093147453058863316) (2026-08-30)
@@ -502,6 +504,7 @@ total_mentions: 1054
 - [benln](https://x.com/benln/status/2062927277759893629) (2026-06-06)
 - [benln](https://x.com/benln/status/2068756286435389467) (2026-06-28)
 - [benln](https://x.com/benln/status/2122695018167017591) (2026-11-19)
+- [betashop](https://x.com/betashop/status/2135785459947102372) (2026-12-29)
 - [bitfunded](https://x.com/bitfunded/status/2098100987818811835) (2026-09-11)
 - [bizbreakdowns](https://x.com/bizbreakdowns/status/2081711200643985720) (2026-07-29)
 - [blaire_pang](https://x.com/blaire_pang/status/2081545224372068594) (2026-07-27)
@@ -589,6 +592,7 @@ total_mentions: 1054
 - [dharmesh](https://x.com/dharmesh/status/2093071931188597042) (2026-08-28)
 - [dhh](https://x.com/dhh/status/2086590006898958752) (2026-08-13)
 - [dhh](https://x.com/dhh/status/2102366320369016915) (2026-09-23)
+- [dhruvieiei](https://x.com/dhruvieiei/status/2136143355742736463) (2026-12-29)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2088625532070203557) (2026-08-18)
 - [djcows](https://x.com/djcows/status/2074245525021335998) (2026-07-12)
 - [dqnamo](https://x.com/dqnamo/status/2123076261522333845) (2026-11-19)
@@ -938,6 +942,7 @@ total_mentions: 1054
 - [solana](https://x.com/solana/status/2018920649935192139) (2026-10-28)
 - [solovaultinfo](https://x.com/solovaultinfo/status/2068553835598241965) (2026-06-21)
 - [solyatic](https://x.com/solyatic/status/2116891764220891560) (2026-11-02)
+- [songjun](https://x.com/songjun/status/2137030676297990555) (2026-12-29)
 - [sophie_launch](https://x.com/sophie_launch/status/2128202610561949919) (2026-12-03)
 - [soundboy](https://x.com/soundboy/status/2097607789929443537) (2026-09-10)
 - [spaceandtech_](https://x.com/spaceandtech_/status/2087905670595223735) (2026-08-16)
@@ -985,6 +990,7 @@ total_mentions: 1054
 - [theAIsailor](https://x.com/theAIsailor/status/1801356656149737606) (2026-07-10)
 - [theaiportfolios](https://x.com/theaiportfolios/status/2074195013257273580) (2026-07-13)
 - [thechangj](https://x.com/thechangj/status/2109755308528762896) (2026-10-13)
+- [thegreatest_sv](https://x.com/thegreatest_sv/status/2136886705693012458) (2026-12-29)
 - [thejessezhang](https://x.com/thejessezhang/status/2127522298920046753) (2026-12-01)
 - [thejustinguo](https://x.com/thejustinguo/status/2091322374327251027) (2026-08-23)
 - [thejustinwelsh](https://x.com/thejustinwelsh/status/2107078882843054454) (2026-10-08)
@@ -1049,6 +1055,7 @@ total_mentions: 1054
 - [ycombinator](https://x.com/ycombinator/status/2092680754790891676) (2026-08-27)
 - [ycombinator](https://x.com/ycombinator/status/2094110501475434666) (2026-09-04)
 - [ycombinator](https://x.com/ycombinator/status/2116600929382527221) (2026-11-01)
+- [ycombinator](https://x.com/ycombinator/status/2134320733086191777) (2026-12-29)
 - [yongfook](https://x.com/yongfook/status/2098268841751249188) (2026-09-11)
 - [yuchenping](https://x.com/yuchenping/status/2118017931519078609) (2026-11-07)
 - [zachbussey](https://x.com/zachbussey/status/2086833293417205910) (2026-08-13)

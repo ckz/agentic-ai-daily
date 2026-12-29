@@ -1,11 +1,12 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-19
-total_mentions: 77
+last_seen: 2026-12-29
+total_mentions: 79
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
+- [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xGenAi](https://x.com/0xGenAi/status/2120243742657368359) (2026-11-12)
 - [0xSero](https://x.com/0xSero/status/2106844590376645117) (2026-10-09)
 - [0xSero](https://x.com/0xSero/status/2108458027749929304) (2026-10-11)
@@ -70,6 +71,7 @@ total_mentions: 77
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
 - [sauda_coder](https://x.com/sauda_coder/status/2078463245657211007) (2026-07-20)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)
 - [thdxr](https://x.com/thdxr/status/2100288951978164647) (2026-09-19)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2107169457365725616) (2026-10-06)
 - [themandeepc](https://x.com/themandeepc/status/2130767057105129611) (2026-12-11)

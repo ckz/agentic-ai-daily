@@ -1,13 +1,14 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 530
+last_seen: 2026-12-29
+total_mentions: 541
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
+- [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2111462832130654322) (2026-10-19)
 - [0xCodez](https://x.com/0xCodez/status/2079234800766816633) (2026-07-21)
 - [0xCodez](https://x.com/0xCodez/status/2079547245980959187) (2026-07-22)
@@ -17,9 +18,11 @@ total_mentions: 530
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xCodila](https://x.com/0xCodila/status/2086870655719371248) (2026-08-12)
 - [0xCodila](https://x.com/0xCodila/status/2091693218668630471) (2026-08-31)
+- [0xCodila](https://x.com/0xCodila/status/2137291519581106209) (2026-12-29)
 - [0xMovez](https://x.com/0xMovez/status/2072317067689152585) (2026-07-04)
 - [0xMovez](https://x.com/0xMovez/status/2080646952069288055) (2026-07-27)
 - [0xMovez](https://x.com/0xMovez/status/2126337525581050102) (2026-11-28)
+- [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
 - [0xSammy](https://x.com/0xSammy/status/1873182401347846319) (2026-06-06)
 - [0xSweep](https://x.com/0xSweep/status/2098822616907940241) (2026-09-14)
 - [0xjmori](https://x.com/0xjmori/status/2111105306277142892) (2026-10-19)
@@ -298,6 +301,7 @@ total_mentions: 530
 - [codewithimanshu](https://x.com/codewithimanshu/status/2117795556500394210) (2026-11-09)
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/1890778947736027621) (2026-06-10)
 - [cyberoxic_OG](https://x.com/cyberoxic_OG/status/2068229943604216187) (2026-06-20)
+- [cynth1a11](https://x.com/cynth1a11/status/2135113946289832333) (2026-12-29)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2060914969605189808) (2026-06-05)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2064912505928122463) (2026-06-11)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2077628796572741967) (2026-07-16)
@@ -395,6 +399,7 @@ total_mentions: 530
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
 - [mentalium_](https://x.com/mentalium_/status/2131404543304847491) (2026-12-14)
 - [michaeljburry](https://x.com/michaeljburry/status/2075836197230813517) (2026-07-11)
+- [midwit](https://x.com/midwit/status/2137539313118425309) (2026-12-29)
 - [milesdeutscher](https://x.com/milesdeutscher/status/2087754775496699923) (2026-08-13)
 - [mirku21](https://x.com/mirku21/status/2103952805715492895) (2026-09-28)
 - [mirku21](https://x.com/mirku21/status/2105040007127761242) (2026-09-30)
@@ -495,6 +500,9 @@ total_mentions: 530
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125114695623278842) (2026-11-26)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2130988397644882226) (2026-12-13)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2136801706268905602) (2026-12-29)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2137164090787221997) (2026-12-29)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)
 - [svpino](https://x.com/svpino/status/2071975885570441658) (2026-07-01)
 - [swarms_corp](https://x.com/swarms_corp/status/2062886985883082914) (2026-06-05)
 - [swarms_corp](https://x.com/swarms_corp/status/2065570314268885211) (2026-06-13)
@@ -519,6 +527,7 @@ total_mentions: 530
 - [tom_doerr](https://x.com/tom_doerr/status/2066365949926629733) (2026-06-15)
 - [undefinedKi](https://x.com/undefinedKi/status/2097302662026870996) (2026-09-09)
 - [undefinedKi](https://x.com/undefinedKi/status/2119786452858904989) (2026-11-11)
+- [undefinedKi](https://x.com/undefinedKi/status/2136853813923385738) (2026-12-29)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2088581651332805021) (2026-08-22)
 - [usenaive](https://x.com/usenaive/status/2126925848968331727) (2026-12-02)
 - [usenaive](https://x.com/usenaive/status/2126925849027076313) (2026-12-02)
@@ -530,8 +539,10 @@ total_mentions: 530
 - [witcheer](https://x.com/witcheer/status/2110324741567287779) (2026-10-19)
 - [wtf4uk](https://x.com/wtf4uk/status/2128903471575261237) (2026-12-08)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
+- [ycombinator](https://x.com/ycombinator/status/2134320733086191777) (2026-12-29)
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)
 - [yurshevv](https://x.com/yurshevv/status/2131003221535605191) (2026-12-11)
 - [zodchiii](https://x.com/zodchiii/status/2125199598251814951) (2026-12-01)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
 - [zodchiii](https://x.com/zodchiii/status/2133132928620409021) (2026-12-17)
+- [zodchiii](https://x.com/zodchiii/status/2134308624877154782) (2026-12-29)

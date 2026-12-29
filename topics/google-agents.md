@@ -1,8 +1,8 @@
 # Google Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 197
+last_seen: 2026-12-29
+total_mentions: 199
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -122,6 +122,7 @@ total_mentions: 197
 - [coreyganim](https://x.com/coreyganim/status/2084312288786276484) (2026-08-04)
 - [danikkk_wqs](https://x.com/danikkk_wqs/status/2119535297541070962) (2026-11-13)
 - [de1lymoon](https://x.com/de1lymoon/status/2126417946608361693) (2026-12-02)
+- [de1lymoon](https://x.com/de1lymoon/status/2134752478663164189) (2026-12-29)
 - [divaagurlxw](https://x.com/divaagurlxw/status/2087756697469440442) (2026-08-15)
 - [dkare1009](https://x.com/dkare1009/status/2112461317965590931) (2026-10-23)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
@@ -163,6 +164,7 @@ total_mentions: 197
 - [mardehaym](https://x.com/mardehaym/status/2125655962480713798) (2026-11-26)
 - [marfinxx](https://x.com/marfinxx/status/2090409251940319349) (2026-08-21)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
+- [mark_k](https://x.com/mark_k/status/2134987138684899572) (2026-12-29)
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [mhp_guy](https://x.com/mhp_guy/status/2103594518453055700) (2026-09-28)
 - [mikefutia](https://x.com/mikefutia/status/2018758250674671714) (2026-12-07)

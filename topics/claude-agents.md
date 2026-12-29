@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 483
+last_seen: 2026-12-29
+total_mentions: 495
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -12,9 +12,11 @@ total_mentions: 483
 - [0xCodez](https://x.com/0xCodez/status/2074527573116133425) (2026-07-08)
 - [0xCodez](https://x.com/0xCodez/status/2075932575147733290) (2026-07-12)
 - [0xCodila](https://x.com/0xCodila/status/2086870655719371248) (2026-08-12)
+- [0xCodila](https://x.com/0xCodila/status/2137291519581106209) (2026-12-29)
 - [0xKense1](https://x.com/0xKense1/status/2125332891840172059) (2026-11-25)
 - [0xMovez](https://x.com/0xMovez/status/2057103411783307293) (2026-06-10)
 - [0xMovez](https://x.com/0xMovez/status/2073765125958348964) (2026-07-06)
+- [0xSanabi](https://x.com/0xSanabi/status/2136144829155262623) (2026-12-29)
 - [0xShoopy](https://x.com/0xShoopy/status/2116596475702681970) (2026-11-03)
 - [0xchadx](https://x.com/0xchadx/status/2067862587174244810) (2026-06-19)
 - [0xclayn](https://x.com/0xclayn/status/2075292493218721894) (2026-07-11)
@@ -85,6 +87,7 @@ total_mentions: 483
 - [Dzola17](https://x.com/Dzola17/status/2118324858467856879) (2026-11-06)
 - [EXM7777](https://x.com/EXM7777/status/2086512844594679820) (2026-08-14)
 - [EdgeFillAI](https://x.com/EdgeFillAI/status/2128559564861878391) (2026-12-04)
+- [EdgeFillAI](https://x.com/EdgeFillAI/status/2137207066397700589) (2026-12-29)
 - [FReza1984](https://x.com/FReza1984/status/2096123028774252831) (2026-09-05)
 - [Faazsh](https://x.com/Faazsh/status/2068572996076540315) (2026-06-21)
 - [FareaNFts](https://x.com/FareaNFts/status/2092673671676727314) (2026-08-27)
@@ -133,6 +136,7 @@ total_mentions: 483
 - [MikeLongTerm](https://x.com/MikeLongTerm/status/2083580958519783522) (2026-08-07)
 - [MisssRegal](https://x.com/MisssRegal/status/2121875549928755534) (2026-11-15)
 - [Mohiniuni](https://x.com/Mohiniuni/status/2123423552355598415) (2026-11-20)
+- [Mr_Buzzoni](https://x.com/Mr_Buzzoni/status/2136404585790980347) (2026-12-29)
 - [N01ennn](https://x.com/N01ennn/status/2088606747531358505) (2026-08-21)
 - [N01ennn](https://x.com/N01ennn/status/2088742685255290961) (2026-08-16)
 - [N01ennn](https://x.com/N01ennn/status/2089455117716406706) (2026-08-18)
@@ -141,6 +145,7 @@ total_mentions: 483
 - [NoahTopper](https://x.com/NoahTopper/status/2081966112691089472) (2026-07-29)
 - [NotionHQ](https://x.com/NotionHQ/status/2095923091134206448) (2026-09-05)
 - [NousResearch](https://x.com/NousResearch/status/2026759005633183980) (2026-06-07)
+- [OfficialLoganK](https://x.com/OfficialLoganK/status/2137237622418530322) (2026-12-29)
 - [OpenRouter](https://x.com/OpenRouter/status/2110838205654470840) (2026-10-16)
 - [Origin_AI_01](https://x.com/Origin_AI_01/status/2096073337881641428) (2026-09-05)
 - [Origin_AI_01](https://x.com/Origin_AI_01/status/2104877229868208508) (2026-10-01)
@@ -218,6 +223,8 @@ total_mentions: 483
 - [anitakirkovska](https://x.com/anitakirkovska/status/2117336406246727956) (2026-11-03)
 - [arena](https://x.com/arena/status/2120568144687460434) (2026-11-12)
 - [arena](https://x.com/arena/status/2123169189397709174) (2026-11-19)
+- [arena](https://x.com/arena/status/2135481304460530094) (2026-12-29)
+- [arena](https://x.com/arena/status/2135822497161626084) (2026-12-29)
 - [ashtom](https://x.com/ashtom/status/1925597395192357337) (2026-09-04)
 - [ataiiam](https://x.com/ataiiam/status/2120951334665150885) (2026-11-13)
 - [atulkumarzz](https://x.com/atulkumarzz/status/2108191514811842742) (2026-10-09)
@@ -260,6 +267,7 @@ total_mentions: 483
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/1879706901170077978) (2026-06-11)
 - [cryptopunk7213](https://x.com/cryptopunk7213/status/2038666497254433045) (2026-10-08)
 - [csaba_kissi](https://x.com/csaba_kissi/status/2097206925264118197) (2026-09-12)
+- [cynth1a11](https://x.com/cynth1a11/status/2135113946289832333) (2026-12-29)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2062848159215493176) (2026-06-05)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2065324588054310985) (2026-06-12)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2068171479976677549) (2026-06-20)
@@ -360,6 +368,7 @@ total_mentions: 483
 - [lionel_mora](https://x.com/lionel_mora/status/2123464205525221709) (2026-11-20)
 - [lksmlabc](https://x.com/lksmlabc/status/2096524556123115628) (2026-09-09)
 - [longhaiqwe123](https://x.com/longhaiqwe123/status/2114031712430948410) (2026-10-25)
+- [m4lkxx](https://x.com/m4lkxx/status/2136746416424837380) (2026-12-29)
 - [m9rcn](https://x.com/m9rcn/status/2120568368067735742) (2026-11-12)
 - [maixbt](https://x.com/maixbt/status/2114840031114531187) (2026-11-02)
 - [making_cindy](https://x.com/making_cindy/status/2114627189119566266) (2026-10-28)
@@ -389,6 +398,7 @@ total_mentions: 483
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128572204682203621) (2026-12-04)
 - [mojeskoqq](https://x.com/mojeskoqq/status/2128913895930671355) (2026-12-05)
 - [monterxbt](https://x.com/monterxbt/status/2132505943283810779) (2026-12-15)
+- [mr_mofun](https://x.com/mr_mofun/status/2133530353814192356) (2026-12-29)
 - [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
@@ -433,6 +443,7 @@ total_mentions: 483
 - [shikamarutsai](https://x.com/shikamarutsai/status/2110817965658571181) (2026-10-17)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2120275993088925734) (2026-11-12)
 - [shikamarutsai](https://x.com/shikamarutsai/status/2121682208532688904) (2026-11-15)
+- [shushant_l](https://x.com/shushant_l/status/2137155553759723690) (2026-12-29)
 - [skunzu](https://x.com/skunzu/status/2110808873322123547) (2026-10-17)
 - [skyvense](https://x.com/skyvense/status/2121862344733008179) (2026-11-15)
 - [slash1sol](https://x.com/slash1sol/status/2109269883888246926) (2026-10-12)
@@ -472,6 +483,7 @@ total_mentions: 483
 - [undefinedKi](https://x.com/undefinedKi/status/2108952770237604160) (2026-10-11)
 - [undefinedKi](https://x.com/undefinedKi/status/2110483138413801661) (2026-10-19)
 - [undefinedKi](https://x.com/undefinedKi/status/2112904027176313190) (2026-10-22)
+- [undefinedKi](https://x.com/undefinedKi/status/2136853813923385738) (2026-12-29)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
 - [usenaive](https://x.com/usenaive/status/2126741636004933852) (2026-11-29)
 - [vercel_dev](https://x.com/vercel_dev/status/2065509970775519569) (2026-06-13)

@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 154
+last_seen: 2026-12-29
+total_mentions: 156
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -144,6 +144,7 @@ total_mentions: 154
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2089191836296654904) (2026-08-20)
 - [stretchcloud](https://x.com/stretchcloud/status/2111630593679368210) (2026-10-19)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)
 - [testingcatalog](https://x.com/testingcatalog/status/2096949150755471510) (2026-09-08)
 - [testingcatalog](https://x.com/testingcatalog/status/2104715471841034537) (2026-09-29)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
@@ -159,3 +160,4 @@ total_mentions: 154
 - [yoheinakajima](https://x.com/yoheinakajima/status/1640934493489070080) (2026-10-23)
 - [zhodonx](https://x.com/zhodonx/status/2102302540633162036) (2026-09-22)
 - [zodchiii](https://x.com/zodchiii/status/2131762328395977109) (2026-12-13)
+- [zodchiii](https://x.com/zodchiii/status/2134308624877154782) (2026-12-29)

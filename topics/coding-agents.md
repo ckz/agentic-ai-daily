@@ -1,13 +1,15 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-19
-total_mentions: 302
+last_seen: 2026-12-29
+total_mentions: 312
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
+- [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
+- [0xSanabi](https://x.com/0xSanabi/status/2136144829155262623) (2026-12-29)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0xsoul](https://x.com/0xsoul/status/2124485659041604080) (2026-11-27)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2116168249486323780) (2026-11-05)
@@ -74,6 +76,7 @@ total_mentions: 302
 - [MiaAI_lab](https://x.com/MiaAI_lab/status/2104505550281039892) (2026-09-29)
 - [Mnilax](https://x.com/Mnilax/status/2109314840057565345) (2026-10-12)
 - [Mohiniuni](https://x.com/Mohiniuni/status/2124737209022480654) (2026-11-23)
+- [Mr_Buzzoni](https://x.com/Mr_Buzzoni/status/2136404585790980347) (2026-12-29)
 - [N01ennn](https://x.com/N01ennn/status/2088606747531358505) (2026-08-21)
 - [N01ennn](https://x.com/N01ennn/status/2089455117716406706) (2026-08-18)
 - [NVIDIAAIDev](https://x.com/NVIDIAAIDev/status/2033642064009957725) (2026-11-19)
@@ -152,6 +155,7 @@ total_mentions: 302
 - [celineodier](https://x.com/celineodier/status/2094079187904610504) (2026-09-01)
 - [charliejhills](https://x.com/charliejhills/status/2098351074755457321) (2026-09-17)
 - [clerk](https://x.com/clerk/status/2113660323240534186) (2026-11-30)
+- [clerk](https://x.com/clerk/status/2113660323261469024) (2026-12-29)
 - [clerk](https://x.com/clerk/status/2118749996166291961) (2026-12-03)
 - [codyschneider](https://x.com/codyschneider/status/2084369982918406433) (2026-08-04)
 - [cognition](https://x.com/cognition/status/1767548763134964000) (2026-10-16)
@@ -161,6 +165,7 @@ total_mentions: 302
 - [csaba_kissi](https://x.com/csaba_kissi/status/2097206925264118197) (2026-09-12)
 - [csaba_kissi](https://x.com/csaba_kissi/status/2125504364697747638) (2026-12-02)
 - [ctatedev](https://x.com/ctatedev/status/2116323148706771302) (2026-10-31)
+- [cynth1a11](https://x.com/cynth1a11/status/2135113946289832333) (2026-12-29)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2071058754905481234) (2026-06-28)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2071817627484250139) (2026-06-30)
 - [dabit3](https://x.com/dabit3/status/2098557144580735156) (2026-09-17)
@@ -178,6 +183,7 @@ total_mentions: 302
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [e_opore](https://x.com/e_opore/status/2127632270219489382) (2026-12-05)
 - [elder_plinius](https://x.com/elder_plinius/status/2073579120135664102) (2026-07-05)
+- [eli__berman](https://x.com/eli__berman/status/2135720233524670958) (2026-12-29)
 - [emmanuel_2m](https://x.com/emmanuel_2m/status/2103097017073361137) (2026-09-25)
 - [ephraim888sun](https://x.com/ephraim888sun/status/2122911791126614166) (2026-11-20)
 - [ericzakariasson](https://x.com/ericzakariasson/status/2102853511637774551) (2026-09-26)
@@ -226,6 +232,7 @@ total_mentions: 302
 - [linear](https://x.com/linear/status/2118448741703397573) (2026-11-10)
 - [lmoroney](https://x.com/lmoroney/status/2108071329790370027) (2026-11-04)
 - [m4lkxx](https://x.com/m4lkxx/status/2129576666959675669) (2026-12-09)
+- [m4lkxx](https://x.com/m4lkxx/status/2136746416424837380) (2026-12-29)
 - [mahanot_dikshit](https://x.com/mahanot_dikshit/status/2132731973378723957) (2026-12-16)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [martinfowler](https://x.com/martinfowler/status/2087173563144912985) (2026-08-12)
@@ -234,6 +241,7 @@ total_mentions: 302
 - [mattpocockuk](https://x.com/mattpocockuk/status/2089701313676284316) (2026-09-23)
 - [mattyp](https://x.com/mattyp/status/2120953404310913453) (2026-11-16)
 - [mentalium_](https://x.com/mentalium_/status/2127786715108524061) (2026-12-02)
+- [mentalium_](https://x.com/mentalium_/status/2136873807772041293) (2026-12-29)
 - [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
 - [mfishbein](https://x.com/mfishbein/status/2081031938228232360) (2026-07-27)
 - [mihail_eric](https://x.com/mihail_eric/status/2095166860740174273) (2026-09-03)
@@ -285,9 +293,11 @@ total_mentions: 302
 - [tamrrat](https://x.com/tamrrat/status/2077136461489467450) (2026-07-15)
 - [techNmak](https://x.com/techNmak/status/2096243571410276392) (2026-09-07)
 - [techNmak](https://x.com/techNmak/status/2114313618611220950) (2026-10-28)
+- [testingcatalog](https://x.com/testingcatalog/status/2133843788778951091) (2026-12-29)
 - [tetsuoai](https://x.com/tetsuoai/status/2098199890237247578) (2026-09-11)
 - [the1024th](https://x.com/the1024th/status/2118437047908307006) (2026-11-06)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2112926633594364248) (2026-10-23)
+- [thegreatest_sv](https://x.com/thegreatest_sv/status/2136538333924806879) (2026-12-29)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2081680037544427793) (2026-07-28)
 - [tomgreenwald](https://x.com/tomgreenwald/status/2068008885018062868) (2026-06-20)
 - [trq212](https://x.com/trq212/status/1975243734083379662) (2026-12-08)

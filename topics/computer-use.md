@@ -1,12 +1,13 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-19
-total_mentions: 240
+last_seen: 2026-12-29
+total_mentions: 242
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
 - [0xCodez](https://x.com/0xCodez/status/2100580208017309908) (2026-09-18)
+- [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
 - [5000hui](https://x.com/5000hui/status/2120049453033984002) (2026-11-13)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2092159941037699212) (2026-08-26)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
@@ -223,6 +224,7 @@ total_mentions: 240
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2119398712288202950) (2026-11-09)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2127402285164577022) (2026-12-05)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
+- [suraj_sharma14](https://x.com/suraj_sharma14/status/2136801706268905602) (2026-12-29)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
 - [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)
