@@ -3,7 +3,7 @@
 Agentic AI Daily Research Script
 =================================
 Runs daily via cron to:
-1. Search X/Twitter via twitterapi.io for agentic AI content
+1. Search X/Twitter via TweetAPI (tweetapi.com) for agentic AI content
 2. Check novelty against previous daily reports
 3. Write findings to daily/YYYY-MM-DD.md
 4. Update topic tracking in topics/*.md
@@ -35,10 +35,11 @@ DAILY_DIR = REPO_DIR / "daily"
 TOPICS_DIR = REPO_DIR / "topics"
 ENV_FILE = Path.home() / ".openclaw" / ".env"
 
-API_BASE = "https://api.twitterapi.io"
+API_BASE = "https://api.tweetapi.com/tw-v2"
 API_TIMEOUT = 30          # seconds per request
-MAX_RETRIES = 10          # on 429 / transient errors
+MAX_RETRIES = 6           # on 429 / transient errors
 BACKOFF_BASE = 5          # seconds, doubles each retry
+MIN_SEARCH_GAP = 12       # free plan: 5 searches/min — pace the daily queries
 
 TODAY = date.today().isoformat()  # YYYY-MM-DD
 
@@ -70,30 +71,113 @@ def parse_env(path: Path) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Twitter API helpers
+# TweetAPI (tweetapi.com) helpers
 # ---------------------------------------------------------------------------
 
+def _retry_after(resp) -> float:
+    """Seconds from the Retry-After header, or 0 when absent/invalid."""
+    try:
+        return max(0.0, float(resp.headers.get("Retry-After", "")))
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def _error_code(resp) -> str:
+    """TweetAPI error `code` from the JSON body (RATE_LIMITED, QUOTA_EXHAUSTED, ...)."""
+    try:
+        body = resp.json()
+    except ValueError:
+        return ""
+    return str(body.get("code") or "") if isinstance(body, dict) else ""
+
+
+def _normalize_tweet(item: dict) -> dict:
+    """Map a TweetAPI tweet onto the field names the report code expects.
+
+    TweetAPI's author object uses ``username`` (twitterapi.io used ``userName``).
+    """
+    if not isinstance(item, dict):
+        return {}
+    t = dict(item)
+    author = t.get("author")
+    if isinstance(author, dict) and "userName" not in author:
+        author = dict(author)
+        author["userName"] = author.get("username") or author.get("user_name") or ""
+        t["author"] = author
+    return t
+
+
+def _extract_tweets(data: dict) -> list:
+    """Pull tweet dicts from a TweetAPI search response.
+
+    * ``type=Latest|Photos|Videos`` -> ``data`` is a list of tweet objects
+    * ``type=Top`` -> ``data`` items carry ``type`` + ``content`` (the tweet object)
+    """
+    items = data.get("data")
+    if not isinstance(items, list):
+        items = data.get("tweets") or []
+    tweets = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        if item.get("type") == "user":
+            continue  # Top can mix user objects into the list
+        content = item.get("content")
+        if isinstance(content, dict):
+            item = content
+        elif isinstance(content, str) and "text" not in item:
+            item = {**item, "text": content}
+        if "text" not in item and "username" in item:
+            continue  # a bare User object, not a post
+        tweets.append(_normalize_tweet(item))
+    return tweets
+
+
+def load_api_key(env: dict) -> str:
+    """TweetAPI key: process env -> ~/.openclaw/.env -> ~/.hermes/.env."""
+    key = (os.environ.get("TWEETAPI_API_KEY") or "").strip()
+    if key:
+        return key
+    key = (env.get("TWEETAPI_API_KEY") or "").strip()
+    if key:
+        return key
+    hermes_env = parse_env(Path.home() / ".hermes" / ".env")
+    return (hermes_env.get("TWEETAPI_API_KEY") or "").strip()
+
+
 def search_tweets(api_key: str, query: str, query_type: str = "Top") -> list:
-    """Run one advanced search query against twitterapi.io. Returns list of tweet dicts."""
-    url = f"{API_BASE}/twitter/tweet/advanced_search"
-    headers = {"x-api-key": api_key}
-    params = {"query": query, "queryType": query_type}
+    """Run one search query against TweetAPI (tweetapi.com). Returns list of tweet dicts."""
+    url = f"{API_BASE}/search"
+    headers = {"X-API-Key": api_key}
+    params = {"query": query, "type": query_type}
 
     for attempt in range(1, MAX_RETRIES + 1):
         try:
             resp = requests.get(url, headers=headers, params=params, timeout=API_TIMEOUT)
             if resp.status_code == 429:
-                wait = BACKOFF_BASE * (2 ** (attempt - 1))
-                log.warning("Rate-limited (429). Retry %d/%d — sleeping %ds", attempt, MAX_RETRIES, wait)
+                code = _error_code(resp)
+                if code in ("QUOTA_EXHAUSTED", "SUBSCRIPTION_INACTIVE", "API_KEY_QUOTA_EXHAUSTED"):
+                    log.error("TweetAPI quota exhausted (%s) — not retrying", code)
+                    return []
+                wait = _retry_after(resp) or BACKOFF_BASE * (2 ** (attempt - 1))
+                log.warning("Rate-limited (429 %s). Retry %d/%d — sleeping %.0fs", code or "RATE_LIMITED", attempt, MAX_RETRIES, wait)
                 time.sleep(wait)
                 continue
-            # Fail fast on permanent client errors (e.g. 410 discontinued API) — retrying won't help
+            if resp.status_code == 503:
+                wait = _retry_after(resp) or 10
+                log.warning("TweetAPI busy (503). Retry %d/%d — sleeping %.0fs", attempt, MAX_RETRIES, wait)
+                time.sleep(wait)
+                continue
+            if resp.status_code == 401:
+                log.error("TweetAPI key rejected (401) — check TWEETAPI_API_KEY")
+                return []
+            # Fail fast on permanent client errors — retrying won't help
             if 400 <= resp.status_code < 500:
                 log.error("Permanent API error %d: %s — not retrying", resp.status_code, resp.text[:200])
                 return []
             resp.raise_for_status()
             data = resp.json()
-            tweets = data.get("tweets", [])
+            tweets = _extract_tweets(data)
             log.info("Query '%s' returned %d tweets", query[:60], len(tweets))
             return tweets
         except requests.exceptions.RequestException as exc:
@@ -118,7 +202,7 @@ def run_all_searches(api_key: str) -> list:
 
     all_tweets = {}  # id -> tweet dict  (dedup by ID)
 
-    for query in queries:
+    for idx, query in enumerate(queries):
         try:
             tweets = search_tweets(api_key, query, query_type="Top")
             for t in tweets:
@@ -127,6 +211,9 @@ def run_all_searches(api_key: str) -> list:
                     all_tweets[tid] = t
         except Exception as exc:
             log.error("Search failed for query '%s': %s", query[:50], exc)
+        # Free plan allows 5 searches/minute — pace the queries
+        if idx < len(queries) - 1:
+            time.sleep(MIN_SEARCH_GAP)
 
     # Sort by likeCount descending
     sorted_tweets = sorted(all_tweets.values(), key=lambda t: int(t.get("likeCount") or 0), reverse=True)
@@ -636,9 +723,9 @@ def main():
 
     # Load API key
     env = parse_env(ENV_FILE)
-    api_key = env.get("TWITTERAPI_IO_KEY")
+    api_key = load_api_key(env)
     if not api_key:
-        error_msg = "TWITTERAPI_IO_KEY not found in ~/.openclaw/.env"
+        error_msg = "TWEETAPI_API_KEY not found in ~/.openclaw/.env, ~/.hermes/.env, or environment"
         log.error(error_msg)
         report = build_error_report(error_msg)
         DAILY_DIR.mkdir(parents=True, exist_ok=True)
