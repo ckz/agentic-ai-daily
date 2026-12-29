@@ -21,6 +21,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent
 DAILY_DIR = REPO_ROOT / "daily"
 MANIFEST_PATH = REPO_ROOT / "docs" / "manifest.json"
+GITHUB_OWNER = "ckz"
+GITHUB_REPO = "agentic-ai-daily"
 
 
 def parse_frontmatter(text: str) -> dict:
@@ -141,7 +143,9 @@ def build_manifest():
         report = {
             "date": date,
             "filename": filename,
-            "url": f"../daily/{filename}",
+            # GitHub Pages only publishes docs/, so "../daily/..." escapes the site and 404s.
+            # Link to the rendered blob view instead (GitHub renders the markdown).
+            "url": f"https://github.com/{GITHUB_OWNER}/{GITHUB_REPO}/blob/main/daily/{filename}",
             "summary": summary,
             "tweet_count": tweet_count,
             "topics": topics if isinstance(topics, list) else [],
