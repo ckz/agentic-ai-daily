@@ -4,10 +4,15 @@
       "date": "2026-12-29",
       "filename": "2026-12-29.md",
       "url": "../daily/2026-12-29.md",
-      "summary": "The daily research script encountered an error:",
-      "tweet_count": 0,
+      "summary": "Key themes today:",
+      "tweet_count": 116,
       "topics": [
-        "⚠️ Error"
+        "Daily Summary",
+        "🆕 New Findings",
+        "Updates (known topics with new developments)",
+        "♻️ Known / Ongoing",
+        "Trending Topics Today",
+        "All Sources"
       ]
     },
     {
@@ -2968,38 +2973,38 @@
   "topics": [
     {
       "name": "Daily Summary",
-      "count": 191
+      "count": 192
     },
     {
       "name": "🆕 New Findings",
-      "count": 191
+      "count": 192
     },
     {
       "name": "Trending Topics Today",
-      "count": 191
+      "count": 192
     },
     {
       "name": "All Sources",
-      "count": 191
+      "count": 192
     },
     {
       "name": "Updates (known topics with new developments)",
-      "count": 190
+      "count": 191
     },
     {
       "name": "♻️ Known / Ongoing",
-      "count": 190
+      "count": 191
     },
     {
       "name": "⚠️ Error",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Action Required",
       "count": 1
     }
   ],
-  "last_updated": "2026-12-29T08:00:51Z",
+  "last_updated": "2026-12-29T10:35:27Z",
   "stats": {
     "total_reports": 201,
     "topics_tracked": 8,
