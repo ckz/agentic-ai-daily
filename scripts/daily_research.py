@@ -67,6 +67,13 @@ TRACKED_PROJECTS = [
         "repos": ["milind-soni/OpenMausBot"],
         "blurb": "Open-source Grok Bot alternative; any ACP agent CLI can be the bot's brain",
     },
+    {
+        "name": "Rakazo",
+        "tag": "Rakazo",
+        "query": f'"rakazo" (bot OR bots OR agent OR self-host OR release OR update OR "open source") since:{SINCE}',
+        "repos": ["elie222/rakazo"],
+        "blurb": "Open-source team of bots each with its own computer (routines, any model, Slack/Telegram); we self-host it",
+    },
 ]
 
 # Umbrella query for the protocol itself (noisy acronym -> needs an engagement floor).
