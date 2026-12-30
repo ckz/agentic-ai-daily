@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "date": "2026-12-30",
+      "filename": "2026-12-30.md",
+      "url": "https://github.com/ckz/agentic-ai-daily/blob/main/daily/2026-12-30.md",
+      "summary": "Key themes today:",
+      "tweet_count": 100,
+      "topics": [
+        "Daily Summary",
+        "🆕 New Findings",
+        "Updates (known topics with new developments)",
+        "♻️ Known / Ongoing",
+        "Trending Topics Today",
+        "All Sources"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "filename": "2026-12-29.md",
       "url": "https://github.com/ckz/agentic-ai-daily/blob/main/daily/2026-12-29.md",
@@ -2973,27 +2988,27 @@
   "topics": [
     {
       "name": "Daily Summary",
-      "count": 192
+      "count": 193
     },
     {
       "name": "🆕 New Findings",
-      "count": 192
+      "count": 193
     },
     {
       "name": "Trending Topics Today",
-      "count": 192
+      "count": 193
     },
     {
       "name": "All Sources",
-      "count": 192
+      "count": 193
     },
     {
       "name": "Updates (known topics with new developments)",
-      "count": 191
+      "count": 192
     },
     {
       "name": "♻️ Known / Ongoing",
-      "count": 191
+      "count": 192
     },
     {
       "name": "⚠️ Error",
@@ -3004,10 +3019,10 @@
       "count": 1
     }
   ],
-  "last_updated": "2026-12-29T10:38:07Z",
+  "last_updated": "2026-12-30T08:02:18Z",
   "stats": {
-    "total_reports": 201,
+    "total_reports": 202,
     "topics_tracked": 8,
-    "days_active": 211
+    "days_active": 212
   }
 }
