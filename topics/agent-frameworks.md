@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 835
+last_seen: 2026-12-30
+total_mentions: 836
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -684,6 +684,7 @@ total_mentions: 835
 - [oscarsuiza](https://x.com/oscarsuiza/status/2107727744029073859) (2026-10-07)
 - [owengretzinger](https://x.com/owengretzinger/status/2109846365065052351) (2026-10-13)
 - [painter_ja96705](https://x.com/painter_ja96705/status/2118197692870643911) (2026-11-05)
+- [paupaupampum](https://x.com/paupaupampum/status/2137633789224366398) (2026-12-30)
 - [paywithmana](https://x.com/paywithmana/status/2074758476220473387) (2026-07-08)
 - [petergyang](https://x.com/petergyang/status/2083917722765947284) (2026-08-04)
 - [petergyang](https://x.com/petergyang/status/2099139853170733280) (2026-09-14)

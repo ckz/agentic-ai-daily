@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 495
+last_seen: 2026-12-30
+total_mentions: 498
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -16,6 +16,7 @@ total_mentions: 495
 - [0xKense1](https://x.com/0xKense1/status/2125332891840172059) (2026-11-25)
 - [0xMovez](https://x.com/0xMovez/status/2057103411783307293) (2026-06-10)
 - [0xMovez](https://x.com/0xMovez/status/2073765125958348964) (2026-07-06)
+- [0xMovez](https://x.com/0xMovez/status/2137936755282088147) (2026-12-30)
 - [0xSanabi](https://x.com/0xSanabi/status/2136144829155262623) (2026-12-29)
 - [0xShoopy](https://x.com/0xShoopy/status/2116596475702681970) (2026-11-03)
 - [0xchadx](https://x.com/0xchadx/status/2067862587174244810) (2026-06-19)
@@ -145,6 +146,7 @@ total_mentions: 495
 - [NoahTopper](https://x.com/NoahTopper/status/2081966112691089472) (2026-07-29)
 - [NotionHQ](https://x.com/NotionHQ/status/2095923091134206448) (2026-09-05)
 - [NousResearch](https://x.com/NousResearch/status/2026759005633183980) (2026-06-07)
+- [Nowak1990P](https://x.com/Nowak1990P/status/2136444020943421679) (2026-12-30)
 - [OfficialLoganK](https://x.com/OfficialLoganK/status/2137237622418530322) (2026-12-29)
 - [OpenRouter](https://x.com/OpenRouter/status/2110838205654470840) (2026-10-16)
 - [Origin_AI_01](https://x.com/Origin_AI_01/status/2096073337881641428) (2026-09-05)
@@ -406,6 +408,7 @@ total_mentions: 495
 - [nukonuko](https://x.com/nukonuko/status/2102459898911203813) (2026-09-23)
 - [officialbunnyos](https://x.com/officialbunnyos/status/2089938164916060444) (2026-08-19)
 - [om_patel5](https://x.com/om_patel5/status/2099683744781111419) (2026-09-17)
+- [omarsar0](https://x.com/omarsar0/status/1949569532684890609) (2026-12-30)
 - [omkarkumar43797](https://x.com/omkarkumar43797/status/2126975925283905638) (2026-11-30)
 - [omooretweets](https://x.com/omooretweets/status/2130055092103700841) (2026-12-08)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)

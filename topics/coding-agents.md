@@ -1,10 +1,11 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 312
+last_seen: 2026-12-30
+total_mentions: 314
 
 ## Related Tweets
+- [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
@@ -257,6 +258,7 @@ total_mentions: 312
 - [noechague](https://x.com/noechague/status/2115881352822493630) (2026-10-30)
 - [nutlope](https://x.com/nutlope/status/2095890193957962077) (2026-09-07)
 - [nutlope](https://x.com/nutlope/status/2099547343112564921) (2026-09-16)
+- [omarsar0](https://x.com/omarsar0/status/1949569532684890609) (2026-12-30)
 - [omarsar0](https://x.com/omarsar0/status/2110733945323368822) (2026-10-21)
 - [orbiteditor](https://x.com/orbiteditor/status/2075064330325041395) (2026-07-09)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)

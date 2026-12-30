@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 2086
+last_seen: 2026-12-30
+total_mentions: 2094
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -71,6 +71,7 @@ total_mentions: 2086
 - [0xMovez](https://x.com/0xMovez/status/2124889339444297905) (2026-11-24)
 - [0xMovez](https://x.com/0xMovez/status/2126337525581050102) (2026-11-28)
 - [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
+- [0xMovez](https://x.com/0xMovez/status/2137936755282088147) (2026-12-30)
 - [0xPritom](https://x.com/0xPritom/status/2114193806929297550) (2026-10-26)
 - [0xRiRoyal](https://x.com/0xRiRoyal/status/2085228220841083125) (2026-08-06)
 - [0xRiRoyal](https://x.com/0xRiRoyal/status/2101894204758839756) (2026-09-21)
@@ -514,6 +515,7 @@ total_mentions: 2086
 - [HeyShobhan](https://x.com/HeyShobhan/status/2122995323161493820) (2026-11-19)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2123655270899531794) (2026-11-20)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2128008684030828664) (2026-12-02)
+- [HeyShobhan](https://x.com/HeyShobhan/status/2134973963453509815) (2026-12-30)
 - [Hey_Scarlett5](https://x.com/Hey_Scarlett5/status/2122347455572505067) (2026-11-17)
 - [HoodieFade_](https://x.com/HoodieFade_/status/2112634990542692708) (2026-10-25)
 - [HoodieFade_](https://x.com/HoodieFade_/status/2119824593753956844) (2026-11-10)
@@ -1041,6 +1043,7 @@ total_mentions: 2086
 - [aanandsivaraman](https://x.com/aanandsivaraman/status/2079771714964144432) (2026-07-22)
 - [aaron520bin](https://x.com/aaron520bin/status/2116737284603257259) (2026-11-01)
 - [abacusai](https://x.com/abacusai/status/2067833694665261522) (2026-06-19)
+- [abacusai](https://x.com/abacusai/status/2132638724588540161) (2026-12-30)
 - [abhishek__AI](https://x.com/abhishek__AI/status/2068588008648142910) (2026-06-21)
 - [abhshkdz](https://x.com/abhshkdz/status/1998799861983170986) (2026-12-07)
 - [adamgoldstein13](https://x.com/adamgoldstein13/status/2086784922950484125) (2026-08-11)
@@ -1217,6 +1220,7 @@ total_mentions: 2086
 - [chenzeling4](https://x.com/chenzeling4/status/2063878734625824975) (2026-06-08)
 - [chesterzelaya](https://x.com/chesterzelaya/status/2072821263735943516) (2026-12-05)
 - [chorus_agent](https://x.com/chorus_agent/status/2081798685243904101) (2026-07-28)
+- [clairevo](https://x.com/clairevo/status/2135766502095966330) (2026-12-30)
 - [clapilot](https://x.com/clapilot/status/2063509258461642879) (2026-06-07)
 - [clapilot](https://x.com/clapilot/status/2063510331716952191) (2026-06-07)
 - [claudeai](https://x.com/claudeai/status/2072017450611142835) (2026-07-01)
@@ -1397,6 +1401,7 @@ total_mentions: 2086
 - [f_rmsj](https://x.com/f_rmsj/status/2065330666368328129) (2026-06-12)
 - [falconhere1](https://x.com/falconhere1/status/2124098918958944657) (2026-11-23)
 - [falconhere1](https://x.com/falconhere1/status/2126610352011932144) (2026-11-29)
+- [fammetaX](https://x.com/fammetaX/status/2137276254080450730) (2026-12-30)
 - [farzyness](https://x.com/farzyness/status/2094810782697398294) (2026-09-03)
 - [femke_plantinga](https://x.com/femke_plantinga/status/2082375583363944873) (2026-07-30)
 - [fernandoabishai](https://x.com/fernandoabishai/status/2113132998962893114) (2026-10-22)
@@ -1732,6 +1737,7 @@ total_mentions: 2086
 - [omarsar0](https://x.com/omarsar0/status/1715491139053121839) (2026-09-08)
 - [omarsar0](https://x.com/omarsar0/status/1846930425849303424) (2026-06-27)
 - [omarsar0](https://x.com/omarsar0/status/1923817691455873420) (2026-10-14)
+- [omarsar0](https://x.com/omarsar0/status/1949569532684890609) (2026-12-30)
 - [omarsar0](https://x.com/omarsar0/status/2069907174252527816) (2026-06-27)
 - [omarsar0](https://x.com/omarsar0/status/2077792894459793714) (2026-07-17)
 - [omarsar0](https://x.com/omarsar0/status/2095873020778991918) (2026-09-08)
@@ -1756,6 +1762,7 @@ total_mentions: 2086
 - [ox_aryan1](https://x.com/ox_aryan1/status/2096104089600000320) (2026-09-05)
 - [papertrade_xyz](https://x.com/papertrade_xyz/status/2112310325521399982) (2026-10-24)
 - [pathakanshika06](https://x.com/pathakanshika06/status/2129387852802982116) (2026-12-09)
+- [paupaupampum](https://x.com/paupaupampum/status/2137633789224366398) (2026-12-30)
 - [paywithmana](https://x.com/paywithmana/status/2074758476220473387) (2026-07-08)
 - [perksverse](https://x.com/perksverse/status/2100863579650236804) (2026-09-22)
 - [perplexity_ai](https://x.com/perplexity_ai/status/2122352071295009156) (2026-11-20)
@@ -1880,6 +1887,7 @@ total_mentions: 2086
 - [shao__meng](https://x.com/shao__meng/status/2115975663148765204) (2026-10-30)
 - [sharbel](https://x.com/sharbel/status/2065700640387436935) (2026-06-20)
 - [sharbel](https://x.com/sharbel/status/2070812435653464323) (2026-06-28)
+- [shardara](https://x.com/shardara/status/2137945257883168986) (2026-12-30)
 - [sharfovii](https://x.com/sharfovii/status/2131903532370391143) (2026-12-14)
 - [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [shawnchauhan1](https://x.com/shawnchauhan1/status/2082685120679657715) (2026-07-30)

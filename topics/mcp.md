@@ -1,11 +1,12 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 1642
+last_seen: 2026-12-30
+total_mentions: 1645
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
+- [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
 - [0xCodez](https://x.com/0xCodez/status/2072293908546035801) (2026-07-02)
 - [0xCodez](https://x.com/0xCodez/status/2074865699214741897) (2026-07-09)
 - [0xCodez](https://x.com/0xCodez/status/2075932575147733290) (2026-07-12)
@@ -126,6 +127,7 @@ total_mentions: 1642
 - [Av1dlive](https://x.com/Av1dlive/status/2077048656545628206) (2026-07-15)
 - [Av1dlive](https://x.com/Av1dlive/status/2097639365644279857) (2026-09-10)
 - [Av1dlive](https://x.com/Av1dlive/status/2133145299199971537) (2026-12-17)
+- [AveryRunsAI](https://x.com/AveryRunsAI/status/2137901635258941441) (2026-12-30)
 - [Axel_bitblaze69](https://x.com/Axel_bitblaze69/status/2067914133576749325) (2026-06-21)
 - [Aykutuces](https://x.com/Aykutuces/status/2082167918138106256) (2026-07-29)
 - [BIGMayrr](https://x.com/BIGMayrr/status/2088258814554390943) (2026-08-17)
@@ -288,6 +290,7 @@ total_mentions: 1642
 - [HeyShobhan](https://x.com/HeyShobhan/status/2122995323161493820) (2026-11-19)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2123655270899531794) (2026-11-20)
 - [HeyShobhan](https://x.com/HeyShobhan/status/2128008684030828664) (2026-12-02)
+- [HeyShobhan](https://x.com/HeyShobhan/status/2134973963453509815) (2026-12-30)
 - [Hey_Scarlett5](https://x.com/Hey_Scarlett5/status/2122347455572505067) (2026-11-17)
 - [Hey_karl](https://x.com/Hey_karl/status/2120742712270020841) (2026-11-12)
 - [HoodAI0x](https://x.com/HoodAI0x/status/2079228983309176849) (2026-07-21)

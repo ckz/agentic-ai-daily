@@ -1,8 +1,8 @@
 # Browser Use
 
 first_seen: 2026-06-07
-last_seen: 2026-12-29
-total_mentions: 79
+last_seen: 2026-12-30
+total_mentions: 80
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -69,6 +69,7 @@ total_mentions: 79
 - [omarsar0](https://x.com/omarsar0/status/1715491139053121839) (2026-09-08)
 - [omooretweets](https://x.com/omooretweets/status/2117784346430197880) (2026-11-04)
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
+- [paupaupampum](https://x.com/paupaupampum/status/2137633789224366398) (2026-12-30)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
 - [sauda_coder](https://x.com/sauda_coder/status/2078463245657211007) (2026-07-20)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)

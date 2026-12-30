@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-29
-total_mentions: 1061
+last_seen: 2026-12-30
+total_mentions: 1063
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -429,6 +429,7 @@ total_mentions: 1061
 - [a16z](https://x.com/a16z/status/2102533548779671854) (2026-09-29)
 - [a16z](https://x.com/a16z/status/2106064267770573281) (2026-10-06)
 - [a16z](https://x.com/a16z/status/2125379237104533523) (2026-11-26)
+- [a16z](https://x.com/a16z/status/2133246740891627538) (2026-12-30)
 - [aakashgupta](https://x.com/aakashgupta/status/2036653323978420322) (2026-07-05)
 - [aakashgupta](https://x.com/aakashgupta/status/2108771001316360615) (2026-10-12)
 - [aakashgupta](https://x.com/aakashgupta/status/2110334554510868603) (2026-10-19)
@@ -848,6 +849,7 @@ total_mentions: 1061
 - [paulg](https://x.com/paulg/status/2108011311229747525) (2026-10-08)
 - [paulg](https://x.com/paulg/status/2112211561091858537) (2026-10-21)
 - [paulg](https://x.com/paulg/status/2115977741808157030) (2026-11-01)
+- [paupaupampum](https://x.com/paupaupampum/status/2137633789224366398) (2026-12-30)
 - [peer_rich](https://x.com/peer_rich/status/2062949788081897633) (2026-06-05)
 - [pelositracker](https://x.com/pelositracker/status/2080314321649746194) (2026-07-26)
 - [pengsonal](https://x.com/pengsonal/status/2102668006023410105) (2026-09-24)
