@@ -5,9 +5,10 @@
       "filename": "2026-12-30.md",
       "url": "https://github.com/ckz/agentic-ai-daily/blob/main/daily/2026-12-30.md",
       "summary": "Key themes today:",
-      "tweet_count": 100,
+      "tweet_count": 174,
       "topics": [
         "Daily Summary",
+        "Tracked Projects — ACP ecosystem",
         "🆕 New Findings",
         "Updates (known topics with new developments)",
         "♻️ Known / Ongoing",
@@ -3017,12 +3018,16 @@
     {
       "name": "Action Required",
       "count": 1
+    },
+    {
+      "name": "Tracked Projects — ACP ecosystem",
+      "count": 1
     }
   ],
-  "last_updated": "2026-12-30T08:02:18Z",
+  "last_updated": "2026-12-30T13:56:28Z",
   "stats": {
     "total_reports": 202,
-    "topics_tracked": 8,
+    "topics_tracked": 9,
     "days_active": 212
   }
 }
