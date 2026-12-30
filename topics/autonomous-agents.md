@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 2094
+total_mentions: 2104
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -38,6 +38,7 @@ total_mentions: 2094
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
 - [0xCodez](https://x.com/0xCodez/status/2137230898768568536) (2026-12-29)
 - [0xCodez](https://x.com/0xCodez/status/2137619388945604997) (2026-12-29)
+- [0xCodez](https://x.com/0xCodez/status/2137946611636490336) (2026-12-30)
 - [0xCodila](https://x.com/0xCodila/status/2074639576107274693) (2026-07-08)
 - [0xCodila](https://x.com/0xCodila/status/2080689998848778523) (2026-07-25)
 - [0xCodila](https://x.com/0xCodila/status/2081068276977672340) (2026-07-26)
@@ -45,6 +46,7 @@ total_mentions: 2094
 - [0xCodila](https://x.com/0xCodila/status/2083274548183503181) (2026-08-02)
 - [0xCodila](https://x.com/0xCodila/status/2083602508807569560) (2026-08-02)
 - [0xCodila](https://x.com/0xCodila/status/2091693218668630471) (2026-08-31)
+- [0xDepressionn](https://x.com/0xDepressionn/status/2136537451229593848) (2026-12-30)
 - [0xDevShah](https://x.com/0xDevShah/status/2076008904232931742) (2026-07-13)
 - [0xHunterHunter](https://x.com/0xHunterHunter/status/2137223514516045950) (2026-12-29)
 - [0xJeff](https://x.com/0xJeff/status/2085595676168396959) (2026-08-08)
@@ -149,6 +151,7 @@ total_mentions: 2094
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126602132677673137) (2026-12-03)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2127017226054299820) (2026-12-05)
+- [Abhayaitech](https://x.com/Abhayaitech/status/2137740387443683609) (2026-12-30)
 - [AbirOnAI](https://x.com/AbirOnAI/status/2126835119147343990) (2026-12-02)
 - [AbirOnAI](https://x.com/AbirOnAI/status/2127921472115294230) (2026-12-02)
 - [ActionModelAI](https://x.com/ActionModelAI/status/2107492691420266808) (2026-10-07)
@@ -587,6 +590,7 @@ total_mentions: 2094
 - [Krishnasagrawal](https://x.com/Krishnasagrawal/status/2076370564831486040) (2026-07-14)
 - [KunZhou23339193](https://x.com/KunZhou23339193/status/2107651518908527096) (2026-10-09)
 - [LayerAIorg](https://x.com/LayerAIorg/status/1877351069300179299) (2026-06-08)
+- [LeDonTizi](https://x.com/LeDonTizi/status/2136875705434530143) (2026-12-30)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2057515213314998328) (2026-06-27)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2063314848843485526) (2026-06-07)
@@ -1043,6 +1047,7 @@ total_mentions: 2094
 - [aanandsivaraman](https://x.com/aanandsivaraman/status/2079771714964144432) (2026-07-22)
 - [aaron520bin](https://x.com/aaron520bin/status/2116737284603257259) (2026-11-01)
 - [abacusai](https://x.com/abacusai/status/2067833694665261522) (2026-06-19)
+- [abacusai](https://x.com/abacusai/status/2120574161055633767) (2026-12-30)
 - [abacusai](https://x.com/abacusai/status/2132638724588540161) (2026-12-30)
 - [abhishek__AI](https://x.com/abhishek__AI/status/2068588008648142910) (2026-06-21)
 - [abhshkdz](https://x.com/abhshkdz/status/1998799861983170986) (2026-12-07)
@@ -1071,6 +1076,7 @@ total_mentions: 2094
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2081183410941280635) (2026-07-26)
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2086981606355419606) (2026-08-11)
 - [aiwayworld](https://x.com/aiwayworld/status/2084886653458591789) (2026-08-06)
+- [aiwithaman](https://x.com/aiwithaman/status/2135589584830611539) (2026-12-30)
 - [aiwithjainam](https://x.com/aiwithjainam/status/2069338947701080150) (2026-06-28)
 - [aiwithshriom](https://x.com/aiwithshriom/status/2136667342927225202) (2026-12-29)
 - [ajay4ai](https://x.com/ajay4ai/status/2086871658070167843) (2026-08-11)
@@ -1775,6 +1781,7 @@ total_mentions: 2094
 - [praveenTweets](https://x.com/praveenTweets/status/2074605343439810922) (2026-07-09)
 - [praveenTweets](https://x.com/praveenTweets/status/2093012409841774782) (2026-08-30)
 - [praveenTweets](https://x.com/praveenTweets/status/2125354369281618007) (2026-11-25)
+- [praweshm12](https://x.com/praweshm12/status/2135066463417565219) (2026-12-30)
 - [princeNFA](https://x.com/princeNFA/status/2112773639351214586) (2026-10-21)
 - [princeNFA](https://x.com/princeNFA/status/2127631667950997800) (2026-12-01)
 - [princeNFA](https://x.com/princeNFA/status/2128357609682125146) (2026-12-03)
@@ -1913,6 +1920,7 @@ total_mentions: 2094
 - [shushant_l](https://x.com/shushant_l/status/2071096264339620159) (2026-06-28)
 - [shushant_l](https://x.com/shushant_l/status/2078707411670704572) (2026-07-19)
 - [sigf_ai](https://x.com/sigf_ai/status/2106178810463023319) (2026-10-06)
+- [signara_si](https://x.com/signara_si/status/2138245840863215814) (2026-12-30)
 - [signulll](https://x.com/signulll/status/2109827986572890225) (2026-11-03)
 - [silvana_book](https://x.com/silvana_book/status/2075636698210324826) (2026-07-11)
 - [simon_mo_](https://x.com/simon_mo_/status/2123133742063706343) (2026-11-24)
@@ -1944,6 +1952,7 @@ total_mentions: 2094
 - [sudoingX](https://x.com/sudoingX/status/2032538498969030759) (2026-10-14)
 - [sudoingX](https://x.com/sudoingX/status/2081453712149721457) (2026-08-19)
 - [sudoingX](https://x.com/sudoingX/status/2100013545928933875) (2026-09-16)
+- [sujayath](https://x.com/sujayath/status/2137448817943523421) (2026-12-30)
 - [summeroff](https://x.com/summeroff/status/2109904231369195903) (2026-10-17)
 - [sundaebar_ai](https://x.com/sundaebar_ai/status/2077392523128132068) (2026-07-16)
 - [sundarpichai](https://x.com/sundarpichai/status/2095181765082292334) (2026-09-03)
@@ -2062,6 +2071,7 @@ total_mentions: 2094
 - [victorialslocum](https://x.com/victorialslocum/status/1993636038313443826) (2026-09-08)
 - [vincentweisser](https://x.com/vincentweisser/status/2085101151146696820) (2026-08-06)
 - [vincentweisser](https://x.com/vincentweisser/status/2104623970662371472) (2026-10-03)
+- [vipinxtwt](https://x.com/vipinxtwt/status/2138115364978639057) (2026-12-30)
 - [virtuals_io](https://x.com/virtuals_io/status/1881340149503857151) (2026-06-11)
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)
 - [virtuals_io](https://x.com/virtuals_io/status/2083239280508629254) (2026-08-02)

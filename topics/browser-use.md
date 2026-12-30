@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-07
 last_seen: 2026-12-30
-total_mentions: 80
+total_mentions: 83
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -22,6 +22,7 @@ total_mentions: 80
 - [EXM7777](https://x.com/EXM7777/status/2094425738778964465) (2026-09-01)
 - [Elizaveta_ai](https://x.com/Elizaveta_ai/status/2128449979106664504) (2026-12-04)
 - [Kimi_Moonshot](https://x.com/Kimi_Moonshot/status/2063990409903112344) (2026-06-09)
+- [Layton_Gott](https://x.com/Layton_Gott/status/2138054895617843340) (2026-12-30)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [Lummox_eth](https://x.com/Lummox_eth/status/2105607355262009622) (2026-10-02)
 - [MaxForAI](https://x.com/MaxForAI/status/2089184371886690760) (2026-08-17)
@@ -38,6 +39,7 @@ total_mentions: 80
 - [Ziven_Coder](https://x.com/Ziven_Coder/status/2113088158904840515) (2026-10-22)
 - [_vmlops](https://x.com/_vmlops/status/2055521746737156350) (2026-06-15)
 - [aaron_epstein](https://x.com/aaron_epstein/status/2114509061890998717) (2026-10-26)
+- [abacusai](https://x.com/abacusai/status/2120574161055633767) (2026-12-30)
 - [ai_300](https://x.com/ai_300/status/2108376911600578668) (2026-10-11)
 - [akothari](https://x.com/akothari/status/2112265602203336892) (2026-10-22)
 - [akshay_manglik](https://x.com/akshay_manglik/status/2114435444587065486) (2026-10-26)
@@ -71,6 +73,7 @@ total_mentions: 80
 - [panda_liyin](https://x.com/panda_liyin/status/2120555240898674907) (2026-11-14)
 - [paupaupampum](https://x.com/paupaupampum/status/2137633789224366398) (2026-12-30)
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
+- [s4yonnara](https://x.com/s4yonnara/status/2136930558898770430) (2026-12-30)
 - [sauda_coder](https://x.com/sauda_coder/status/2078463245657211007) (2026-07-20)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)
 - [thdxr](https://x.com/thdxr/status/2100288951978164647) (2026-09-19)

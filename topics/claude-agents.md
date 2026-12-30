@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 498
+total_mentions: 505
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -171,6 +171,7 @@ total_mentions: 498
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2120048838144909358) (2026-11-16)
 - [Scobleizer](https://x.com/Scobleizer/status/2070664770416754775) (2026-06-27)
 - [ShenSeanChen](https://x.com/ShenSeanChen/status/2124533366473023832) (2026-11-23)
+- [ShippedDesk](https://x.com/ShippedDesk/status/2137929018125009028) (2026-12-30)
 - [SimularAI](https://x.com/SimularAI/status/2113665077215625360) (2026-10-25)
 - [Steve8708](https://x.com/Steve8708/status/2077051086234685641) (2026-07-15)
 - [Suryanshti777](https://x.com/Suryanshti777/status/2081761224241627420) (2026-07-28)
@@ -357,6 +358,7 @@ total_mentions: 498
 - [johnwhereareu](https://x.com/johnwhereareu/status/2077603117928153169) (2026-07-16)
 - [josesilesdata](https://x.com/josesilesdata/status/2127466523849576715) (2026-12-01)
 - [jqdsouza](https://x.com/jqdsouza/status/2112552451547001218) (2026-10-21)
+- [justfuckpus](https://x.com/justfuckpus/status/2138142635365961898) (2026-12-30)
 - [karpathy](https://x.com/karpathy/status/2015883857489522876) (2026-09-19)
 - [kazutoyo](https://x.com/kazutoyo/status/2120247256981070328) (2026-11-11)
 - [kevindatas](https://x.com/kevindatas/status/2124505027880382512) (2026-11-28)
@@ -402,6 +404,7 @@ total_mentions: 498
 - [monterxbt](https://x.com/monterxbt/status/2132505943283810779) (2026-12-15)
 - [mr_mofun](https://x.com/mr_mofun/status/2133530353814192356) (2026-12-29)
 - [mvanhorn](https://x.com/mvanhorn/status/2129343316210950197) (2026-12-08)
+- [neki_tech](https://x.com/neki_tech/status/2138033261196767300) (2026-12-30)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2087218720594706679) (2026-08-13)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2093305554445738152) (2026-09-04)
 - [noisyb0y1](https://x.com/noisyb0y1/status/2100505456129019911) (2026-09-18)
@@ -458,6 +461,7 @@ total_mentions: 498
 - [stretchcloud](https://x.com/stretchcloud/status/2111630593679368210) (2026-10-19)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2108242267257307180) (2026-10-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
+- [swiftalwyn13](https://x.com/swiftalwyn13/status/2137945797090324543) (2026-12-30)
 - [tanayj](https://x.com/tanayj/status/2072108170080657729) (2026-07-01)
 - [tetsuoai](https://x.com/tetsuoai/status/2098199890237247578) (2026-09-11)
 - [theAgentFirm](https://x.com/theAgentFirm/status/2118508882536329522) (2026-11-09)
@@ -473,6 +477,7 @@ total_mentions: 498
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2081680037544427793) (2026-07-28)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2127707631313904087) (2026-12-02)
 - [timsneath](https://x.com/timsneath/status/2072479088661651612) (2026-07-02)
+- [tk103331](https://x.com/tk103331/status/2136722376125567374) (2026-12-30)
 - [tobiadonadon_](https://x.com/tobiadonadon_/status/2122454923103305879) (2026-11-17)
 - [tom_doerr](https://x.com/tom_doerr/status/2121471758234501493) (2026-11-14)
 - [trq212](https://x.com/trq212/status/1975243734083379662) (2026-12-08)
@@ -490,10 +495,12 @@ total_mentions: 498
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
 - [usenaive](https://x.com/usenaive/status/2126741636004933852) (2026-11-29)
 - [vercel_dev](https://x.com/vercel_dev/status/2065509970775519569) (2026-06-13)
+- [vipinxtwt](https://x.com/vipinxtwt/status/2138115364978639057) (2026-12-30)
 - [virgilxbt](https://x.com/virgilxbt/status/2092605992953332128) (2026-08-27)
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)
 - [wadefoster](https://x.com/wadefoster/status/2127830689961717796) (2026-12-05)
 - [web3_tech_](https://x.com/web3_tech_/status/2119670067172683833) (2026-11-09)
+- [xdimedu](https://x.com/xdimedu/status/2137939920148918737) (2026-12-30)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
 - [yurshevv](https://x.com/yurshevv/status/2113602375583719648) (2026-10-24)
 - [yurshevv](https://x.com/yurshevv/status/2119190722783981671) (2026-11-09)

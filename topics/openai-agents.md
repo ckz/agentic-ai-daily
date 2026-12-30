@@ -2,11 +2,12 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 156
+total_mentions: 158
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xDepressionn](https://x.com/0xDepressionn/status/2063987019068371128) (2026-06-10)
+- [0xDepressionn](https://x.com/0xDepressionn/status/2136537451229593848) (2026-12-30)
 - [0xSammy](https://x.com/0xSammy/status/1882500633573609980) (2026-06-08)
 - [0xchadx](https://x.com/0xchadx/status/2067862587174244810) (2026-06-19)
 - [0xvati](https://x.com/0xvati/status/2102325309978927184) (2026-09-23)
@@ -142,6 +143,7 @@ total_mentions: 156
 - [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [sharongoldman](https://x.com/sharongoldman/status/2085121826418831484) (2026-08-07)
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2089191836296654904) (2026-08-20)
+- [sorenxet](https://x.com/sorenxet/status/2138010641927434685) (2026-12-30)
 - [stretchcloud](https://x.com/stretchcloud/status/2111630593679368210) (2026-10-19)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2137737871457149362) (2026-12-29)

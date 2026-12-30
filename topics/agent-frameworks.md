@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 836
+total_mentions: 839
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -12,6 +12,7 @@ total_mentions: 836
 - [0xCarnagee](https://x.com/0xCarnagee/status/2111462832130654322) (2026-10-19)
 - [0xCodez](https://x.com/0xCodez/status/2071616173620240885) (2026-06-30)
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
+- [0xDepressionn](https://x.com/0xDepressionn/status/2136537451229593848) (2026-12-30)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0xMontBlanc](https://x.com/0xMontBlanc/status/2112208608104792401) (2026-10-20)
 - [0xMorlex](https://x.com/0xMorlex/status/2083551815895798048) (2026-08-02)
@@ -241,6 +242,7 @@ total_mentions: 836
 - [LailaMaryzn](https://x.com/LailaMaryzn/status/2125806875711332683) (2026-11-27)
 - [LangChain](https://x.com/LangChain/status/2127417454183801328) (2026-12-01)
 - [LangChain](https://x.com/LangChain/status/2128490777533653091) (2026-12-04)
+- [Layton_Gott](https://x.com/Layton_Gott/status/2138054895617843340) (2026-12-30)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2057515213314998328) (2026-06-27)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2058615544048451842) (2026-07-04)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
@@ -456,6 +458,7 @@ total_mentions: 836
 - [ataiiam](https://x.com/ataiiam/status/2106731156691615978) (2026-10-05)
 - [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
 - [augmentcode](https://x.com/augmentcode/status/2064401015957492202) (2026-06-10)
+- [awauihub](https://x.com/awauihub/status/2134879317851299959) (2026-12-30)
 - [axiomos_](https://x.com/axiomos_/status/2072983092365811940) (2026-07-04)
 - [axon402](https://x.com/axon402/status/2064629815961854211) (2026-06-11)
 - [badidoyo](https://x.com/badidoyo/status/2071821032114061798) (2026-06-30)

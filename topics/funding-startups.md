@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 1063
+total_mentions: 1069
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -488,10 +488,12 @@ total_mentions: 1063
 - [askOkara](https://x.com/askOkara/status/2089641580634476718) (2026-08-22)
 - [asklivermore](https://x.com/asklivermore/status/2092591892194381828) (2026-08-27)
 - [athanzxyt](https://x.com/athanzxyt/status/2067660560607613032) (2026-06-19)
+- [atomHQ](https://x.com/atomHQ/status/2132480058782859707) (2026-12-30)
 - [atul_rajput05](https://x.com/atul_rajput05/status/2106371536835981515) (2026-10-06)
 - [austin_rief](https://x.com/austin_rief/status/2106091150566142416) (2026-10-05)
 - [austinc3301](https://x.com/austinc3301/status/2095301497718448268) (2026-09-03)
 - [aw_trades_](https://x.com/aw_trades_/status/2073794807323889781) (2026-07-06)
+- [awauihub](https://x.com/awauihub/status/2134879317851299959) (2026-12-30)
 - [awwstn](https://x.com/awwstn/status/2067750610963939571) (2026-06-19)
 - [axi_master](https://x.com/axi_master/status/2067655053050352041) (2026-06-19)
 - [axisrobotics](https://x.com/axisrobotics/status/2081711331791827387) (2026-07-28)
@@ -515,6 +517,7 @@ total_mentions: 1063
 - [brainrulax](https://x.com/brainrulax/status/2087647943444832495) (2026-08-19)
 - [braveben](https://x.com/braveben/status/2091026231269658694) (2026-08-23)
 - [buckleycarlson](https://x.com/buckleycarlson/status/2105378542871798117) (2026-10-01)
+- [buidlrun](https://x.com/buidlrun/status/2137917223037489328) (2026-12-30)
 - [business](https://x.com/business/status/2063849595688407299) (2026-06-08)
 - [business](https://x.com/business/status/2064560376595804273) (2026-06-10)
 - [business](https://x.com/business/status/2089077253778915636) (2026-08-19)
@@ -690,6 +693,7 @@ total_mentions: 1063
 - [iam_elias1](https://x.com/iam_elias1/status/2062095528742240319) (2026-06-05)
 - [iamlukethedev](https://x.com/iamlukethedev/status/2112323816676528261) (2026-10-21)
 - [iamlukethedev](https://x.com/iamlukethedev/status/2121567368677818682) (2026-11-16)
+- [iamlukethedev](https://x.com/iamlukethedev/status/2138163082501439543) (2026-12-30)
 - [ianwong_](https://x.com/ianwong_/status/2098106891737977191) (2026-09-12)
 - [ibab](https://x.com/ibab/status/2087145290671468569) (2026-08-12)
 - [immortalhowwl](https://x.com/immortalhowwl/status/2127397566945923220) (2026-12-01)
@@ -772,6 +776,7 @@ total_mentions: 1063
 - [lightspeedvp](https://x.com/lightspeedvp/status/2070182060224852105) (2026-06-27)
 - [lillyemira](https://x.com/lillyemira/status/2106529187091935656) (2026-10-04)
 - [lilyjclifford](https://x.com/lilyjclifford/status/2115521147890520503) (2026-10-29)
+- [livekit](https://x.com/livekit/status/2121404683235279315) (2026-12-30)
 - [maheerpips](https://x.com/maheerpips/status/2102658482142949518) (2026-09-23)
 - [manikgupta](https://x.com/manikgupta/status/2122736720542396523) (2026-11-18)
 - [manxlab](https://x.com/manxlab/status/2104648664413012176) (2026-09-30)
@@ -993,6 +998,7 @@ total_mentions: 1063
 - [theaiportfolios](https://x.com/theaiportfolios/status/2074195013257273580) (2026-07-13)
 - [thechangj](https://x.com/thechangj/status/2109755308528762896) (2026-10-13)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2136886705693012458) (2026-12-29)
+- [theinformation](https://x.com/theinformation/status/2100563213821837485) (2026-12-30)
 - [thejessezhang](https://x.com/thejessezhang/status/2127522298920046753) (2026-12-01)
 - [thejustinguo](https://x.com/thejustinguo/status/2091322374327251027) (2026-08-23)
 - [thejustinwelsh](https://x.com/thejustinwelsh/status/2107078882843054454) (2026-10-08)

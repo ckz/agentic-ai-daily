@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 199
+total_mentions: 200
 
 ## Related Tweets
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
@@ -154,6 +154,7 @@ total_mentions: 199
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
 - [hot_town](https://x.com/hot_town/status/2084999228439376119) (2026-08-06)
 - [huxlab](https://x.com/huxlab/status/2089564429054554267) (2026-08-19)
+- [iamlukethedev](https://x.com/iamlukethedev/status/2138163082501439543) (2026-12-30)
 - [iiiichigo_chan](https://x.com/iiiichigo_chan/status/2097752959526330501) (2026-09-10)
 - [imsanzida](https://x.com/imsanzida/status/2128088181379838121) (2026-12-03)
 - [jnagal](https://x.com/jnagal/status/2113347021616943202) (2026-10-23)

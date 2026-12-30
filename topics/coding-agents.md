@@ -2,12 +2,13 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 314
+total_mentions: 323
 
 ## Related Tweets
 - [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
+- [0xDepressionn](https://x.com/0xDepressionn/status/2136537451229593848) (2026-12-30)
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
 - [0xSanabi](https://x.com/0xSanabi/status/2136144829155262623) (2026-12-29)
@@ -53,6 +54,7 @@ total_mentions: 314
 - [FareaNFts](https://x.com/FareaNFts/status/2072985538756317458) (2026-07-07)
 - [Fran_alex897](https://x.com/Fran_alex897/status/2124715358254948807) (2026-11-23)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2125652569779249416) (2026-11-26)
+- [GitTrend0x](https://x.com/GitTrend0x/status/2136356293103251546) (2026-12-30)
 - [GodsBoy7777](https://x.com/GodsBoy7777/status/2102146460821152070) (2026-09-22)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2122359038151106953) (2026-11-19)
 - [Greshamtrade](https://x.com/Greshamtrade/status/2113369499801960699) (2026-10-25)
@@ -67,6 +69,7 @@ total_mentions: 314
 - [ItsSnibby](https://x.com/ItsSnibby/status/2115465295502639441) (2026-10-29)
 - [KimiDevs](https://x.com/KimiDevs/status/2063981516708024369) (2026-06-15)
 - [LLMpsycho](https://x.com/LLMpsycho/status/2099473233787388049) (2026-09-20)
+- [Layton_Gott](https://x.com/Layton_Gott/status/2138054895617843340) (2026-12-30)
 - [LearnWithBrij](https://x.com/LearnWithBrij/status/2077255147772891306) (2026-07-15)
 - [LeoCreaIA](https://x.com/LeoCreaIA/status/2120143678039548236) (2026-11-14)
 - [LigengZhu](https://x.com/LigengZhu/status/2124840051461005318) (2026-11-29)
@@ -114,6 +117,7 @@ total_mentions: 314
 - [TheAhmadOsman](https://x.com/TheAhmadOsman/status/1993756423684264148) (2026-08-21)
 - [TheValueist](https://x.com/TheValueist/status/2072334968940900744) (2026-07-03)
 - [TimesOfAI_](https://x.com/TimesOfAI_/status/2085233016067211331) (2026-08-12)
+- [Tons_0f_fun](https://x.com/Tons_0f_fun/status/2135050173822709920) (2026-12-30)
 - [Viveksahu1215](https://x.com/Viveksahu1215/status/2131993514305274102) (2026-12-14)
 - [Voxyz_ai](https://x.com/Voxyz_ai/status/2089324197981950408) (2026-08-19)
 - [XFreeze](https://x.com/XFreeze/status/2065333739312590983) (2026-06-12)
@@ -234,6 +238,7 @@ total_mentions: 314
 - [lmoroney](https://x.com/lmoroney/status/2108071329790370027) (2026-11-04)
 - [m4lkxx](https://x.com/m4lkxx/status/2129576666959675669) (2026-12-09)
 - [m4lkxx](https://x.com/m4lkxx/status/2136746416424837380) (2026-12-29)
+- [maestrooth](https://x.com/maestrooth/status/2138258971626520867) (2026-12-30)
 - [mahanot_dikshit](https://x.com/mahanot_dikshit/status/2132731973378723957) (2026-12-16)
 - [marfinxx](https://x.com/marfinxx/status/2126670049217769860) (2026-12-05)
 - [martinfowler](https://x.com/martinfowler/status/2087173563144912985) (2026-08-12)
@@ -285,6 +290,7 @@ total_mentions: 314
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
 - [silasalberti](https://x.com/silasalberti/status/2101042815426060339) (2026-09-19)
 - [sonalshukla3377](https://x.com/sonalshukla3377/status/2077223722654834863) (2026-07-16)
+- [sorenxet](https://x.com/sorenxet/status/2138010641927434685) (2026-12-30)
 - [spreadjam](https://x.com/spreadjam/status/2131520587038367938) (2026-12-12)
 - [stephenhaney](https://x.com/stephenhaney/status/2122407657344762214) (2026-11-17)
 - [stretchcloud](https://x.com/stretchcloud/status/2079772421947560434) (2026-07-22)
@@ -301,6 +307,7 @@ total_mentions: 314
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2112926633594364248) (2026-10-23)
 - [thegreatest_sv](https://x.com/thegreatest_sv/status/2136538333924806879) (2026-12-29)
 - [thisguyknowsai](https://x.com/thisguyknowsai/status/2081680037544427793) (2026-07-28)
+- [tk103331](https://x.com/tk103331/status/2136722376125567374) (2026-12-30)
 - [tomgreenwald](https://x.com/tomgreenwald/status/2068008885018062868) (2026-06-20)
 - [trq212](https://x.com/trq212/status/1975243734083379662) (2026-12-08)
 - [unclejohnny101](https://x.com/unclejohnny101/status/2079728030310969809) (2026-07-22)
@@ -310,6 +317,8 @@ total_mentions: 314
 - [unicodef1wn](https://x.com/unicodef1wn/status/2082200846243143795) (2026-07-30)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2087461469881336049) (2026-08-13)
 - [unicodef1wn](https://x.com/unicodef1wn/status/2088581651332805021) (2026-08-22)
+- [unpaidalpha](https://x.com/unpaidalpha/status/2138213853787734043) (2026-12-30)
+- [unpaidalpha](https://x.com/unpaidalpha/status/2138213861719179419) (2026-12-30)
 - [vechainofficial](https://x.com/vechainofficial/status/2062450242360885371) (2026-06-09)
 - [vercel_dev](https://x.com/vercel_dev/status/2089828083415355806) (2026-08-25)
 - [vinhnx](https://x.com/vinhnx/status/2109084805753410029) (2026-10-25)

@@ -3,7 +3,9 @@
 Agentic AI Daily Research Script
 =================================
 Runs daily via cron to:
-1. Search X/Twitter via TweetAPI (tweetapi.com) for agentic AI content
+1. Search X/Twitter via TweetAPI (tweetapi.com) for agentic AI content,
+   plus one query per TRACKED_PROJECT and the ACP umbrella (see TRACKED_PROJECTS)
+1b. Pull GitHub stars/releases for tracked projects (free REST API)
 2. Check novelty against previous daily reports
 3. Write findings to daily/YYYY-MM-DD.md
 4. Update topic tracking in topics/*.md
@@ -20,7 +22,7 @@ import signal
 import logging
 import textwrap
 from pathlib import Path
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from collections import defaultdict
 
 import requests
@@ -42,6 +44,46 @@ BACKOFF_BASE = 5          # seconds, doubles each retry
 MIN_SEARCH_GAP = 12       # free plan: 5 searches/min — pace the daily queries
 
 TODAY = date.today().isoformat()  # YYYY-MM-DD
+SINCE_DAYS = 10                                   # project/ACP searches look back this far
+SINCE = (date.today() - timedelta(days=SINCE_DAYS)).isoformat()
+
+GITHUB_API = "https://api.github.com"
+
+# Named projects tracked on top of the general keyword searches (ACP ecosystem).
+# One X search per project (low-competition names -> no engagement floor) + GitHub
+# release/star signals. Add a project here and it is picked up everywhere.
+TRACKED_PROJECTS = [
+    {
+        "name": "Multica",
+        "tag": "Multica",
+        "query": f'"multica" (agent OR agents OR ACP OR daemon OR release OR "issue board") since:{SINCE}',
+        "repos": ["multica-ai/multica"],
+        "blurb": "Team workspace / issue board that drives coding agents over ACP",
+    },
+    {
+        "name": "OpenMausBot",
+        "tag": "OpenMausBot",
+        "query": f'"OpenMausBot" OR "MausBot" since:{SINCE}',
+        "repos": ["milind-soni/OpenMausBot"],
+        "blurb": "Open-source Grok Bot alternative; any ACP agent CLI can be the bot's brain",
+    },
+]
+
+# Umbrella query for the protocol itself (noisy acronym -> needs an engagement floor).
+ACP_QUERY = (
+    f'"Agent Client Protocol" OR "ACP agent" OR "ACP agents" OR "ACP client" OR agentclientprotocol.com '
+    f'since:{SINCE} min_faves:5'
+)
+ACP_REGISTRY_REPO = "agentclientprotocol/registry"   # counted, not release-tracked (ships many releases/day)
+ACP_PROTOCOL_REPO = "agentclientprotocol/agent-client-protocol"
+
+BASE_QUERIES = [
+    "agentic AI agent launch OR release OR announce min_faves:200",
+    "AI agent new product OR startup OR funding min_faves:100",
+    "Claude OR OpenAI OR Google agent tool OR coding agent min_faves:500",
+    "AI agents future OR MCP OR computer-use OR browser-use min_faves:300",
+    "agentic framework OR agent platform OR autonomous agent min_faves:100",
+]
 
 logging.basicConfig(
     level=logging.INFO,
@@ -190,35 +232,178 @@ def search_tweets(api_key: str, query: str, query_type: str = "Top") -> list:
     return []
 
 
-def run_all_searches(api_key: str) -> list:
-    """Execute all search queries and return deduplicated, engagement-sorted tweets."""
-    queries = [
-        "agentic AI agent launch OR release OR announce min_faves:200",
-        "AI agent new product OR startup OR funding min_faves:100",
-        "Claude OR OpenAI OR Google agent tool OR coding agent min_faves:500",
-        "AI agents future OR MCP OR computer-use OR browser-use min_faves:300",
-        "agentic framework OR agent platform OR autonomous agent min_faves:100",
-    ]
+def run_all_searches(api_key: str):
+    """
+    Execute all search queries (general keywords, ACP umbrella, one per tracked
+    project) and return (deduplicated engagement-sorted tweets, queries_run).
+    Tweets hit by a project query carry t["project"] = <Project Name> unless a
+    more specific project already claimed them.
+    """
+    plan = [(q, "Top", None) for q in BASE_QUERIES]
+    plan.append((ACP_QUERY, "Latest", "ACP"))
+    plan += [(p["query"], "Latest", p["name"]) for p in TRACKED_PROJECTS]
 
     all_tweets = {}  # id -> tweet dict  (dedup by ID)
+    queries_run = 0
 
-    for idx, query in enumerate(queries):
+    def claim(tweets, project):
+        for t in tweets:
+            tid = t.get("id")
+            if not tid:
+                continue
+            if tid in all_tweets:
+                # Named project beats the generic "ACP" label
+                if project in {p["name"] for p in TRACKED_PROJECTS}:
+                    all_tweets[tid]["project"] = project
+                continue
+            if project:
+                t["project"] = project
+            all_tweets[tid] = t
+
+    for idx, (query, qtype, project) in enumerate(plan):
         try:
-            tweets = search_tweets(api_key, query, query_type="Top")
-            for t in tweets:
-                tid = t.get("id")
-                if tid and tid not in all_tweets:
-                    all_tweets[tid] = t
+            claim(search_tweets(api_key, query, query_type=qtype), project)
+            queries_run += 1
         except Exception as exc:
             log.error("Search failed for query '%s': %s", query[:50], exc)
         # Free plan allows 5 searches/minute — pace the queries
-        if idx < len(queries) - 1:
+        if idx < len(plan) - 1:
             time.sleep(MIN_SEARCH_GAP)
 
     # Sort by likeCount descending
     sorted_tweets = sorted(all_tweets.values(), key=lambda t: int(t.get("likeCount") or 0), reverse=True)
-    log.info("Total deduplicated tweets: %d", len(sorted_tweets))
-    return sorted_tweets
+    log.info("Total deduplicated tweets: %d (%d/%d queries ok)", len(sorted_tweets), queries_run, len(plan))
+    return sorted_tweets, queries_run
+
+
+# ---------------------------------------------------------------------------
+# GitHub signals for tracked projects (stars + releases) — free REST, PAT optional
+# ---------------------------------------------------------------------------
+
+def _gh_get(url: str, pat: str):
+    headers = {"Accept": "application/vnd.github+json"}
+    if pat:
+        headers["Authorization"] = f"Bearer {pat}"
+    try:
+        resp = requests.get(url, headers=headers, timeout=API_TIMEOUT)
+        if resp.status_code != 200:
+            log.warning("GitHub %s -> HTTP %d", url.replace(GITHUB_API, ""), resp.status_code)
+            return None
+        return resp.json()
+    except requests.exceptions.RequestException as exc:
+        log.warning("GitHub request failed for %s: %s", url, exc)
+        return None
+
+
+def fetch_github_signals(pat: str = "") -> dict:
+    """
+    For each tracked project: stars, latest release, releases in the SINCE window,
+    plus ACP protocol release and registry agent count. Never raises.
+    """
+    protocol = {"releases": []}
+    repo = _gh_get(f"{GITHUB_API}/repos/{ACP_PROTOCOL_REPO}", pat)
+    protocol["stars"] = (repo or {}).get("stargazers_count")
+    for r in _gh_get(f"{GITHUB_API}/repos/{ACP_PROTOCOL_REPO}/releases?per_page=10", pat) or []:
+        d = (r.get("published_at") or "")[:10]
+        protocol["releases"].append({"tag": r.get("tag_name"), "date": d, "url": r.get("html_url")})
+    protocol["releases"] = [x for x in protocol["releases"] if not str(x["tag"]).startswith("schema")]
+    protocol["latest"] = protocol["releases"][0] if protocol["releases"] else None
+    protocol["recent"] = [x for x in protocol["releases"] if x["date"] >= SINCE]
+
+    registry_agents = None
+    items = _gh_get(f"{GITHUB_API}/repos/{ACP_REGISTRY_REPO}/contents/", pat)
+    if isinstance(items, list):
+        registry_agents = sum(
+            1 for i in items
+            if i.get("type") == "dir" and not str(i.get("name", "")).startswith((".", "_"))
+        )
+
+    projects = []
+    for p in TRACKED_PROJECTS:
+        info = {"name": p["name"], "tag": p["tag"], "blurb": p["blurb"], "repos": [], "recent_releases": []}
+        for slug in p["repos"]:
+            repo = _gh_get(f"{GITHUB_API}/repos/{slug}", pat) or {}
+            ri = {
+                "slug": slug,
+                "url": f"https://github.com/{slug}",
+                "stars": repo.get("stargazers_count"),
+                "pushed": (repo.get("pushed_at") or "")[:10],
+                "latest": None,
+            }
+            for r in _gh_get(f"{GITHUB_API}/repos/{slug}/releases?per_page=30", pat) or []:
+                d = (r.get("published_at") or "")[:10]
+                rel = {"tag": r.get("tag_name"), "date": d, "url": r.get("html_url"), "prerelease": bool(r.get("prerelease"))}
+                if not ri["latest"] and d:
+                    ri["latest"] = rel
+                if d >= SINCE:
+                    info["recent_releases"].append(dict(rel, repo=slug))
+            info["repos"].append(ri)
+        info["recent_releases"].sort(key=lambda x: x["date"], reverse=True)
+        projects.append(info)
+
+    return {"projects": projects, "protocol": protocol, "registry_agents": registry_agents}
+
+
+def build_project_section(tweets: list, novelty_map: dict, gh: dict) -> list:
+    """Markdown lines for the tracked-project / ACP section of the daily report."""
+    L = []
+    L.append("## 🧭 Tracked Projects — ACP ecosystem")
+    L.append("")
+    L.append(f"Named projects plus the Agent Client Protocol (ACP) itself. X search window: last {SINCE_DAYS} days; "
+             "release data from the GitHub API.")
+    L.append("")
+
+    proto = gh.get("protocol", {})
+    reg = gh.get("registry_agents")
+    latest = proto.get("latest")
+    L.append("### Agent Client Protocol (ACP)")
+    L.append("")
+    L.append(f"- Spec/SDK: [{ACP_PROTOCOL_REPO}](https://github.com/{ACP_PROTOCOL_REPO})"
+             f" — ⭐ {proto.get('stars', '?'):,} stars" if isinstance(proto.get("stars"), int) else
+             f"- Spec/SDK: [{ACP_PROTOCOL_REPO}](https://github.com/{ACP_PROTOCOL_REPO})")
+    if latest:
+        new_rel = ", ".join(f"[{x['tag']}]({x['url']})" for x in proto.get("recent", [])) or "none in window"
+        L.append(f"- Latest release: [{latest['tag']}]({latest['url']}) ({latest['date']}) — in window: {new_rel}")
+    L.append(f"- Agents in ACP Registry: **{reg}** ([registry]({f'https://github.com/{ACP_REGISTRY_REPO}'}))"
+             if reg is not None else f"- Agents in ACP Registry: _unavailable_")
+    L.append("")
+
+    for p in gh.get("projects", []):
+        L.append(f"### {p['name']}")
+        L.append("")
+        L.append(f"_{p['blurb']}_")
+        L.append("")
+        for ri in p["repos"]:
+            stars = f"{ri['stars']:,}" if isinstance(ri.get("stars"), int) else "?"
+            lat = ri.get("latest")
+            lat_s = f"[{lat['tag']}]({lat['url']}) ({lat['date']})" if lat else "_no releases_"
+            L.append(f"- [{ri['slug']}]({ri['url']}) — ⭐ {stars} · last push {ri['pushed'] or '?'} · latest {lat_s}")
+        rels = p.get("recent_releases", [])[:8]
+        if rels:
+            L.append(f"- Releases in last {SINCE_DAYS} days: **{len(p.get('recent_releases', []))}** — "
+                     + ", ".join(f"[{x['tag']}]({x['url']})" for x in rels))
+        L.append("")
+
+    # Only posts not already in a previous report; the rest would repeat every day
+    # for the whole look-back window.
+    proj_tweets = [t for t in tweets if t.get("project")]
+    fresh = [t for t in proj_tweets if novelty_map.get(t.get("id", ""), "🆕 NEW") != "♻️ KNOWN"]
+    if proj_tweets:
+        L.append(f"### X chatter (last {SINCE_DAYS} days)")
+        L.append("")
+        L.append(f"{len(fresh)} new to this report, {len(proj_tweets) - len(fresh)} already covered earlier.")
+        L.append("")
+        for t in fresh[:30]:
+            author = t.get("author", {}).get("userName", "unknown")
+            url = t.get("url", "")
+            created = (t.get("createdAt") or "")[:10]
+            likes = int(t.get("likeCount") or 0)
+            L.append(f"- **{t['project']}** · @{author} ({created}) ❤️ {likes:,} — [{extract_title(t)[:80]}]({url})")
+        L.append("")
+    else:
+        L.append("_No X posts matched the tracked project names in the window._")
+        L.append("")
+    return L
 
 
 # ---------------------------------------------------------------------------
@@ -316,6 +501,7 @@ def extract_topics(tweets: list) -> dict:
         ("agent-frameworks", [r'\bframework\b', r'\blanggraph\b', r'\bcrewai\b', r'\bautogen\b', r'\bagent builder\b', r'\bagent platform\b']),
         ("funding-startups", [r'\bfunding\b', r'\braised?\b.*\$\d', r'\bseed\b', r'\bseries [abc]\b', r'\bstartup\b']),
         ("multi-agent", [r'\bmulti.agent\b', r'\bswarm\b', r'\bagent.team\b', r'\bagent collaborat']),
+        ("acp", [r'\bacp\b', r'agent client protocol', r'agentclientprotocol', r'\bmultica\b', r'\bmausbot\b']),
     ]
 
     topics = {}
@@ -457,6 +643,10 @@ def extract_tags(tweet: dict) -> str:
         tags.append("OpenAI")
     if "coding" in text_lower or "code" in text_lower:
         tags.append("CodingAgent")
+    if re.search(r'\bacp\b|agent client protocol|agentclientprotocol|multica|mausbot', text_lower):
+        tags.append("ACP")
+    if tweet.get("project"):
+        tags.append(tweet["project"])
     # Dedupe and format
     seen = set()
     unique = []
@@ -483,7 +673,7 @@ def why_it_matters(tweet: dict) -> str:
     return f"Shared by {author} — adds to the daily agentic AI discourse."
 
 
-def build_markdown_report(tweets: list, novelty_map: dict, previous: dict) -> str:
+def build_markdown_report(tweets: list, novelty_map: dict, previous: dict, queries_run: int, gh: dict) -> str:
     """Build the full daily report markdown."""
     # Classify tweets
     new_tweets = []
@@ -514,7 +704,8 @@ def build_markdown_report(tweets: list, novelty_map: dict, previous: dict) -> st
     lines.append(f"new_findings: {new_count}")
     lines.append(f"known_findings: {known_count}")
     lines.append(f"novelty_score: {novelty_score}%")
-    lines.append("queries_run: 5")
+    lines.append(f"queries_run: {queries_run}")
+    lines.append(f"tracked_projects: {len(TRACKED_PROJECTS)}")
     lines.append("---")
     lines.append("")
     lines.append(f"# 🤖 Agentic AI Daily — {TODAY}")
@@ -522,6 +713,9 @@ def build_markdown_report(tweets: list, novelty_map: dict, previous: dict) -> st
     lines.append("## 📊 Daily Summary")
     lines.append(summary)
     lines.append("")
+
+    # --- Tracked projects / ACP ---
+    lines.extend(build_project_section(tweets, novelty_map, gh))
 
     # --- New Findings ---
     lines.append("## 🆕 New Findings")
@@ -743,7 +937,7 @@ def main():
 
     # Run searches
     try:
-        tweets = run_all_searches(api_key)
+        tweets, queries_run = run_all_searches(api_key)
     except Exception as exc:
         error_msg = f"API search failed: {exc}"
         log.error(error_msg)
@@ -769,8 +963,11 @@ def main():
 
     new_count = sum(1 for v in novelty_map.values() if v == "🆕 NEW")
 
+    # GitHub signals for tracked projects (never fatal)
+    gh = fetch_github_signals(env.get("GITHUB_PAT", ""))
+
     # Generate report
-    report = build_markdown_report(tweets, novelty_map, previous)
+    report = build_markdown_report(tweets, novelty_map, previous, queries_run, gh)
     report_path = DAILY_DIR / f"{TODAY}.md"
     report_path.write_text(report, encoding="utf-8")
     log.info("Report written to %s", report_path)

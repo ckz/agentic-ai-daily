@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-05
 last_seen: 2026-12-30
-total_mentions: 542
+total_mentions: 546
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -19,6 +19,7 @@ total_mentions: 542
 - [0xCodila](https://x.com/0xCodila/status/2086870655719371248) (2026-08-12)
 - [0xCodila](https://x.com/0xCodila/status/2091693218668630471) (2026-08-31)
 - [0xCodila](https://x.com/0xCodila/status/2137291519581106209) (2026-12-29)
+- [0xDepressionn](https://x.com/0xDepressionn/status/2136537451229593848) (2026-12-30)
 - [0xMovez](https://x.com/0xMovez/status/2072317067689152585) (2026-07-04)
 - [0xMovez](https://x.com/0xMovez/status/2080646952069288055) (2026-07-27)
 - [0xMovez](https://x.com/0xMovez/status/2126337525581050102) (2026-11-28)
@@ -279,6 +280,7 @@ total_mentions: 542
 - [ashpreetbedi](https://x.com/ashpreetbedi/status/1910741767177068565) (2026-12-13)
 - [asmah2107](https://x.com/asmah2107/status/2062870047903605109) (2026-06-06)
 - [atullchaurasia](https://x.com/atullchaurasia/status/2127670311185207422) (2026-12-06)
+- [awauihub](https://x.com/awauihub/status/2134879317851299959) (2026-12-30)
 - [basdotio](https://x.com/basdotio/status/2036001176509141385) (2026-11-23)
 - [beamnxw](https://x.com/beamnxw/status/2081324327899746541) (2026-08-02)
 - [beamnxw](https://x.com/beamnxw/status/2093054521056665983) (2026-08-30)
@@ -430,6 +432,7 @@ total_mentions: 542
 - [plusxbt](https://x.com/plusxbt/status/2123119657565737278) (2026-11-19)
 - [polydao](https://x.com/polydao/status/2066048742625821003) (2026-06-14)
 - [poteto](https://x.com/poteto/status/2090141955695198633) (2026-08-20)
+- [praweshm12](https://x.com/praweshm12/status/2135066463417565219) (2026-12-30)
 - [priors_trade](https://x.com/priors_trade/status/2113914433466486996) (2026-10-28)
 - [promptparag](https://x.com/promptparag/status/2064311991842574695) (2026-06-10)
 - [rcbregman](https://x.com/rcbregman/status/2094019390270312719) (2026-09-01)
@@ -483,6 +486,7 @@ total_mentions: 542
 - [starmexxx](https://x.com/starmexxx/status/2089399623106355708) (2026-08-18)
 - [stretchcloud](https://x.com/stretchcloud/status/2073597735371182133) (2026-07-05)
 - [stretchcloud](https://x.com/stretchcloud/status/2074649666608840706) (2026-07-08)
+- [sujayath](https://x.com/sujayath/status/2137448817943523421) (2026-12-30)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2077724941198533011) (2026-07-17)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2078449718414180393) (2026-07-19)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2087879344664240167) (2026-08-15)

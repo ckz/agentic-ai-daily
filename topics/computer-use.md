@@ -2,7 +2,7 @@
 
 first_seen: 2026-06-06
 last_seen: 2026-12-30
-total_mentions: 242
+total_mentions: 243
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -196,6 +196,7 @@ total_mentions: 242
 - [pierceboggan](https://x.com/pierceboggan/status/2105740520828043738) (2026-10-03)
 - [pratikg](https://x.com/pratikg/status/2116215929961124106) (2026-11-04)
 - [pratikg](https://x.com/pratikg/status/2116383901115711897) (2026-11-04)
+- [praweshm12](https://x.com/praweshm12/status/2135066463417565219) (2026-12-30)
 - [realfxw](https://x.com/realfxw/status/2109577342179844369) (2026-10-13)
 - [rerosillo](https://x.com/rerosillo/status/2118157267925156018) (2026-11-05)
 - [rileybrown](https://x.com/rileybrown/status/2097080191163998488) (2026-09-08)
