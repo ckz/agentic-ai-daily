@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 323
+last_seen: 2026-12-31
+total_mentions: 328
 
 ## Related Tweets
 - [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
@@ -15,6 +15,7 @@ total_mentions: 323
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0xsoul](https://x.com/0xsoul/status/2124485659041604080) (2026-11-27)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2116168249486323780) (2026-11-05)
+- [AKhomssi](https://x.com/AKhomssi/status/2138472209861501267) (2026-12-31)
 - [AforeVC](https://x.com/AforeVC/status/2124914525355028494) (2026-11-24)
 - [AiNicolas75316](https://x.com/AiNicolas75316/status/2079199374819914080) (2026-07-22)
 - [Aiswarya_Sankar](https://x.com/Aiswarya_Sankar/status/2117309482430812348) (2026-11-04)
@@ -51,6 +52,7 @@ total_mentions: 323
 - [Divyyanshishrma](https://x.com/Divyyanshishrma/status/2076991866935845287) (2026-07-15)
 - [Divyyanshishrma](https://x.com/Divyyanshishrma/status/2119052020418240692) (2026-11-08)
 - [EXM7777](https://x.com/EXM7777/status/2086512844594679820) (2026-08-14)
+- [EssenseViral](https://x.com/EssenseViral/status/2138417438509457621) (2026-12-31)
 - [FareaNFts](https://x.com/FareaNFts/status/2072985538756317458) (2026-07-07)
 - [Fran_alex897](https://x.com/Fran_alex897/status/2124715358254948807) (2026-11-23)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2125652569779249416) (2026-11-26)
@@ -195,6 +197,8 @@ total_mentions: 323
 - [ethrenity](https://x.com/ethrenity/status/2126009178715984013) (2026-11-27)
 - [evilrabbit_](https://x.com/evilrabbit_/status/2116581580995194985) (2026-11-01)
 - [expo](https://x.com/expo/status/2111093147103310022) (2026-10-17)
+- [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976441790557) (2026-12-31)
+- [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976475336919) (2026-12-31)
 - [figma](https://x.com/figma/status/2112669039009104059) (2026-10-21)
 - [finkd](https://x.com/finkd/status/2085080750034940201) (2026-08-06)
 - [firstadopter](https://x.com/firstadopter/status/2110528384807956680) (2026-10-15)
@@ -229,6 +233,7 @@ total_mentions: 323
 - [kimmonismus](https://x.com/kimmonismus/status/2090814903133098211) (2026-09-19)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2019152438910165393) (2026-06-13)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2099714012867178531) (2026-09-19)
+- [kqyno7](https://x.com/kqyno7/status/2135511582046388578) (2026-12-31)
 - [kunal_twts](https://x.com/kunal_twts/status/2117248781947462008) (2026-11-08)
 - [leerob](https://x.com/leerob/status/2089169319099777364) (2026-08-17)
 - [lemondooe](https://x.com/lemondooe/status/2073312103167840581) (2026-07-04)

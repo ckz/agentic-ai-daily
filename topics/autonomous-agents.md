@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 2104
+last_seen: 2026-12-31
+total_mentions: 2110
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -39,6 +39,7 @@ total_mentions: 2104
 - [0xCodez](https://x.com/0xCodez/status/2137230898768568536) (2026-12-29)
 - [0xCodez](https://x.com/0xCodez/status/2137619388945604997) (2026-12-29)
 - [0xCodez](https://x.com/0xCodez/status/2137946611636490336) (2026-12-30)
+- [0xCodez](https://x.com/0xCodez/status/2138366337223414102) (2026-12-31)
 - [0xCodila](https://x.com/0xCodila/status/2074639576107274693) (2026-07-08)
 - [0xCodila](https://x.com/0xCodila/status/2080689998848778523) (2026-07-25)
 - [0xCodila](https://x.com/0xCodila/status/2081068276977672340) (2026-07-26)
@@ -135,6 +136,7 @@ total_mentions: 2104
 - [AIdanSolves](https://x.com/AIdanSolves/status/2073162229533262290) (2026-07-04)
 - [AIonBase_](https://x.com/AIonBase_/status/2019752568595833185) (2026-07-10)
 - [AIonBase_](https://x.com/AIonBase_/status/2073063036789952819) (2026-07-04)
+- [AKhomssi](https://x.com/AKhomssi/status/2138472209861501267) (2026-12-31)
 - [ANUBISCHAIN_](https://x.com/ANUBISCHAIN_/status/2072571906138706359) (2026-07-02)
 - [APompliano](https://x.com/APompliano/status/2079571863642984883) (2026-07-25)
 - [AYi_AInotes](https://x.com/AYi_AInotes/status/2098777470040183030) (2026-09-13)
@@ -509,6 +511,7 @@ total_mentions: 2104
 - [He1s_Sammy](https://x.com/He1s_Sammy/status/2112909335705571593) (2026-10-24)
 - [HedgieMarkets](https://x.com/HedgieMarkets/status/2022417260418122119) (2026-09-12)
 - [HedgieMarkets](https://x.com/HedgieMarkets/status/2062198862090023293) (2026-06-08)
+- [HedgieMarkets](https://x.com/HedgieMarkets/status/2130069562750099533) (2026-12-31)
 - [HermesWatcher](https://x.com/HermesWatcher/status/2093891066508517425) (2026-09-06)
 - [HermesWatcher](https://x.com/HermesWatcher/status/2103031686418006166) (2026-09-25)
 - [Hesamation](https://x.com/Hesamation/status/2112174731415924749) (2026-10-20)
@@ -732,6 +735,7 @@ total_mentions: 2104
 - [OpenAI](https://x.com/OpenAI/status/2090165328290701800) (2026-08-20)
 - [OpenAgents](https://x.com/OpenAgents/status/2067700091750879691) (2026-06-19)
 - [OpenBMB](https://x.com/OpenBMB/status/2096970974247956501) (2026-09-08)
+- [OpenBMB](https://x.com/OpenBMB/status/2138104001665310735) (2026-12-31)
 - [OpenWorldsAI](https://x.com/OpenWorldsAI/status/2077049628399112697) (2026-07-15)
 - [OptimaiNetwork](https://x.com/OptimaiNetwork/status/1937325015055368583) (2026-07-10)
 - [OptimaiNetwork](https://x.com/OptimaiNetwork/status/2014178144429723810) (2026-06-10)
@@ -1715,6 +1719,7 @@ total_mentions: 2104
 - [nicbstme](https://x.com/nicbstme/status/2084918378368471150) (2026-08-06)
 - [nichxbt](https://x.com/nichxbt/status/2071763989030478016) (2026-07-01)
 - [nickcammarata](https://x.com/nickcammarata/status/2110757819427574056) (2026-10-18)
+- [nicosbuild](https://x.com/nicosbuild/status/2118442642828656804) (2026-12-31)
 - [nikesharora](https://x.com/nikesharora/status/2097775700627578963) (2026-09-16)
 - [nikesharora](https://x.com/nikesharora/status/2114372350707986492) (2026-10-26)
 - [ninjaa_xyz](https://x.com/ninjaa_xyz/status/2124111523618382065) (2026-11-23)
@@ -2044,6 +2049,7 @@ total_mentions: 2104
 - [triptitips](https://x.com/triptitips/status/2120855495603011589) (2026-11-16)
 - [triptitips](https://x.com/triptitips/status/2124115165977428052) (2026-11-22)
 - [triptitips](https://x.com/triptitips/status/2125578767657791789) (2026-12-02)
+- [triptitips](https://x.com/triptitips/status/2138233990272385142) (2026-12-31)
 - [trreo7](https://x.com/trreo7/status/2122342232158277998) (2026-11-22)
 - [trreo7](https://x.com/trreo7/status/2125073055361995137) (2026-11-26)
 - [trythreews](https://x.com/trythreews/status/2075519714890334698) (2026-07-12)

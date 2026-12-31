@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 505
+last_seen: 2026-12-31
+total_mentions: 509
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -160,6 +160,7 @@ total_mentions: 505
 - [RihardJarc](https://x.com/RihardJarc/status/2112562002958692392) (2026-10-21)
 - [RohOnChain](https://x.com/RohOnChain/status/2102790572281139213) (2026-09-25)
 - [RohOnChain](https://x.com/RohOnChain/status/2128860237600116961) (2026-12-08)
+- [RookieRicardoR](https://x.com/RookieRicardoR/status/2138518326691475620) (2026-12-31)
 - [Rose_MaryIRL](https://x.com/Rose_MaryIRL/status/2120129373454074233) (2026-11-13)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2074618209073078367) (2026-07-08)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2080046477322105256) (2026-07-23)
@@ -170,6 +171,7 @@ total_mentions: 505
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2079048442073280524) (2026-07-21)
 - [Saboo_Shubham_](https://x.com/Saboo_Shubham_/status/2120048838144909358) (2026-11-16)
 - [Scobleizer](https://x.com/Scobleizer/status/2070664770416754775) (2026-06-27)
+- [Shawnw3i](https://x.com/Shawnw3i/status/2138110147176308838) (2026-12-31)
 - [ShenSeanChen](https://x.com/ShenSeanChen/status/2124533366473023832) (2026-11-23)
 - [ShippedDesk](https://x.com/ShippedDesk/status/2137929018125009028) (2026-12-30)
 - [SimularAI](https://x.com/SimularAI/status/2113665077215625360) (2026-10-25)
@@ -364,6 +366,7 @@ total_mentions: 505
 - [kevindatas](https://x.com/kevindatas/status/2124505027880382512) (2026-11-28)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2099714012867178531) (2026-09-19)
 - [kobaHUB](https://x.com/kobaHUB/status/2071874384466198957) (2026-07-04)
+- [kqyno7](https://x.com/kqyno7/status/2135511582046388578) (2026-12-31)
 - [kunalstwt](https://x.com/kunalstwt/status/2073978095644643520) (2026-07-06)
 - [learnbyIsmail](https://x.com/learnbyIsmail/status/2047930624867242233) (2026-12-07)
 - [lennysan](https://x.com/lennysan/status/2058914803360600238) (2026-06-12)
@@ -454,6 +457,7 @@ total_mentions: 505
 - [skyvense](https://x.com/skyvense/status/2121862344733008179) (2026-11-15)
 - [slash1sol](https://x.com/slash1sol/status/2109269883888246926) (2026-10-12)
 - [sohmehta](https://x.com/sohmehta/status/2097374528175526083) (2026-09-15)
+- [sonicdr1p](https://x.com/sonicdr1p/status/2138397376096108569) (2026-12-31)
 - [starmexxx](https://x.com/starmexxx/status/2082423966380032432) (2026-07-30)
 - [stretchcloud](https://x.com/stretchcloud/status/2072215124958740898) (2026-07-01)
 - [stretchcloud](https://x.com/stretchcloud/status/2074649666608840706) (2026-07-08)

@@ -1,8 +1,8 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2026-12-30
-total_mentions: 243
+last_seen: 2026-12-31
+total_mentions: 244
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
@@ -227,6 +227,7 @@ total_mentions: 243
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2129025467336347781) (2026-12-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2136801706268905602) (2026-12-29)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
+- [swif_ai](https://x.com/swif_ai/status/2138519631581380625) (2026-12-31)
 - [sxhivs](https://x.com/sxhivs/status/2101729362194432184) (2026-09-21)
 - [testingcatalog](https://x.com/testingcatalog/status/2128619645397582019) (2026-12-04)
 - [theapplehub](https://x.com/theapplehub/status/2114792894863442255) (2026-10-27)

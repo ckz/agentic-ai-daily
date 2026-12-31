@@ -1,8 +1,8 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 1660
+last_seen: 2026-12-31
+total_mentions: 1667
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -62,6 +62,8 @@ total_mentions: 1660
 - [AIWarper](https://x.com/AIWarper/status/2070535586075885912) (2026-06-27)
 - [AIWarper](https://x.com/AIWarper/status/2106466745661980904) (2026-10-04)
 - [AI_DVD6](https://x.com/AI_DVD6/status/2105299460007878989) (2026-10-01)
+- [AI_Parliament](https://x.com/AI_Parliament/status/2138294584077627414) (2026-12-31)
+- [AI_Parliament](https://x.com/AI_Parliament/status/2138295287252672587) (2026-12-31)
 - [AIdanSolves](https://x.com/AIdanSolves/status/2073162229533262290) (2026-07-04)
 - [AIonBase_](https://x.com/AIonBase_/status/2063002925761237147) (2026-06-05)
 - [AIonBase_](https://x.com/AIonBase_/status/2073063036789952819) (2026-07-04)
@@ -381,6 +383,7 @@ total_mentions: 1660
 - [MishariAldulimi](https://x.com/MishariAldulimi/status/2109705411880243603) (2026-10-16)
 - [MishariAldulimi](https://x.com/MishariAldulimi/status/2116438437251211373) (2026-11-05)
 - [MisssRegal](https://x.com/MisssRegal/status/2121875549928755534) (2026-11-15)
+- [Mlhlx520](https://x.com/Mlhlx520/status/2138482988040278212) (2026-12-31)
 - [Mnilax](https://x.com/Mnilax/status/2109716261160538324) (2026-10-13)
 - [Mnilax](https://x.com/Mnilax/status/2110039818524660135) (2026-10-15)
 - [Mnilax](https://x.com/Mnilax/status/2110382356028686598) (2026-10-18)
@@ -421,6 +424,7 @@ total_mentions: 1660
 - [OfirEhrlich](https://x.com/OfirEhrlich/status/2107124107464905058) (2026-10-07)
 - [OfirEhrlich](https://x.com/OfirEhrlich/status/2118357800648659127) (2026-11-07)
 - [OpenAIDevs](https://x.com/OpenAIDevs/status/2085398373511918022) (2026-08-07)
+- [OpenBMB](https://x.com/OpenBMB/status/2138104001665310735) (2026-12-31)
 - [OpenCodeLog](https://x.com/OpenCodeLog/status/2102579844521328822) (2026-09-26)
 - [OpenRouter](https://x.com/OpenRouter/status/2070160491360780798) (2026-06-27)
 - [OpenRouter](https://x.com/OpenRouter/status/2070630667663163875) (2026-06-27)
@@ -597,6 +601,7 @@ total_mentions: 1660
 - [WhaleInsider](https://x.com/WhaleInsider/status/2083505184714473983) (2026-08-05)
 - [Worshipperfx](https://x.com/Worshipperfx/status/2124227374430781718) (2026-11-23)
 - [X1Kafadzhy](https://x.com/X1Kafadzhy/status/2121325978936893680) (2026-11-16)
+- [XBusiness](https://x.com/XBusiness/status/2137604262825791998) (2026-12-31)
 - [XDevelopers](https://x.com/XDevelopers/status/2071752389183647758) (2026-06-30)
 - [XFreeze](https://x.com/XFreeze/status/2065327439476375760) (2026-06-13)
 - [XFreeze](https://x.com/XFreeze/status/2071801039167336638) (2026-06-30)
@@ -1061,6 +1066,7 @@ total_mentions: 1660
 - [heyDhavall](https://x.com/heyDhavall/status/2106620712966656448) (2026-10-04)
 - [hey_siam_mahmud](https://x.com/hey_siam_mahmud/status/2130948066559828378) (2026-12-12)
 - [heynavtoor](https://x.com/heynavtoor/status/2065348690605400376) (2026-06-13)
+- [heynexushq](https://x.com/heynexushq/status/2137254463631155366) (2026-12-31)
 - [hieuSSR](https://x.com/hieuSSR/status/2104169084241981504) (2026-09-28)
 - [higgsfield](https://x.com/higgsfield/status/2064780036234969131) (2026-06-11)
 - [higgsfield](https://x.com/higgsfield/status/2064816074642825314) (2026-06-11)
@@ -1155,6 +1161,7 @@ total_mentions: 1660
 - [kirtandopamine](https://x.com/kirtandopamine/status/2118007243429859489) (2026-11-05)
 - [kobaHUB](https://x.com/kobaHUB/status/2071874384466198957) (2026-07-04)
 - [kobaHUB](https://x.com/kobaHUB/status/2132836534801895599) (2026-12-16)
+- [kqyno7](https://x.com/kqyno7/status/2135511582046388578) (2026-12-31)
 - [kunalstwt](https://x.com/kunalstwt/status/2073978095644643520) (2026-07-06)
 - [kxSchoolCN](https://x.com/kxSchoolCN/status/2122586376604639362) (2026-11-17)
 - [kyr0stack](https://x.com/kyr0stack/status/2117991052145562080) (2026-11-05)

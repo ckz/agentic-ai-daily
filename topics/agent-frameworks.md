@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 839
+last_seen: 2026-12-31
+total_mentions: 840
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -34,6 +34,7 @@ total_mentions: 839
 - [AI_in_Asia](https://x.com/AI_in_Asia/status/2073665028629090615) (2026-07-05)
 - [AIatMeta](https://x.com/AIatMeta/status/2090505413817246050) (2026-08-23)
 - [AIonBase_](https://x.com/AIonBase_/status/2019752568595833185) (2026-07-10)
+- [AKhomssi](https://x.com/AKhomssi/status/2138472209861501267) (2026-12-31)
 - [ANUBISCHAIN_](https://x.com/ANUBISCHAIN_/status/2072571906138706359) (2026-07-02)
 - [APACwebaijobs](https://x.com/APACwebaijobs/status/2064977490213474577) (2026-06-11)
 - [APompliano](https://x.com/APompliano/status/2079571863642984883) (2026-07-25)

@@ -1,8 +1,8 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-30
-total_mentions: 1069
+last_seen: 2026-12-31
+total_mentions: 1071
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
@@ -828,6 +828,7 @@ total_mentions: 1069
 - [nick_realm_01](https://x.com/nick_realm_01/status/2110215203506037029) (2026-10-14)
 - [nickshirleyy](https://x.com/nickshirleyy/status/2005557376288784872) (2026-10-16)
 - [nicochristie](https://x.com/nicochristie/status/2093729344871170219) (2026-08-30)
+- [nicosbuild](https://x.com/nicosbuild/status/2118442642828656804) (2026-12-31)
 - [noah_schochet](https://x.com/noah_schochet/status/2077044441978737104) (2026-07-17)
 - [ns123abc](https://x.com/ns123abc/status/2108070503931936780) (2026-10-09)
 - [ns123abc](https://x.com/ns123abc/status/2120279588324647007) (2026-11-11)
@@ -932,6 +933,7 @@ total_mentions: 1069
 - [sflorimm](https://x.com/sflorimm/status/2087060630696042736) (2026-08-14)
 - [sflorimm](https://x.com/sflorimm/status/2127086374952050858) (2026-11-30)
 - [sfstandard](https://x.com/sfstandard/status/2104769166087426388) (2026-10-01)
+- [shannholmberg](https://x.com/shannholmberg/status/2136524672112202017) (2026-12-31)
 - [sharfovii](https://x.com/sharfovii/status/2133855180764389702) (2026-12-19)
 - [shmidtqq](https://x.com/shmidtqq/status/2074446282303639911) (2026-07-09)
 - [shriram_s](https://x.com/shriram_s/status/2120612005686255994) (2026-11-12)
