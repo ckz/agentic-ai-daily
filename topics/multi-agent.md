@@ -1,13 +1,14 @@
 # Multi Agent
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 548
+last_seen: 2027-01-01
+total_mentions: 552
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2111462832130654322) (2026-10-19)
 - [0xCodez](https://x.com/0xCodez/status/2079234800766816633) (2026-07-21)
@@ -107,6 +108,7 @@ total_mentions: 548
 - [CristianRus4](https://x.com/CristianRus4/status/2108272899287380381) (2026-10-12)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2066212008782172238) (2026-06-19)
 - [DAIEvolutionHub](https://x.com/DAIEvolutionHub/status/2078888332424348158) (2026-07-22)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2137913332233380036) (2027-01-01)
 - [DanKornas](https://x.com/DanKornas/status/2063154157511418092) (2026-06-06)
 - [DanKornas](https://x.com/DanKornas/status/2072195733927706691) (2026-07-01)
 - [DanKornas](https://x.com/DanKornas/status/2077488623125971059) (2026-07-16)
@@ -320,6 +322,7 @@ total_mentions: 548
 - [dkare1009](https://x.com/dkare1009/status/2073383916832985331) (2026-07-05)
 - [dkare1009](https://x.com/dkare1009/status/2087577350779379866) (2026-08-14)
 - [dschwarz26](https://x.com/dschwarz26/status/2093352278627684644) (2026-08-29)
+- [duhlessAI](https://x.com/duhlessAI/status/2134571988836393017) (2027-01-01)
 - [e_opore](https://x.com/e_opore/status/2073977846448451776) (2026-07-06)
 - [e_opore](https://x.com/e_opore/status/2077277237334757636) (2026-07-16)
 - [e_opore](https://x.com/e_opore/status/2077591797727887532) (2026-07-22)
@@ -344,6 +347,7 @@ total_mentions: 548
 - [exQUIZitely](https://x.com/exQUIZitely/status/2099121418092900473) (2026-09-14)
 - [expertwith_AI](https://x.com/expertwith_AI/status/2070094109109567845) (2026-06-27)
 - [f3m1da](https://x.com/f3m1da/status/2119777054333837628) (2026-11-13)
+- [fifa23hung](https://x.com/fifa23hung/status/2138677260848664663) (2027-01-01)
 - [forecast_agents](https://x.com/forecast_agents/status/2079822864614555806) (2026-07-22)
 - [georges_petrov](https://x.com/georges_petrov/status/2125258745676439700) (2026-11-26)
 - [ghumare64](https://x.com/ghumare64/status/2107329844912754918) (2026-10-10)

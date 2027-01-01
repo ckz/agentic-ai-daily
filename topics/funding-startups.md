@@ -1,11 +1,12 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 1071
+last_seen: 2027-01-01
+total_mentions: 1073
 
 ## Related Tweets
 - [0x0simba_eth](https://x.com/0x0simba_eth/status/2118895661722616112) (2026-11-07)
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xDith](https://x.com/0xDith/status/2109736269110726786) (2026-10-13)
 - [0xMovez](https://x.com/0xMovez/status/2115870373300326503) (2026-10-31)
@@ -743,6 +744,7 @@ total_mentions: 1071
 - [kathrynwu1](https://x.com/kathrynwu1/status/2108633616741785725) (2026-10-12)
 - [katibmoe](https://x.com/katibmoe/status/2127825428555428028) (2026-12-02)
 - [kenziyuliu](https://x.com/kenziyuliu/status/2122755334305669625) (2026-11-30)
+- [kenzo_officialr](https://x.com/kenzo_officialr/status/2138802887115366909) (2027-01-01)
 - [khemraj57_](https://x.com/khemraj57_/status/2066358919690404087) (2026-06-15)
 - [khodeSL](https://x.com/khodeSL/status/2120435717251781068) (2026-11-12)
 - [khodeSL](https://x.com/khodeSL/status/2121527775374807509) (2026-11-15)

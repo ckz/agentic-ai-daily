@@ -1,13 +1,14 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 840
+last_seen: 2027-01-01
+total_mentions: 843
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xBurdete](https://x.com/0xBurdete/status/2135045204151296071) (2026-12-29)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2111462832130654322) (2026-10-19)
 - [0xCodez](https://x.com/0xCodez/status/2071616173620240885) (2026-06-30)
@@ -112,6 +113,7 @@ total_mentions: 840
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
 - [Da7_Tech](https://x.com/Da7_Tech/status/2101526202783576510) (2026-09-20)
 - [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2137913332233380036) (2027-01-01)
 - [DailyDoseOfDS_](https://x.com/DailyDoseOfDS_/status/2065728394084626773) (2026-06-19)
 - [DamiDefi](https://x.com/DamiDefi/status/2034210979475788197) (2026-06-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2037456942684332232) (2026-07-10)
@@ -536,6 +538,7 @@ total_mentions: 840
 - [dr_cintas](https://x.com/dr_cintas/status/2077450639068553433) (2026-07-16)
 - [dr_cintas](https://x.com/dr_cintas/status/2082568767586894179) (2026-07-31)
 - [du_yilun](https://x.com/du_yilun/status/2111143189222404427) (2026-10-17)
+- [duhlessAI](https://x.com/duhlessAI/status/2134571988836393017) (2027-01-01)
 - [e4ma_officiall](https://x.com/e4ma_officiall/status/2102372289383661675) (2026-09-24)
 - [e_opore](https://x.com/e_opore/status/2073977846448451776) (2026-07-06)
 - [e_opore](https://x.com/e_opore/status/2077277237334757636) (2026-07-16)

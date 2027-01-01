@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 2110
+last_seen: 2027-01-01
+total_mentions: 2114
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -372,6 +372,7 @@ total_mentions: 2110
 - [DJiafei](https://x.com/DJiafei/status/2133937246763929628) (2026-12-19)
 - [DOLAK1NG](https://x.com/DOLAK1NG/status/2000543960943530044) (2026-08-22)
 - [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2132995278001057822) (2026-12-17)
+- [DailyDarkWeb](https://x.com/DailyDarkWeb/status/2137913332233380036) (2027-01-01)
 - [DamiDefi](https://x.com/DamiDefi/status/2034210979475788197) (2026-06-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2037456942684332232) (2026-07-10)
 - [DamiDefi](https://x.com/DamiDefi/status/2064977686263714069) (2026-06-15)
@@ -1081,6 +1082,7 @@ total_mentions: 2110
 - [aiteachme_ai](https://x.com/aiteachme_ai/status/2086981606355419606) (2026-08-11)
 - [aiwayworld](https://x.com/aiwayworld/status/2084886653458591789) (2026-08-06)
 - [aiwithaman](https://x.com/aiwithaman/status/2135589584830611539) (2026-12-30)
+- [aiwithaman](https://x.com/aiwithaman/status/2138298145088131348) (2027-01-01)
 - [aiwithjainam](https://x.com/aiwithjainam/status/2069338947701080150) (2026-06-28)
 - [aiwithshriom](https://x.com/aiwithshriom/status/2136667342927225202) (2026-12-29)
 - [ajay4ai](https://x.com/ajay4ai/status/2086871658070167843) (2026-08-11)
@@ -1290,6 +1292,7 @@ total_mentions: 2110
 - [cyrilXBT](https://x.com/cyrilXBT/status/2085683119320133685) (2026-08-08)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2091746572086206737) (2026-08-24)
 - [d_vuln](https://x.com/d_vuln/status/2065305823631294810) (2026-06-12)
+- [dahaozi130](https://x.com/dahaozi130/status/2138615179097301485) (2027-01-01)
 - [dair_ai](https://x.com/dair_ai/status/2028480209033568475) (2026-06-13)
 - [dair_ai](https://x.com/dair_ai/status/2081560214554419700) (2026-07-27)
 - [dair_ai](https://x.com/dair_ai/status/2081770344952803628) (2026-07-28)
@@ -1358,6 +1361,7 @@ total_mentions: 2110
 - [dr_cintas](https://x.com/dr_cintas/status/2082568767586894179) (2026-07-31)
 - [dschwarz26](https://x.com/dschwarz26/status/2093352278627684644) (2026-08-29)
 - [du_yilun](https://x.com/du_yilun/status/2111143189222404427) (2026-10-17)
+- [duhlessAI](https://x.com/duhlessAI/status/2134571988836393017) (2027-01-01)
 - [duty_1g](https://x.com/duty_1g/status/2091195144863158517) (2026-08-24)
 - [e4ma_officiall](https://x.com/e4ma_officiall/status/2101889325449261187) (2026-09-21)
 - [e4ma_officiall](https://x.com/e4ma_officiall/status/2102372289383661675) (2026-09-24)

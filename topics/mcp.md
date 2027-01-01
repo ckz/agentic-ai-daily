@@ -1,11 +1,12 @@
 # Mcp
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 1667
+last_seen: 2027-01-01
+total_mentions: 1672
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
 - [0xCodez](https://x.com/0xCodez/status/2072293908546035801) (2026-07-02)
 - [0xCodez](https://x.com/0xCodez/status/2074865699214741897) (2026-07-09)
@@ -456,6 +457,7 @@ total_mentions: 1667
 - [QuantIndicator](https://x.com/QuantIndicator/status/2099518866799898755) (2026-09-16)
 - [QuiverQuant](https://x.com/QuiverQuant/status/2097413194406891566) (2026-09-09)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2129165422322675820) (2026-12-08)
+- [RealMarvelX](https://x.com/RealMarvelX/status/2138309433088176195) (2027-01-01)
 - [Replit](https://x.com/Replit/status/2108705386886742349) (2026-10-10)
 - [Revolt_Fi](https://x.com/Revolt_Fi/status/2079266777163522467) (2026-07-21)
 - [RhysSullivan](https://x.com/RhysSullivan/status/2073538819132207489) (2026-07-05)
@@ -881,6 +883,7 @@ total_mentions: 1667
 - [cyrilXBT](https://x.com/cyrilXBT/status/2083762211718394276) (2026-08-03)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2085683119320133685) (2026-08-08)
 - [cyrilXBT](https://x.com/cyrilXBT/status/2124771209753887155) (2026-11-23)
+- [dahaozi130](https://x.com/dahaozi130/status/2138615179097301485) (2027-01-01)
 - [dair_ai](https://x.com/dair_ai/status/2097022152088445034) (2026-09-08)
 - [damkina7](https://x.com/damkina7/status/2124495648489623579) (2026-11-23)
 - [dan__rosenthal](https://x.com/dan__rosenthal/status/2115156692627251542) (2026-10-28)
@@ -1152,6 +1155,7 @@ total_mentions: 1667
 - [karpathy](https://x.com/karpathy/status/2015883857489522876) (2026-09-19)
 - [kedaya](https://x.com/kedaya/status/2121358945721717132) (2026-11-14)
 - [kenonews](https://x.com/kenonews/status/2131908347100037630) (2026-12-14)
+- [kenzo_officialr](https://x.com/kenzo_officialr/status/2138802887115366909) (2027-01-01)
 - [kevindatas](https://x.com/kevindatas/status/2124505027880382512) (2026-11-28)
 - [kevinzhow](https://x.com/kevinzhow/status/2105187162069291334) (2026-10-01)
 - [kgoedecke](https://x.com/kgoedecke/status/2116671954166129052) (2026-11-01)
@@ -1419,6 +1423,7 @@ total_mentions: 1667
 - [s4yonnara](https://x.com/s4yonnara/status/2126423937085239706) (2026-11-30)
 - [s4yonnara](https://x.com/s4yonnara/status/2126780551722074207) (2026-11-30)
 - [s4yonnara](https://x.com/s4yonnara/status/2128595950113271816) (2026-12-10)
+- [s4yonnara](https://x.com/s4yonnara/status/2128959268816822336) (2027-01-01)
 - [s4yonnara](https://x.com/s4yonnara/status/2130408460462547356) (2026-12-11)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2099927513346547961) (2026-09-16)
 - [sabanci_ata](https://x.com/sabanci_ata/status/2100107329614016540) (2026-09-16)

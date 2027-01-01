@@ -1,10 +1,11 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 328
+last_seen: 2027-01-01
+total_mentions: 333
 
 ## Related Tweets
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xBurdete](https://x.com/0xBurdete/status/2136127307504930836) (2026-12-30)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2123097957792727122) (2026-12-19)
@@ -65,6 +66,7 @@ total_mentions: 328
 - [HermesWatcher](https://x.com/HermesWatcher/status/2117859453496389694) (2026-11-04)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2078813116377502120) (2026-07-30)
 - [HeyAnjula](https://x.com/HeyAnjula/status/2079614749575413866) (2026-07-22)
+- [ImVibhek](https://x.com/ImVibhek/status/2138531791971442773) (2027-01-01)
 - [InduTripat82427](https://x.com/InduTripat82427/status/2071608488791548064) (2026-06-30)
 - [IntCyberDigest](https://x.com/IntCyberDigest/status/2071971609183678544) (2026-07-01)
 - [Investingcom](https://x.com/Investingcom/status/2117023594513338615) (2026-11-05)
@@ -101,6 +103,7 @@ total_mentions: 328
 - [Promixyz](https://x.com/Promixyz/status/2107053360700375520) (2026-10-12)
 - [QodoAI](https://x.com/QodoAI/status/2130794481368609016) (2026-12-18)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2129165422322675820) (2026-12-08)
+- [RealMarvelX](https://x.com/RealMarvelX/status/2138309433088176195) (2027-01-01)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2102318232296415677) (2026-09-29)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112449992346517755) (2026-10-23)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
@@ -156,6 +159,7 @@ total_mentions: 328
 - [boss_leo_liu](https://x.com/boss_leo_liu/status/2130271276753457356) (2026-12-09)
 - [braintrust](https://x.com/braintrust/status/2095537795838144919) (2026-09-09)
 - [business](https://x.com/business/status/2116754642222616835) (2026-11-02)
+- [caiojanguas](https://x.com/caiojanguas/status/2138859009058754826) (2027-01-01)
 - [calbuldelis69](https://x.com/calbuldelis69/status/2109705355798384767) (2026-10-13)
 - [candyyueliu](https://x.com/candyyueliu/status/2062178835689623592) (2026-06-29)
 - [cb_doge](https://x.com/cb_doge/status/2098446690806362589) (2026-09-15)
@@ -199,6 +203,7 @@ total_mentions: 328
 - [expo](https://x.com/expo/status/2111093147103310022) (2026-10-17)
 - [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976441790557) (2026-12-31)
 - [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976475336919) (2026-12-31)
+- [fifa23hung](https://x.com/fifa23hung/status/2138677260848664663) (2027-01-01)
 - [figma](https://x.com/figma/status/2112669039009104059) (2026-10-21)
 - [finkd](https://x.com/finkd/status/2085080750034940201) (2026-08-06)
 - [firstadopter](https://x.com/firstadopter/status/2110528384807956680) (2026-10-15)

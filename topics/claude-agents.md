@@ -1,12 +1,13 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2026-12-31
-total_mentions: 509
+last_seen: 2027-01-01
+total_mentions: 515
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
 - [0xBarrry](https://x.com/0xBarrry/status/2065734574009975050) (2026-06-14)
+- [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
 - [0xCarnagee](https://x.com/0xCarnagee/status/2126043975534461087) (2026-11-30)
 - [0xCodez](https://x.com/0xCodez/status/2065097407965127142) (2026-06-12)
 - [0xCodez](https://x.com/0xCodez/status/2074527573116133425) (2026-07-08)
@@ -96,6 +97,7 @@ total_mentions: 509
 - [FutureStacked](https://x.com/FutureStacked/status/2074159794030604515) (2026-07-07)
 - [GauriTripa94282](https://x.com/GauriTripa94282/status/2128437188652335394) (2026-12-04)
 - [GergelyOrosz](https://x.com/GergelyOrosz/status/2125652569779249416) (2026-11-26)
+- [GokuiMax](https://x.com/GokuiMax/status/2138843585114218996) (2027-01-01)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2072410041945075729) (2026-07-04)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2074600211364692029) (2026-07-08)
 - [GoogleCloudTech](https://x.com/GoogleCloudTech/status/2080708199594823736) (2026-07-25)
@@ -109,6 +111,7 @@ total_mentions: 509
 - [HoodieFade_](https://x.com/HoodieFade_/status/2119824593753956844) (2026-11-10)
 - [HowToPrompt__](https://x.com/HowToPrompt__/status/2089180119973990492) (2026-08-19)
 - [HuggingPapers](https://x.com/HuggingPapers/status/2065062300218749172) (2026-06-13)
+- [ImVibhek](https://x.com/ImVibhek/status/2138531791971442773) (2027-01-01)
 - [InduTripat82427](https://x.com/InduTripat82427/status/2071608488791548064) (2026-06-30)
 - [IntCyberDigest](https://x.com/IntCyberDigest/status/2073709900820099232) (2026-07-06)
 - [Investingcom](https://x.com/Investingcom/status/2117023594513338615) (2026-11-05)
@@ -363,6 +366,7 @@ total_mentions: 509
 - [justfuckpus](https://x.com/justfuckpus/status/2138142635365961898) (2026-12-30)
 - [karpathy](https://x.com/karpathy/status/2015883857489522876) (2026-09-19)
 - [kazutoyo](https://x.com/kazutoyo/status/2120247256981070328) (2026-11-11)
+- [kenzo_officialr](https://x.com/kenzo_officialr/status/2138802887115366909) (2027-01-01)
 - [kevindatas](https://x.com/kevindatas/status/2124505027880382512) (2026-11-28)
 - [kloss_xyz](https://x.com/kloss_xyz/status/2099714012867178531) (2026-09-19)
 - [kobaHUB](https://x.com/kobaHUB/status/2071874384466198957) (2026-07-04)
@@ -388,6 +392,7 @@ total_mentions: 509
 - [masahirochaen](https://x.com/masahirochaen/status/2108420294570574068) (2026-10-13)
 - [matei_zaharia](https://x.com/matei_zaharia/status/2065827057624605146) (2026-06-14)
 - [meow2149](https://x.com/meow2149/status/2130928527495311397) (2026-12-11)
+- [migtissera](https://x.com/migtissera/status/2138677142246641983) (2027-01-01)
 - [mika_systems](https://x.com/mika_systems/status/2119080680021692927) (2026-11-08)
 - [mikefutia](https://x.com/mikefutia/status/2069488510424531371) (2026-06-27)
 - [mikenevermiss](https://x.com/mikenevermiss/status/2072358721821221212) (2026-07-02)
@@ -503,6 +508,7 @@ total_mentions: 509
 - [virgilxbt](https://x.com/virgilxbt/status/2092605992953332128) (2026-08-27)
 - [virtuals_io](https://x.com/virtuals_io/status/2063654910995145209) (2026-06-11)
 - [wadefoster](https://x.com/wadefoster/status/2127830689961717796) (2026-12-05)
+- [warrendary](https://x.com/warrendary/status/2138590097331384786) (2027-01-01)
 - [web3_tech_](https://x.com/web3_tech_/status/2119670067172683833) (2026-11-09)
 - [xdimedu](https://x.com/xdimedu/status/2137939920148918737) (2026-12-30)
 - [xsmryze](https://x.com/xsmryze/status/2113273069099688435) (2026-10-23)
