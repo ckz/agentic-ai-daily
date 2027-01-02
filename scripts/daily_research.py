@@ -21,6 +21,7 @@ import json
 import signal
 import logging
 import textwrap
+import base64
 from pathlib import Path
 from datetime import datetime, date, timedelta
 from collections import defaultdict
@@ -98,6 +99,38 @@ logging.basicConfig(
     handlers=[logging.StreamHandler(sys.stdout)],
 )
 log = logging.getLogger("daily_research")
+
+# ---------------------------------------------------------------------------
+# Secret hygiene: every secret this script loads is registered here and a logging
+# filter scrubs it from all log output, so a token can never reach stdout, the
+# cron transcript or ~/.hermes/sessions even if some code path prints it.
+# ---------------------------------------------------------------------------
+
+_SECRET_VALUES = []
+
+
+class _SecretRedactor(logging.Filter):
+    """Mask any registered secret value that shows up in a log record."""
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        message = record.getMessage()
+        redacted = message
+        for secret in _SECRET_VALUES:
+            if secret and secret in redacted:
+                redacted = redacted.replace(secret, "<redacted>")
+        if redacted != message:
+            record.msg = redacted
+            record.args = ()
+        return True
+
+
+def register_secret(value: str) -> None:
+    value = (value or "").strip()
+    if len(value) >= 8 and value not in _SECRET_VALUES:
+        _SECRET_VALUES.append(value)
+
+
+log.addFilter(_SecretRedactor())
 
 # ---------------------------------------------------------------------------
 # Env-file parsing (no dotenv dependency)
@@ -868,15 +901,35 @@ def build_error_report(error_msg: str) -> str:
 # Git operations
 # ---------------------------------------------------------------------------
 
+def _git_auth_env(pat: str) -> dict:
+    """Return a process env that authenticates git to GitHub over HTTPS.
+
+    The token travels as a GIT_CONFIG_* environment entry (git >= 2.31), so it
+    never appears in argv, in the remote URL, in .git/config or in any log line.
+    """
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    pat = (pat or "").strip()
+    if pat:
+        basic = base64.b64encode(f"x-access-token:{pat}".encode()).decode()
+        env.update({
+            "GIT_CONFIG_COUNT": "1",
+            "GIT_CONFIG_KEY_0": "http.https://github.com/.extraheader",
+            "GIT_CONFIG_VALUE_0": f"AUTHORIZATION: basic {basic}",
+        })
+    return env
+
+
 def git_commit_and_push(report_path: str, new_count: int):
     """Stage, commit, and push the daily report and any topic changes."""
     import subprocess
 
     cwd = str(REPO_DIR)
 
-    def run(cmd: str):
+    def run(cmd: str, env=None):
         log.info("git: %s", cmd)
-        result = subprocess.run(cmd, shell=True, cwd=cwd, capture_output=True, text=True, timeout=60)
+        result = subprocess.run(cmd, shell=True, cwd=cwd, capture_output=True, text=True,
+                                timeout=60, env=env)
         if result.returncode != 0:
             log.warning("git stderr: %s", result.stderr.strip())
         return result
@@ -896,21 +949,16 @@ def git_commit_and_push(report_path: str, new_count: int):
     commit_msg = f"📅 daily report: {TODAY} — {new_count} new findings"
     run(f'git commit -m "{commit_msg}"')
 
-    # Push using PAT
+    # Push. The PAT (if present) is passed through the process environment only —
+    # it must never be embedded in the remote URL or the command line.
     env = parse_env(ENV_FILE)
-    pat = env.get("GITHUB_PAT", "")
-    if pat:
-        # Set remote URL with PAT for push
-        run(f'git remote set-url origin https://ckz:{pat}@github.com/ckz/agentic-ai-daily.git')
-
-    result = run("git push origin main")
+    register_secret(env.get("GITHUB_PAT", ""))
+    register_secret(env.get("TWEETAPI_API_KEY", ""))
+    result = run("git push origin main", env=_git_auth_env(env.get("GITHUB_PAT", "")))
     if result.returncode == 0:
         log.info("Pushed successfully.")
     else:
         log.error("Push failed: %s", result.stderr.strip())
-
-    # Clean PAT from remote URL for security
-    run("git remote set-url origin https://github.com/ckz/agentic-ai-daily.git")
 
 
 # ---------------------------------------------------------------------------
@@ -925,6 +973,8 @@ def main():
     # Load API key
     env = parse_env(ENV_FILE)
     api_key = load_api_key(env)
+    register_secret(api_key)
+    register_secret(env.get("GITHUB_PAT", ""))
     if not api_key:
         error_msg = "TWEETAPI_API_KEY not found in ~/.openclaw/.env, ~/.hermes/.env, or environment"
         log.error(error_msg)
