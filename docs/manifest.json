@@ -1,6 +1,22 @@
 {
   "reports": [
     {
+      "date": "2027-01-02",
+      "filename": "2027-01-02.md",
+      "url": "https://github.com/ckz/agentic-ai-daily/blob/main/daily/2027-01-02.md",
+      "summary": "Key themes today:",
+      "tweet_count": 198,
+      "topics": [
+        "Daily Summary",
+        "Tracked Projects — ACP ecosystem",
+        "🆕 New Findings",
+        "Updates (known topics with new developments)",
+        "♻️ Known / Ongoing",
+        "Trending Topics Today",
+        "All Sources"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "filename": "2027-01-01.md",
       "url": "https://github.com/ckz/agentic-ai-daily/blob/main/daily/2027-01-01.md",
@@ -3021,27 +3037,27 @@
   "topics": [
     {
       "name": "Daily Summary",
-      "count": 195
+      "count": 196
     },
     {
       "name": "🆕 New Findings",
-      "count": 195
+      "count": 196
     },
     {
       "name": "Trending Topics Today",
-      "count": 195
+      "count": 196
     },
     {
       "name": "All Sources",
-      "count": 195
+      "count": 196
     },
     {
       "name": "Updates (known topics with new developments)",
-      "count": 194
+      "count": 195
     },
     {
       "name": "♻️ Known / Ongoing",
-      "count": 194
+      "count": 195
     },
     {
       "name": "⚠️ Error",
@@ -3049,17 +3065,17 @@
     },
     {
       "name": "Tracked Projects — ACP ecosystem",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Action Required",
       "count": 1
     }
   ],
-  "last_updated": "2027-01-01T08:03:11Z",
+  "last_updated": "2027-01-02T08:03:14Z",
   "stats": {
-    "total_reports": 204,
+    "total_reports": 205,
     "topics_tracked": 9,
-    "days_active": 214
+    "days_active": 215
   }
 }
