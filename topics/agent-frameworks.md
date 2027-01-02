@@ -1,8 +1,8 @@
 # Agent Frameworks
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
-total_mentions: 843
+last_seen: 2027-01-02
+total_mentions: 845
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -417,6 +417,7 @@ total_mentions: 843
 - [aaron520bin](https://x.com/aaron520bin/status/2116737284603257259) (2026-11-01)
 - [abhishek__AI](https://x.com/abhishek__AI/status/2068588008648142910) (2026-06-21)
 - [adriablancafort](https://x.com/adriablancafort/status/2071688701651108309) (2026-06-30)
+- [adrienrusso](https://x.com/adrienrusso/status/2139112721891360819) (2027-01-02)
 - [adxtyahq](https://x.com/adxtyahq/status/2062090077296283932) (2026-06-08)
 - [afahmy_dev](https://x.com/afahmy_dev/status/2085986863119040984) (2026-08-08)
 - [agenticbrew](https://x.com/agenticbrew/status/2072848219084910646) (2026-07-03)
@@ -702,6 +703,7 @@ total_mentions: 843
 - [praneethsamine](https://x.com/praneethsamine/status/2123296390050652520) (2026-11-19)
 - [princeNFA](https://x.com/princeNFA/status/2115674627313692811) (2026-10-29)
 - [princeNFA](https://x.com/princeNFA/status/2128718823960215782) (2026-12-04)
+- [prmartinow](https://x.com/prmartinow/status/2138966277595017261) (2027-01-02)
 - [profacer_w](https://x.com/profacer_w/status/2117847006118838529) (2026-11-04)
 - [py_kanade0404](https://x.com/py_kanade0404/status/2079825109083467821) (2026-07-22)
 - [radiyal_agency](https://x.com/radiyal_agency/status/2072183621176504669) (2026-07-01)

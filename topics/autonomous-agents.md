@@ -1,8 +1,8 @@
 # Autonomous Agents
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
-total_mentions: 2114
+last_seen: 2027-01-02
+total_mentions: 2121
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2077535896497471597) (2026-07-20)
@@ -40,6 +40,8 @@ total_mentions: 2114
 - [0xCodez](https://x.com/0xCodez/status/2137619388945604997) (2026-12-29)
 - [0xCodez](https://x.com/0xCodez/status/2137946611636490336) (2026-12-30)
 - [0xCodez](https://x.com/0xCodez/status/2138366337223414102) (2026-12-31)
+- [0xCodez](https://x.com/0xCodez/status/2138788570433241193) (2027-01-02)
+- [0xCodez](https://x.com/0xCodez/status/2139081100504744388) (2027-01-02)
 - [0xCodila](https://x.com/0xCodila/status/2074639576107274693) (2026-07-08)
 - [0xCodila](https://x.com/0xCodila/status/2080689998848778523) (2026-07-25)
 - [0xCodila](https://x.com/0xCodila/status/2081068276977672340) (2026-07-26)
@@ -88,6 +90,7 @@ total_mentions: 2114
 - [0xSilver_Time](https://x.com/0xSilver_Time/status/2120360374084284537) (2026-11-13)
 - [0xSlyth](https://x.com/0xSlyth/status/2070124131207860577) (2026-06-27)
 - [0xWassie](https://x.com/0xWassie/status/2115526580445340110) (2026-11-03)
+- [0x_Discover](https://x.com/0x_Discover/status/2138937169687257253) (2027-01-02)
 - [0x_aster](https://x.com/0x_aster/status/2106467164408758656) (2026-10-06)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0x_tisha](https://x.com/0x_tisha/status/2126540460739190989) (2026-12-04)
@@ -544,6 +547,7 @@ total_mentions: 2114
 - [HyperionXTrade](https://x.com/HyperionXTrade/status/2066015535045992470) (2026-06-14)
 - [Hyre_agent](https://x.com/Hyre_agent/status/2073731051676123633) (2026-07-06)
 - [Hyre_agent](https://x.com/Hyre_agent/status/2073779014041489821) (2026-07-06)
+- [IBKR](https://x.com/IBKR/status/2115534471315571198) (2027-01-02)
 - [IFM_AI](https://x.com/IFM_AI/status/2095497035806113861) (2026-09-04)
 - [ILITY_xyz](https://x.com/ILITY_xyz/status/2117988327257211363) (2026-11-05)
 - [ILITY_xyz](https://x.com/ILITY_xyz/status/2118215867611709724) (2026-11-05)
@@ -800,6 +804,7 @@ total_mentions: 2114
 - [RashTechAI](https://x.com/RashTechAI/status/2120384521984200735) (2026-11-11)
 - [Rawan_INJ](https://x.com/Rawan_INJ/status/2079272865883475988) (2026-07-21)
 - [RayRedacted](https://x.com/RayRedacted/status/2108483392492781823) (2026-10-16)
+- [RealMarvelX](https://x.com/RealMarvelX/status/2138882772701708609) (2027-01-02)
 - [RegalosDigitals](https://x.com/RegalosDigitals/status/2089474441105260582) (2026-08-23)
 - [Revolt_Fi](https://x.com/Revolt_Fi/status/2079266777163522467) (2026-07-21)
 - [Ric_RTP](https://x.com/Ric_RTP/status/2079941508807921958) (2026-07-23)
@@ -1068,6 +1073,7 @@ total_mentions: 2114
 - [agentsmaxxing](https://x.com/agentsmaxxing/status/2080221158981710246) (2026-07-24)
 - [agtprpnabsrdty](https://x.com/agtprpnabsrdty/status/2083646314282139701) (2026-08-02)
 - [ahatamiz1](https://x.com/ahatamiz1/status/2113344049784799378) (2026-10-23)
+- [ai_explorer25](https://x.com/ai_explorer25/status/2138891110412136801) (2027-01-02)
 - [ai_for_success](https://x.com/ai_for_success/status/2062984524968218690) (2026-06-08)
 - [aicryptoboss](https://x.com/aicryptoboss/status/2082348441506603086) (2026-07-29)
 - [aidigest_](https://x.com/aidigest_/status/2093369236798550022) (2026-09-02)
@@ -1083,6 +1089,7 @@ total_mentions: 2114
 - [aiwayworld](https://x.com/aiwayworld/status/2084886653458591789) (2026-08-06)
 - [aiwithaman](https://x.com/aiwithaman/status/2135589584830611539) (2026-12-30)
 - [aiwithaman](https://x.com/aiwithaman/status/2138298145088131348) (2027-01-01)
+- [aiwithaman](https://x.com/aiwithaman/status/2138495706130477392) (2027-01-02)
 - [aiwithjainam](https://x.com/aiwithjainam/status/2069338947701080150) (2026-06-28)
 - [aiwithshriom](https://x.com/aiwithshriom/status/2136667342927225202) (2026-12-29)
 - [ajay4ai](https://x.com/ajay4ai/status/2086871658070167843) (2026-08-11)

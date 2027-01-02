@@ -1,8 +1,8 @@
 # Coding Agents
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
-total_mentions: 333
+last_seen: 2027-01-02
+total_mentions: 338
 
 ## Related Tweets
 - [0xBurdete](https://x.com/0xBurdete/status/2133233238004957316) (2027-01-01)
@@ -13,6 +13,7 @@ total_mentions: 333
 - [0xJokker](https://x.com/0xJokker/status/2090086649262641637) (2026-08-22)
 - [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
 - [0xSanabi](https://x.com/0xSanabi/status/2136144829155262623) (2026-12-29)
+- [0x_Discover](https://x.com/0x_Discover/status/2138937169687257253) (2027-01-02)
 - [0x_kaize](https://x.com/0x_kaize/status/2073743517155774641) (2026-07-16)
 - [0xsoul](https://x.com/0xsoul/status/2124485659041604080) (2026-11-27)
 - [0xwhrrari](https://x.com/0xwhrrari/status/2116168249486323780) (2026-11-05)
@@ -104,6 +105,7 @@ total_mentions: 333
 - [QodoAI](https://x.com/QodoAI/status/2130794481368609016) (2026-12-18)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2129165422322675820) (2026-12-08)
 - [RealMarvelX](https://x.com/RealMarvelX/status/2138309433088176195) (2027-01-01)
+- [RealMarvelX](https://x.com/RealMarvelX/status/2138882772701708609) (2027-01-02)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2102318232296415677) (2026-09-29)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2112449992346517755) (2026-10-23)
 - [RoundtableSpace](https://x.com/RoundtableSpace/status/2126620868013109740) (2026-11-29)
@@ -183,6 +185,7 @@ total_mentions: 333
 - [dabit3](https://x.com/dabit3/status/2102473356121620896) (2026-09-23)
 - [dair_ai](https://x.com/dair_ai/status/2088298364458930462) (2026-08-15)
 - [deepcabinwala](https://x.com/deepcabinwala/status/2107095904474075536) (2026-10-06)
+- [denziideng](https://x.com/denziideng/status/2139134255200661627) (2027-01-02)
 - [dexhorthy](https://x.com/dexhorthy/status/2080314136119091431) (2026-07-25)
 - [di_zhang_fdu](https://x.com/di_zhang_fdu/status/2096481849937945012) (2026-09-07)
 - [didi_xbt](https://x.com/didi_xbt/status/2133261845624492488) (2026-12-18)
@@ -203,6 +206,7 @@ total_mentions: 333
 - [expo](https://x.com/expo/status/2111093147103310022) (2026-10-17)
 - [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976441790557) (2026-12-31)
 - [fabrice_mayrand](https://x.com/fabrice_mayrand/status/2138194976475336919) (2026-12-31)
+- [fedeminaya](https://x.com/fedeminaya/status/2139218206585721091) (2027-01-02)
 - [fifa23hung](https://x.com/fifa23hung/status/2138677260848664663) (2027-01-01)
 - [figma](https://x.com/figma/status/2112669039009104059) (2026-10-21)
 - [finkd](https://x.com/finkd/status/2085080750034940201) (2026-08-06)
@@ -308,6 +312,7 @@ total_mentions: 333
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2087879344664240167) (2026-08-15)
 - [svpino](https://x.com/svpino/status/2098096263841697857) (2026-09-12)
 - [swyx](https://x.com/swyx/status/2122746401482592549) (2026-11-19)
+- [synterai](https://x.com/synterai/status/2138735710844952659) (2027-01-02)
 - [tamrrat](https://x.com/tamrrat/status/2077136461489467450) (2026-07-15)
 - [techNmak](https://x.com/techNmak/status/2096243571410276392) (2026-09-07)
 - [techNmak](https://x.com/techNmak/status/2114313618611220950) (2026-10-28)

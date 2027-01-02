@@ -1,8 +1,8 @@
 # Claude Agents
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
-total_mentions: 515
+last_seen: 2027-01-02
+total_mentions: 519
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -135,6 +135,7 @@ total_mentions: 515
 - [Matth4313](https://x.com/Matth4313/status/2074630647168344348) (2026-07-08)
 - [MaxForAI](https://x.com/MaxForAI/status/2089184371886690760) (2026-08-17)
 - [MaxForAI](https://x.com/MaxForAI/status/2090569520717115493) (2026-08-21)
+- [Meigance](https://x.com/Meigance/status/2138980559246537077) (2027-01-02)
 - [Meituan_LongCat](https://x.com/Meituan_LongCat/status/2073768940078317713) (2026-07-06)
 - [MetaforDevs](https://x.com/MetaforDevs/status/2072474629852348684) (2026-07-02)
 - [MikeLongTerm](https://x.com/MikeLongTerm/status/2083580958519783522) (2026-08-07)
@@ -298,6 +299,7 @@ total_mentions: 515
 - [deanwperkins](https://x.com/deanwperkins/status/2120509133463986668) (2026-11-16)
 - [dee_hw](https://x.com/dee_hw/status/2089388227971219643) (2026-08-18)
 - [dejavucoder](https://x.com/dejavucoder/status/1996207749382987966) (2026-12-07)
+- [denziideng](https://x.com/denziideng/status/2139134255200661627) (2027-01-02)
 - [dhruvalgolakiya](https://x.com/dhruvalgolakiya/status/2105224441357840830) (2026-10-02)
 - [digitalocean](https://x.com/digitalocean/status/2102414817797550320) (2026-09-24)
 - [dioscuri](https://x.com/dioscuri/status/2103848836469084516) (2026-09-30)
@@ -310,6 +312,7 @@ total_mentions: 515
 - [dr_cintas](https://x.com/dr_cintas/status/2072714904650359130) (2026-07-03)
 - [dr_cintas](https://x.com/dr_cintas/status/2077450639068553433) (2026-07-16)
 - [dreyethh](https://x.com/dreyethh/status/2094460468941218188) (2026-09-01)
+- [dylandecodes](https://x.com/dylandecodes/status/2138918950779982332) (2027-01-02)
 - [e_opore](https://x.com/e_opore/status/2125054009102799095) (2026-12-05)
 - [ekcheungAI](https://x.com/ekcheungAI/status/2068544526084386969) (2026-06-21)
 - [elder_plinius](https://x.com/elder_plinius/status/2073579120135664102) (2026-07-05)
@@ -468,6 +471,7 @@ total_mentions: 515
 - [stretchcloud](https://x.com/stretchcloud/status/2074649666608840706) (2026-07-08)
 - [stretchcloud](https://x.com/stretchcloud/status/2107375555788345677) (2026-10-06)
 - [stretchcloud](https://x.com/stretchcloud/status/2111630593679368210) (2026-10-19)
+- [stretchcloud](https://x.com/stretchcloud/status/2139041712248865184) (2027-01-02)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2108242267257307180) (2026-10-10)
 - [suraj_sharma14](https://x.com/suraj_sharma14/status/2125839470348120142) (2026-11-28)
 - [swiftalwyn13](https://x.com/swiftalwyn13/status/2137945797090324543) (2026-12-30)

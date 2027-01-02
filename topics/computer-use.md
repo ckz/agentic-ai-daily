@@ -1,14 +1,15 @@
 # Computer Use
 
 first_seen: 2026-06-06
-last_seen: 2027-01-01
-total_mentions: 244
+last_seen: 2027-01-02
+total_mentions: 246
 
 ## Related Tweets
 - [0x0SojalSec](https://x.com/0x0SojalSec/status/2118133694217306408) (2026-11-06)
 - [0xCodez](https://x.com/0xCodez/status/2100580208017309908) (2026-09-18)
 - [0xMovez](https://x.com/0xMovez/status/2136121766472827077) (2026-12-29)
 - [5000hui](https://x.com/5000hui/status/2120049453033984002) (2026-11-13)
+- [AKhomssi](https://x.com/AKhomssi/status/2138577906284584996) (2027-01-02)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2092159941037699212) (2026-08-26)
 - [AamirAnsar94694](https://x.com/AamirAnsar94694/status/2126524774423888380) (2026-12-07)
 - [AdamShao](https://x.com/AdamShao/status/2097111709076910081) (2026-09-11)
@@ -246,6 +247,7 @@ total_mentions: 244
 - [wallstengine](https://x.com/wallstengine/status/2123533568307810634) (2026-11-20)
 - [wuyang_zhou](https://x.com/wuyang_zhou/status/2096548032128942370) (2026-09-11)
 - [xaijnt77357](https://x.com/xaijnt77357/status/2110242886574821662) (2026-10-14)
+- [ycombinator](https://x.com/ycombinator/status/1865049865207914855) (2027-01-02)
 - [yyyole](https://x.com/yyyole/status/2116729757446664326) (2026-11-01)
 - [zara_tech_ai](https://x.com/zara_tech_ai/status/2119415092895007131) (2026-11-09)
 - [zcode_ai](https://x.com/zcode_ai/status/2092635718766215590) (2026-08-27)

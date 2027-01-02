@@ -1,8 +1,8 @@
 # Openai Agents
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
-total_mentions: 158
+last_seen: 2027-01-02
+total_mentions: 159
 
 ## Related Tweets
 - [0xAiky](https://x.com/0xAiky/status/2122681285143322761) (2026-11-18)
@@ -16,6 +16,7 @@ total_mentions: 158
 - [AISafetyMemes](https://x.com/AISafetyMemes/status/2087549262427263014) (2026-08-15)
 - [AISecurityInst](https://x.com/AISecurityInst/status/2084746202579386632) (2026-08-06)
 - [AIcastmedia](https://x.com/AIcastmedia/status/2105530650660835350) (2026-10-01)
+- [AKhomssi](https://x.com/AKhomssi/status/2138577906284584996) (2027-01-02)
 - [AggrNews](https://x.com/AggrNews/status/2110911030905692537) (2026-10-16)
 - [AiswaryaVenkit1](https://x.com/AiswaryaVenkit1/status/2123710445630726223) (2026-11-27)
 - [AndrewCurran_](https://x.com/AndrewCurran_/status/2080793930279625134) (2026-07-28)

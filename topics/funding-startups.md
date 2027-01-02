@@ -1,7 +1,7 @@
 # Funding Startups
 
 first_seen: 2026-06-05
-last_seen: 2027-01-01
+last_seen: 2027-01-02
 total_mentions: 1073
 
 ## Related Tweets
